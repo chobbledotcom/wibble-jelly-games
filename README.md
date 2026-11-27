@@ -18,9 +18,10 @@ Forked from CfA Static. Template updates arrive only through a reviewed
 
 - **Collections/CMS**: `pages`, `snippets`, `news` only; the guide collections
   and their demo content, listing page, and nav entries are deleted. CMS
-  features: `permalinks` and `redirects` enabled; `faqs`, `galleries`,
-  `external_navigation_urls`, `no_index` disabled (no source feature needs
-  them). Set via `npm run customise-cms`.
+  features: `permalinks`, `redirects`, and `no_index` enabled; `faqs`,
+  `galleries`, and `external_navigation_urls` disabled. Set these via
+  `npm run customise-cms`. Pages CMS preserves fields it does not expose,
+  such as the contact page’s structured-data override.
 - **Identity**: `src/_data/site.json` controls the site name, canonical URL and
   masthead image. The logo is Nick’s original Bauhaus wordmark artwork with
   the white backing removed. It renders without needing the Bauhaus 93 font
@@ -51,6 +52,9 @@ Install [Pages CMS](https://pagescms.org/) on the GitHub repository and invite
 the site owner to edit it. Changes saved to the publishing branch trigger the
 existing GitHub Pages workflow.
 
+- **Add a page or news post:** start with an **Image Background** block and
+  use a relevant photo with alt text. Set **CSS Class** to `compact-banner`
+  when the content below should come into view sooner.
 - **Add a game:** in **Pages**, create a page with a unique permalink. Use an
   existing game as a starting point. Keep the `game-banner` CSS Class on its
   image banner and turn on **Show image first on mobile** in its split-image

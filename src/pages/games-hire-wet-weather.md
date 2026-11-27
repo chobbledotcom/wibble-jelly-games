@@ -8,7 +8,11 @@ eleventyNavigation:
   parent: Games Hire
   order: 6
 blocks:
-  - type: hero
+  - type: image-background
+    image: RollerBowler.jpg
+    image_alt: A Roller Bowler game set up against the green side of a tent
+    tint: true
+    class: compact-banner
     badge: Games hire
     content: |
       # Wet Weather Programme

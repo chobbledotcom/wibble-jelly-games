@@ -8,7 +8,11 @@ eleventyNavigation:
   parent: Games Hire
   order: 5
 blocks:
-  - type: hero
+  - type: image-background
+    image: GiantBallRacing.jpg
+    image_alt: Participants carrying a giant striped ball on a camp field
+    tint: true
+    class: compact-banner
     badge: Games hire
     content: |
       # Crafts

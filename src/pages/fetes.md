@@ -8,7 +8,11 @@ eleventyNavigation:
   key: Fetes
   order: 4
 blocks:
-  - type: hero
+  - type: image-background
+    image: header-fete-stalls.jpg
+    image_alt: Stacked tin cans on a wooden shelf at a fete stall
+    tint: true
+    class: compact-banner
     badge: Fete archive and planning
     content: |
       # Fete Fun

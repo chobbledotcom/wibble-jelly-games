@@ -511,7 +511,7 @@ body.design-system {
 @media (width >= 769px) {
   // Cap only the aspect-ratio spacer. The in-flow caption can still grow
   // the banner for a long title or zoomed text.
-  .design-system .image-background.game-banner::after {
+  .design-system .image-background:is(.game-banner, .compact-banner)::after {
     padding-top: min(37.5%, 24rem);
   }
 }

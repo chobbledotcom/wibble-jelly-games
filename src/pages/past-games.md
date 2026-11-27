@@ -8,7 +8,11 @@ eleventyNavigation:
   parent: Games Sales
   order: 10
 blocks:
-  - type: hero
+  - type: image-background
+    image: Timer.png
+    image_alt: Red LED digits on a WibbleJelly Games Timer
+    tint: true
+    class: compact-banner
     badge: Games archive · Support
     content: |
       # Past games

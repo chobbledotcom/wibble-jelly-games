@@ -5,7 +5,11 @@ meta_title: Everyone Hates Queuing When They Are Having Fun – WibbleJelly Game
 permalink: /news/everyone-hates-queuing-when-they-are-having-fun/
 author: Nick Forbes
 blocks:
-  - type: hero
+  - type: image-background
+    image: SausageRacing.jpg
+    image_alt: Teams racing on inflatable sausages at a Scout camp
+    tint: true
+    class: compact-banner
     content: |
       # Everyone Hates Queuing When They Are Having Fun
   - type: news-meta

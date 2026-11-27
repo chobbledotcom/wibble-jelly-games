@@ -50,7 +50,7 @@ blocks:
     variant: info
     name: Check availability for your date
     content: |
-      Hire is limited. We’ll confirm which activities are available, what they cost and which terms apply before you book. You can also read the [archived hire terms](/terms-conditions-games-hire/) for reference.
+      Hire is limited. We’ll confirm which activities are available, what they cost and which terms apply before you book.
   - type: cta
     content: |
       Tell us your date, location and approximate group size.
