@@ -55,6 +55,8 @@ blocks:
       | Weight: | 15 kg | 13 kg |
 
       Note: All dimensions and weights are approximate
+
+      Model code: G010.
     right_content: |
       ## Power requirements
 

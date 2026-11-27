@@ -11,6 +11,8 @@ name: Footer Content
     <h2 class="footer-heading">Games</h2>
     <ul class="footer-links">
       <li><a href="/games-sales/">All games</a></li>
+      <li><a href="/games-hire/">Games Hire</a></li>
+      <li><a href="/past-games/">Past Games</a></li>
       <li><a href="/splat-classic/">SPLAT! – Classic</a></li>
       <li><a href="/splat-mono/">SPLAT! – Mono</a></li>
       <li><a href="/spot-on/">Spot On!</a></li>
@@ -25,6 +27,7 @@ name: Footer Content
       <li><a href="/news/">News</a></li>
       <li><a href="/fete-fun/">Fete Fun</a></li>
       <li><a href="/fete-game-ideas/">Fete game ideas</a></li>
+      <li><a href="/camp-themes/">Camp themes</a></li>
       <li><a href="/how-to-run-a-fete/">How to run a fete</a></li>
       <li><a href="/contact/">Contact</a></li>
       <li><a href="/frequently-asked-questions/">FAQs</a></li>

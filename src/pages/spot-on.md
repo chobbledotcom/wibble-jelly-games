@@ -48,6 +48,8 @@ blocks:
       | Weight | 40 kg | 35 kg |
 
       Note: All dimensions and weights are approximate
+
+      Model code: G013.
     right_content: |
       ## Power requirements
 

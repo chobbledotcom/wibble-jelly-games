@@ -1,7 +1,11 @@
 <div class="enquiry" id="enquiry">
   <div class="enquiry__intro">
-    <h2>Enquiries</h2>
-    <p>Tell us which game you’re interested in or what you need help with.</p>
+    <h2>{% if enquiryIsHire %}Games hire enquiry{% else %}Enquiries{% endif %}</h2>
+    {%- if enquiryIsHire -%}
+      <p>Tell us the date, location and rough number of participants. We will confirm what we can provide.</p>
+    {%- else -%}
+      <p>Tell us which game you’re interested in or what you need help with.</p>
+    {%- endif -%}
     <p class="enquiry__direct">Email <a href="mailto:info@wibblejellygames.com">info@wibblejellygames.com</a> or call <a href="tel:+447775781530">+44 (0) 7775 781530</a>.</p>
   </div>
   {%- if formsparkFormId -%}
@@ -11,10 +15,13 @@
       method="post"
       data-botpoison-public-key="pk_bbb182a9-1ff3-4d9a-839c-06e45f41a6e6"
     >
-      <input type="hidden" name="_email.subject" value="WibbleJelly Games website enquiry: {{ name | escape }}">
+      <input type="hidden" name="_email.subject" value="{% if enquiryIsHire %}WibbleJelly Games hire enquiry{% else %}WibbleJelly Games website enquiry{% endif %}: {{ name | escape }}">
       <input type="hidden" name="_feedback.success.title" value="Thanks for getting in touch">
-      <input type="hidden" name="_feedback.success.message" value="Your enquiry has been sent to WibbleJelly Games.">
+      <input type="hidden" name="_feedback.success.message" value="{% if enquiryIsHire %}Your games hire enquiry has been sent to WibbleJelly Games.{% else %}Your enquiry has been sent to WibbleJelly Games.{% endif %}">
       <input type="hidden" name="_feedback.error.message" value="Please try again. If the problem continues, contact WibbleJelly Games by phone or email.">
+      {%- if enquiryIsHire -%}
+        <input type="hidden" name="enquiry_type" value="Games hire">
+      {%- endif -%}
       <div class="contact-form__row">
         <label class="field">
           <span>Name</span>
@@ -28,26 +35,58 @@
       <div class="contact-form__row">
         <label class="field">
           <span>Phone number</span>
-          <input type="tel" name="phone" autocomplete="tel" required>
+          <input type="tel" name="phone" autocomplete="tel"{% unless enquiryIsHire %} required{% endunless %}>
         </label>
-        <label class="field">
-          <span>Enquiry type</span>
-          <select name="enquiry_type">
-            <option>Buying a game</option>
-            <option>Custom build</option>
-            <option>Support</option>
-            <option>Something else</option>
-          </select>
-        </label>
+        {%- if enquiryIsHire -%}
+          <label class="field">
+            <span>Date of event</span>
+            <input type="date" name="event_date" required>
+          </label>
+        {%- else -%}
+          <label class="field">
+            <span>Enquiry type</span>
+            <select name="enquiry_type">
+              <option>Buying a game</option>
+              <option>Custom build</option>
+              <option>Support</option>
+              <option>Something else</option>
+            </select>
+          </label>
+        {%- endif -%}
       </div>
+      {%- if enquiryIsHire -%}
+        <div class="contact-form__row">
+          <label class="field">
+            <span>Event location</span>
+            <input type="text" name="event_location" placeholder="Town or venue" required>
+          </label>
+          <label class="field">
+            <span>Anticipated participants</span>
+            <input type="number" name="participants" min="1" step="1" inputmode="numeric" required>
+          </label>
+        </div>
+        <fieldset class="contact-form__checks">
+          <legend>Age of participants (tick all that apply)</legend>
+          <div class="contact-form__check-grid">
+            <label><input type="checkbox" name="age_groups" value="6 to 8 (Beavers / Rainbows)"> 6 to 8 (Beavers / Rainbows)</label>
+            <label><input type="checkbox" name="age_groups" value="8 to 10 (Cubs / Brownies)"> 8 to 10 (Cubs / Brownies)</label>
+            <label><input type="checkbox" name="age_groups" value="10 to 14 (Scouts / Guides)"> 10 to 14 (Scouts / Guides)</label>
+            <label><input type="checkbox" name="age_groups" value="14 to 18 (Explorers / Rangers)"> 14 to 18 (Explorers / Rangers)</label>
+            <label><input type="checkbox" name="age_groups" value="Adults"> Adults</label>
+          </div>
+        </fieldset>
+      {%- endif -%}
       <label class="field">
         <span>Message</span>
-        <textarea name="message" rows="5" required></textarea>
+        <textarea name="message" rows="5"{% if enquiryIsHire %} placeholder="Activities you are interested in, space available, or anything else we should know"{% else %} required{% endif %}></textarea>
       </label>
       <div class="contact-form__footer">
         <button class="btn btn--primary" type="submit" disabled>Send enquiry</button>
         <div class="form-note">
           <p>See our <a href="/privacy-policy/">privacy policy</a> for how we use your details.</p>
+          {%- if enquiryIsHire -%}
+            <p>Read the <a href="/terms-conditions-games-hire/">events and games hire terms</a> before booking.</p>
+          {%- endif -%}
           <p data-enquiry-status role="status"></p>
           <noscript><p>The online form needs JavaScript. You can still email or call us.</p></noscript>
         </div>

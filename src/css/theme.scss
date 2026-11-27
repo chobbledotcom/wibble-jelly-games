@@ -942,6 +942,35 @@ body.design-system {
   gap: var(--space-md);
 }
 
+.design-system .contact-form__checks {
+  margin: 0;
+  padding: 0;
+  border: 0;
+
+  legend {
+    margin-bottom: 0.4rem;
+    color: var(--color-text-muted);
+    letter-spacing: 0.06em;
+  }
+
+  label {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  input {
+    width: auto;
+    margin: 0;
+  }
+}
+
+.design-system .contact-form__check-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem var(--space-md);
+}
+
 .design-system .field {
   display: flex;
   flex-direction: column;
@@ -998,7 +1027,8 @@ body.design-system {
     position: static;
   }
 
-  .design-system .contact-form__row {
+  .design-system .contact-form__row,
+  .design-system .contact-form__check-grid {
     grid-template-columns: 1fr;
   }
 }

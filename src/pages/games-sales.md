@@ -21,4 +21,11 @@ blocks:
         variant: primary
   - type: snippet
     reference: games-catalogue
+  - type: callout
+    variant: info
+    name: Past games and games hire
+    content: |
+      Looking for a game that is no longer in the main range? [See past games](/past-games/) for Barnyard Banter, Timer, Sonic Strike and Rail Rider.
+
+      For event and camp hire, see [Games Hire](/games-hire/).
 ---

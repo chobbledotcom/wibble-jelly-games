@@ -55,6 +55,12 @@ blocks:
       </dl>
 
       Note: All dimensions and weights are approximate
+
+      Model code: G003.
+
+      ![SPLAT! case dimensions: 98 cm long, 48 cm wide and 8 cm deep](/images/SplatDimensions.png)
+
+      *Original case drawing from the product sheet; use the dimensions above.*
     right_content: |
       ## Power requirements
 

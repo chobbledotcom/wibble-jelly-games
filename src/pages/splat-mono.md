@@ -55,6 +55,8 @@ blocks:
       </dl>
 
       Note: All dimensions and weights are approximate
+
+      Model code: G005.
     right_content: |
       ## Power requirements
 
