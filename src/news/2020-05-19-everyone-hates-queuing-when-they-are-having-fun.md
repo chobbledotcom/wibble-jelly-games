@@ -1,5 +1,6 @@
 ---
 name: Everyone Hates Queuing When They Are Having Fun
+subtitle: Three ways to allocate activities at fun days and jamborees.
 meta_title: Everyone Hates Queuing When They Are Having Fun – WibbleJelly Games
 permalink: /news/everyone-hates-queuing-when-they-are-having-fun/
 author: Nick Forbes
