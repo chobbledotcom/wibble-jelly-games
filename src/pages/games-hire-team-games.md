@@ -1,7 +1,7 @@
 ---
 name: Team Games
 meta_title: Team Games Hire – WibbleJelly Games
-meta_description: Team-building games for hire, including inflatable sausage racing, giant ball racing, mop hockey and toxic waste.
+meta_description: Examples of team games we’ve supplied, including inflatable sausage racing, giant ball racing, mop hockey and Toxic Waste.
 permalink: /games-hire/team-games/
 eleventyNavigation:
   key: Team Games

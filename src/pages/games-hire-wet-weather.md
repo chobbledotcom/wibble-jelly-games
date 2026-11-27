@@ -1,7 +1,7 @@
 ---
 name: Wet Weather Programme
 meta_title: Wet Weather Programme – WibbleJelly Games
-meta_description: A wet-weather activity pack with indoor games, printed sheets, counters, dice and pencils for camps and events.
+meta_description: An example of a wet-weather pack we’ve supplied for camps, with indoor games, printed sheets, counters, dice and pencils.
 permalink: /games-hire/wet-weather/
 eleventyNavigation:
   key: Wet Weather Programme

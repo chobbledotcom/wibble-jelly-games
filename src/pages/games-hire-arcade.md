@@ -1,7 +1,7 @@
 ---
 name: Arcade Games
-meta_title: Arcade Games Hire – WibbleJelly Games
-meta_description: Hire an amusement arcade for your event, with WibbleJelly arcade games and classic penny-arcade-style favourites.
+meta_title: Past Arcade Setups – WibbleJelly Games
+meta_description: Examples of arcade setups we’ve supplied for events, with electronic games and traditional penny-arcade stalls.
 permalink: /games-hire/arcade/
 eleventyNavigation:
   key: Arcade Games
@@ -53,13 +53,13 @@ blocks:
         name: Wiffle Ball Toss
         description: Toss wiffle balls at a board of holes. The red holes are the winners.
       - image: DownTheClowns.jpg
-        name: Down The Clowns
-        description: A clown-themed arcade game.
+        name: Down The Clown
+        description: Throw beanbags to knock down the clowns.
   - type: callout
     variant: info
-    name: Arcade games for sale and for hire
+    name: Arcade games for sale
     content: |
-      Some of our arcade games are also available to buy. See the [Games Sales](/games-sales/) range or ask us which games are available for your event.
+      Some of our arcade games are available to buy. See the [Games Sales](/games-sales/) range.
   - type: cta
     content: |
       Ask about an arcade for your funday, camp or event.

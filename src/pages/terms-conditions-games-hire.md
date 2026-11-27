@@ -13,7 +13,7 @@ blocks:
     content: |
       # Archived events and games hire terms
 
-      These terms are reproduced from the previous site for reference. For a new enquiry, [contact us](/contact-form-games-hire/) to confirm the terms that apply before booking.
+      This page is adapted from the previous site’s hire terms for reference. For a new enquiry, [contact us](/contact-form-games-hire/) to confirm which terms apply before booking.
   - type: markdown
     content: |
       ## Governing law and jurisdiction

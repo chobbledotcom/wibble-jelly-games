@@ -1,7 +1,7 @@
 ---
 name: Fun At The Fair
-meta_title: Fun At The Fair – Side Stall Hire – WibbleJelly Games
-meta_description: Traditional fete and side-stall games for hire, including catapult range, rubber-band guns, coconut shy and tin can alley.
+meta_title: Fun at the Fair – Fete Games and Side Stalls – WibbleJelly Games
+meta_description: Examples of traditional fete games and side stalls we’ve supplied, including coconut shy, tin can alley and Aunt Sally.
 permalink: /games-hire/fun-at-the-fair/
 eleventyNavigation:
   key: Fun At The Fair
@@ -23,7 +23,7 @@ blocks:
     items:
       - image: CatapultRange.jpg
         name: Catapult Range
-        description: A supervised target range in a netted enclosure. Ask about space and safety requirements.
+        description: A target range in a netted enclosure. Ask about space and safety requirements.
       - image: RubberBandGuns.jpg
         name: Rubber-band Guns
         description: Rubber-band guns are used to shoot at balls balancing on a jet of air. The balls wobble and move up and down, so it is harder than it looks.
@@ -62,7 +62,7 @@ blocks:
         description: Classic Aunt Sally game.
   - type: markdown
     content: |
-      Past setups have also included **Cover the Spot**, a disc game, and **Night Time Frisbee**, with light-up discs and targets.
+      Past setups have also included **Cover the Spot**, a disc game, and **Night Time Frisbee**, played with light-up discs.
   - type: callout
     variant: info
     name: Bought-in equipment

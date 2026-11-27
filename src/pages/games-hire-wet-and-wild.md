@@ -1,7 +1,7 @@
 ---
 name: Wet And Wild
 meta_title: Wet And Wild Games Hire – WibbleJelly Games
-meta_description: Wet and wild games for hire, including mop hockey, slippy tug of war, sponge head and walk the plank.
+meta_description: Examples of outdoor water games we’ve supplied, including mop hockey, Slippy Slidy Tug of War, Sponge Head and Walk the Plank.
 permalink: /games-hire/wet-and-wild/
 eleventyNavigation:
   key: Wet And Wild

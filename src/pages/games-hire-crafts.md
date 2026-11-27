@@ -1,7 +1,7 @@
 ---
 name: Crafts
 meta_title: Craft Activities For Events – WibbleJelly Games
-meta_description: A craft package for camps and events, with materials, made-up examples and instructions for adult helpers.
+meta_description: Examples of craft packs we’ve supplied for camps and events, with materials, finished examples and instructions for adult helpers.
 permalink: /games-hire/crafts/
 eleventyNavigation:
   key: Crafts
