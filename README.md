@@ -106,9 +106,7 @@ existing GitHub Pages workflow.
 - `npm run lint:scss`
 - `npm run test`
 
-Known-fail: none. The template's demo-content expectations are exercised by
-`npm run test:fork` in CI; this fork's content lives in the repo and
-`npm run build` validates it directly.
+The tests use fixtures. `npm run build` validates this site’s own content.
 
 ## Deployment
 
