@@ -2,9 +2,8 @@
  * Field builders for non-item collections.
  *
  * These collections don't follow the standard "item" layout (title, subtitle,
- * thumbnail, body, meta). Instead each one has a bespoke field list — e.g.
- * `pages` carries layout and navigation fields, `snippets` is just name +
- * body.
+ * thumbnail, body, meta). Each has a bespoke field list, such as page
+ * navigation settings or reusable snippet content.
  */
 
 import { blocksFieldFor } from "#scripts/customise-cms/blocks.js";
@@ -46,5 +45,9 @@ export const getCollectionFieldBuilders = (config) => ({
       { name: "icon", type: "image", label: "Icon" },
     ]),
 
-  snippets: () => [COMMON_FIELDS.name, createMarkdownField("body", "Body")],
+  snippets: () => [
+    COMMON_FIELDS.name,
+    createMarkdownField("body", "Body"),
+    blocksFieldFor("snippets"),
+  ],
 });

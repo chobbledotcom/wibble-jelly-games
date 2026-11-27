@@ -23,7 +23,7 @@ blocks:
         variant: primary
         size: lg
   - type: image-cards
-    intro_content: "## Games from the workshop"
+    intro_content: "## Featured from the workshop"
     items:
       - image: hardware-panel.jpg
         name: Games Sales
@@ -37,3 +37,6 @@ blocks:
         name: Frustration
         description: Guide a ball along a rocking beam without letting it fall.
         link: /frustration/
+  - type: snippet
+    reference: games-catalogue
+---

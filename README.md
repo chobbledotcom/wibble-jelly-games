@@ -53,10 +53,10 @@ existing GitHub Pages workflow.
   optional **Price** field once confirmed. Leave it blank if not confirmed.
   In existing specifications with a definition list, use the Markdown field's
   **Source** view to edit the value without replacing the label and value markup.
-- **Manage the catalogue:** open **Pages → Games Sales → Image Cards**. Drag
-  cards into the desired order, or add one with a photo, title and link to the
-  game page. The card order is what visitors see. To list the page in the
-  Games Sales menu too, set **Parent menu key** to `Games Sales` in Navigation.
+- **Manage the catalogue:** open **Snippets → Games catalogue → Image Cards**.
+  Drag cards into order, or add one with a photo, title and link to the new
+  game page. This updates both the homepage and Games Sales. To list a game
+  in the Games Sales menu too, set **Parent menu key** to `Games Sales`.
 - **Promote a game:** open **Pages → Home → Image Cards**. Keep the first card
   linked to `/games-sales/`; change the photo, name, description and link on
   either of the other two cards.

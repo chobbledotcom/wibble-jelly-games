@@ -319,14 +319,15 @@ describe("generatePagesYaml blocks", () => {
     expect(matches).toHaveLength(1);
   });
 
-  test("does not add blocks to snippets", () => {
-    const yaml = generatePagesYaml(
-      createTestConfig({
-        collections: ["pages", "snippets"],
-      }),
+  test("lets snippet editors reorder shared image cards", () => {
+    const cms = YAML.parse(
+      generatePagesYaml(
+        createTestConfig({ collections: ["pages", "snippets"] }),
+      ),
     );
-
-    expect(getSection("snippets")(yaml)).not.toContain("name: blocks");
+    const snippets = cms.content.find((entry) => entry.name === "snippets");
+    const blocks = snippets.fields.find((field) => field.name === "blocks");
+    expect(blocks.blocks.map((block) => block.name)).toContain("image-cards");
   });
 });
 
