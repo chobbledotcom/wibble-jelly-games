@@ -11,10 +11,12 @@ blocks:
     image: hardware-clean.jpg
     image_alt: Macro detail of a machined aluminium knob and toggle switches
     tint: true
-    badge: Games Sales · Built in Yorkshire
+    class: game-banner
+    badge: Hands-On Games - Built In Yorkshire
     content: |
       # Crack The Code
   - type: split-image
+    figure_first: true
     figure_src: /images/CrackTheCode.png
     figure_alt: Crack The Code
     content: |
@@ -33,7 +35,7 @@ blocks:
     content: |
       Total duration of the game play is 60 seconds resulting in a new set of contestants approximately every minute. Total throughput is 120 players (60 games) per hour.
 
-      #### ***Tournament Suggestions:***
+      ## Tournament suggestions
 
       Crack The Code can be used in a number of ways.
 
@@ -43,9 +45,9 @@ blocks:
       - Winner Stays On – the winner of each game stays on playing all comers until they in turn are beaten.
   - type: split-full
     left_content: |
-      #### ***Game Dimensions:***
+      ## Game dimensions
 
-      |   | Cased For Transport | Ready For Play |
+      | Measurement | Cased For Transport | Ready For Play |
       | --- | --- | --- |
       | Width: | 50 cm | 50 cm |
       | Length: | 100 cm | 100 cm |
@@ -54,15 +56,17 @@ blocks:
 
       Note: All dimensions and weights are approximate
     right_content: |
-      #### ***Power Requirements:***
+      ## Power requirements
 
-      | Input Voltage: | 90 – 264 VAC |
-      | --- | --- |
-      | Input Power: | < 49 Watts |
-      | Fuse – Mains Lead: | 3 Amp |
+      <dl class="game-specs">
+        <dt>Input Voltage</dt><dd>90 – 264 VAC</dd>
+        <dt>Input Power</dt><dd>&lt; 49 Watts</dd>
+        <dt>Fuse – Mains Lead</dt><dd>3 Amp</dd>
+      </dl>
 
       Crack The Code has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request.
   - type: downloads
+    intro_content: "## Downloads"
     items:
       - file: /files/ProductInfo_CrackTheCode.pdf
         label: Product Info Sheet
@@ -70,7 +74,9 @@ blocks:
         label: Risk Assessment
   - type: cta
     content: |
-      *For more information or to purchase a Crack The Code game please contact us on +44 (0) 7775 781530, email us at info@wibblejellygames.com* or press the button.
+      To ask a question or order Crack The Code, [email us](mailto:info@wibblejellygames.com) or call:
+
+      <a class="purchase-phone" href="tel:+447775781530">+44 (0) 7775 781530</a>
     button:
       text: Contact Us About Crack The Code
       href: "#enquiry"

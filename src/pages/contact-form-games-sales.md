@@ -11,6 +11,6 @@ blocks:
     content: |
       # Games enquiry
 
-      Tell us which game you are interested in, what kind of event you run, or what you want built. We will reply with prices, lead times and what we can do.
+      Ask about a game, get a quote or check delivery and lead times.
   - type: snippet
     reference: contact-form

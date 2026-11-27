@@ -58,7 +58,13 @@ jobs:
         env:
           PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
           SITE_URL: ${{ steps.pages.outputs.base_url }}
-        run: npm run build
+          FORMSPARK_FORM_ID: ${{ secrets.FORMSPARK_FORM_ID }}
+        run: |
+          if [ -z "$FORMSPARK_FORM_ID" ]; then
+            echo "::error::Set the FORMSPARK_FORM_ID repository secret before deploying."
+            exit 1
+          fi
+          npm run build
 
       # Repository docs (the generated Site Builder Reference) publish
       # alongside the site at /docs/.

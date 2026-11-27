@@ -14,6 +14,8 @@ const FAQS = [
 // Each block under test renders on its own page within one shared site, so
 // the build runs once while each test inspects its own page.
 const getSite = useSharedSite({
+  images: ["party.jpg"],
+  env: { FORMSPARK_FORM_ID: "TestForm123" },
   files: [
     pageWithBlocks("features", [
       {
@@ -35,6 +37,18 @@ const getSite = useSharedSite({
         reverse: true,
         figure_items: LINKS,
       },
+    ]),
+    pageWithBlocks("split-image", [
+      {
+        type: "split-image",
+        figure_src: "party.jpg",
+        figure_first: true,
+        price: "£350",
+        content: "## How it plays",
+      },
+    ]),
+    pageWithBlocks("enquiry", [
+      { type: "include", file: "contact-enquiry.html" },
     ]),
     pageWithBlocks("cta", [
       {
@@ -91,6 +105,54 @@ describe("item-list blocks", () => {
 });
 
 describe("schema defaults reach the templates", () => {
+  test("a mobile-first split image precedes its description in reading order", async () => {
+    const doc = await getSite().getDoc("split-image/index.html");
+    expect(doc.querySelector(".split").firstElementChild.tagName).toBe(
+      "FIGURE",
+    );
+  });
+
+  test("shows the quoted price with a label on the text side", async () => {
+    const doc = await getSite().getDoc("split-image/index.html");
+    expect(textsOf(doc, ".split article .game-price")).toEqual(["Price £350"]);
+  });
+
+  test("does not show a price label for an unpriced split", async () => {
+    const doc = await getSite().getDoc("split-icon-links/index.html");
+    expect(doc.querySelector(".split article .game-price")).toBeNull();
+  });
+
+  test("configured enquiries post to the assigned form", async () => {
+    const doc = await getSite().getDoc("enquiry/index.html");
+    const form = doc.querySelector("form.contact-form");
+    expect(form.getAttribute("action")).toBe(
+      "https://submit-form.com/TestForm123",
+    );
+    expect(form.method).toBe("post");
+  });
+
+  test("identifies the enquiry page in the Formspark notification", async () => {
+    const doc = await getSite().getDoc("enquiry/index.html");
+    const subject = doc.querySelector('input[name="_email.subject"]');
+    expect(subject.value).toBe("WibbleJelly Games website enquiry: enquiry");
+  });
+
+  test("requires a phone number on an enquiry", async () => {
+    const doc = await getSite().getDoc("enquiry/index.html");
+    expect(doc.querySelector('.contact-form input[type="tel"]').required).toBe(
+      true,
+    );
+  });
+
+  test("does not offer activity hire in the enquiry form", async () => {
+    const doc = await getSite().getDoc("enquiry/index.html");
+    const options = textsOf(
+      doc,
+      '.contact-form select[name="enquiry_type"] option',
+    );
+    expect(options).not.toContain("Hire an activity");
+  });
+
   test("a reversed split reveals its text from the right", async () => {
     const doc = await getSite().getDoc("split-icon-links/index.html");
     expect(doc.querySelector(".split article").dataset.reveal).toBe("right");

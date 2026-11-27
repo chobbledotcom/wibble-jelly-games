@@ -11,10 +11,12 @@ blocks:
     image: hardware-hero.jpg
     image_alt: Macro detail of magenta arcade buttons and machined knobs
     tint: true
-    badge: Games Sales · Built in Yorkshire
+    class: game-banner
+    badge: Hands-On Games - Built In Yorkshire
     content: |
       # Spot On!
   - type: split-image
+    figure_first: true
     figure_src: /images/SpotOn.png
     figure_alt: Spot On! Game
     content: |
@@ -36,9 +38,9 @@ blocks:
       The “Spot On!” branding and the “High Score” Leader Board are both attached using velcro so can easily be swapped out for corporate branding at trade shows and corporate events. The Leader Board comes with magnetic white board strips so it is easy to add a player when they climb up the leader board.
   - type: split-full
     left_content: |
-      #### ***Dimensions:***
+      ## Game dimensions
 
-      |   | Cased For Transport | Ready For Play |
+      | Measurement | Cased For Transport | Ready For Play |
       | --- | --- | --- |
       | Width | 80 cm | 90 cm |
       | Height | 170 cm | 190 cm |
@@ -47,16 +49,17 @@ blocks:
 
       Note: All dimensions and weights are approximate
     right_content: |
-      #### ***Power Requirements:***
+      ## Power requirements
 
-      Input Voltage: 90 – 264 VAC
-
-      Input Power: < 49 Watts
-
-      Fuse – Mains Lead: 3 Amp
+      <dl class="game-specs">
+        <dt>Input Voltage</dt><dd>90 – 264 VAC</dd>
+        <dt>Input Power</dt><dd>&lt; 49 Watts</dd>
+        <dt>Fuse – Mains Lead</dt><dd>3 Amp</dd>
+      </dl>
 
       Spot On! has an IEC socket mounted on the back and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request. There is also a volume control and a socket for the detachable Big Red Button in recessed panels on the back.
   - type: downloads
+    intro_content: "## Downloads"
     items:
       - file: /files/ProductInfo_SpotOn.pdf
         label: Product Info Sheet
@@ -64,7 +67,9 @@ blocks:
         label: Risk Assessment
   - type: cta
     content: |
-      *For more information or to purchase a Spot On! game please contact us on +44 (0) 7775 781530, email us at info@wibblejellygames.com* or press the button.
+      To ask a question or order Spot On!, [email us](mailto:info@wibblejellygames.com) or call:
+
+      <a class="purchase-phone" href="tel:+447775781530">+44 (0) 7775 781530</a>
     button:
       text: Contact Us About Spot On!
       href: "#enquiry"

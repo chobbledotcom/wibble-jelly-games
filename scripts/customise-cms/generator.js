@@ -102,16 +102,27 @@ const buildContentArray = (config) => {
 
 /**
  * The static media and settings sections of .pages.yml.
- * @param {string} imagesPath
+ * @param {string} prefix
  */
-const mediaAndSettings = (imagesPath) => ({
-  media: {
-    input: imagesPath,
-    output: "/images",
-    path: imagesPath,
-    categories: ["image"],
-    rename: true,
-  },
+const mediaAndSettings = (prefix) => ({
+  media: [
+    {
+      name: "images",
+      label: "Images",
+      input: `${prefix}images`,
+      output: "/images",
+      categories: ["image"],
+      rename: true,
+    },
+    {
+      name: "files",
+      label: "Documents",
+      input: `${prefix}files`,
+      output: "/files",
+      categories: ["document"],
+      rename: true,
+    },
+  ],
   settings: {
     hide: true,
     content: {
@@ -127,14 +138,14 @@ const mediaAndSettings = (imagesPath) => ({
  */
 export const generatePagesYaml = (config) => {
   const contentArray = buildContentArray(config);
-  const imagesPath = config.hasSrcFolder ? "src/images" : "images";
+  const prefix = config.hasSrcFolder ? "src/" : "";
 
   // Extract components from fields and replace with references
   const components = collectComponents(contentArray);
   const contentWithRefs = applyComponentRefs(contentArray);
 
   const pagesConfig = {
-    ...mediaAndSettings(imagesPath),
+    ...mediaAndSettings(prefix),
     ...(Object.keys(components).length > 0 && { components }),
     content: contentWithRefs,
   };

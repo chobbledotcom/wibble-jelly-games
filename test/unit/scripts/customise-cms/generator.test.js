@@ -170,6 +170,26 @@ describe("generatePagesYaml paths", () => {
     expect(yaml).toContain("path: pages");
     expect(yaml).toContain("input: images");
   });
+
+  test.each([
+    { hasSrcFolder: true, input: "src/files" },
+    { hasSrcFolder: false, input: "files" },
+  ])("uploads downloads from the file picker to $input", ({
+    hasSrcFolder,
+    input,
+  }) => {
+    const parsed = YAML.parse(
+      generatePagesYaml(createTestConfig({ hasSrcFolder })),
+    );
+    const downloads = parsed.components.block_downloads.fields.find(
+      (field) => field.name === "items",
+    );
+    const picker = downloads.fields.find((field) => field.name === "file");
+    expect(picker.type).toBe("file");
+    expect(
+      parsed.media.find((source) => source.name === picker.options.media),
+    ).toMatchObject({ input, output: "/files", categories: ["document"] });
+  });
 });
 
 describe("generatePagesYaml feature flags", () => {

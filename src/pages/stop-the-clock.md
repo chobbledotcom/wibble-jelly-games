@@ -11,10 +11,12 @@ blocks:
     image: hardware-hero.jpg
     image_alt: Macro detail of magenta arcade buttons and machined knobs
     tint: true
-    badge: Games Sales · Built in Yorkshire
+    class: game-banner
+    badge: Hands-On Games - Built In Yorkshire
     content: |
       # Stop The Clock
   - type: split-image
+    figure_first: true
     figure_src: /images/StopTheClock.png
     figure_alt: Stop The Clock
     content: |
@@ -27,40 +29,37 @@ blocks:
       text: Contact Us About Stop The Clock
       href: "#enquiry"
       variant: primary
-  - type: iframe-embed
-    src: https://www.youtube.com/embed/nEjpdMJ1kvI?feature=oembed
-    name: Stop The Clock demonstration video
-    aspect_ratio: 16/9
-    max_width: 768px
   - type: split-full
     left_content: |
-      #### ***Dimensions:***
+      ## Game dimensions
 
-      | Width: |   | 45 cm |
-      | --- | --- | --- |
-      | Length: |   | 50 cm |
-      | Height |   | 15 cm (23 cm cased) |
-      | Weight: |   | 10 kg |
+      <dl class="game-specs">
+        <dt>Width</dt><dd>45 cm</dd>
+        <dt>Length</dt><dd>50 cm</dd>
+        <dt>Height</dt><dd>15 cm (23 cm cased)</dd>
+        <dt>Weight</dt><dd>10 kg</dd>
+      </dl>
 
       Note: All dimensions and weights are approximate
     right_content: |
-      #### ***Power Requirements:***
+      ## Power requirements
 
-      | Input Voltage: | 90 – 264 VAC |
-      | --- | --- |
-      | Input Power: | 36 Watts |
+      <dl class="game-specs">
+        <dt>Input Voltage</dt><dd>90 – 264 VAC</dd>
+        <dt>Input Power</dt><dd>36 Watts</dd>
+      </dl>
 
       Stop The Clock has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request.
   - type: markdown
     content: |
-      Product Info Sheet
+      ## Video
 
-      Manual
-
-      Risk Assessment
+      [Watch the Stop The Clock demonstration on YouTube](https://www.youtube.com/watch?v=nEjpdMJ1kvI)
   - type: cta
     content: |
-      *For more information or to purchase Stop The Clock please contact us on +44 (0) 7775 781530, email us at info@wibblejellygames.com* or press the button.
+      To ask a question or order Stop The Clock, [email us](mailto:info@wibblejellygames.com) or call:
+
+      <a class="purchase-phone" href="tel:+447775781530">+44 (0) 7775 781530</a>
     button:
       text: Contact Us About Stop The Clock
       href: "#enquiry"

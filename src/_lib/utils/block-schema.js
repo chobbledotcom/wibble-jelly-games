@@ -239,7 +239,7 @@ const isObject = (value) =>
   typeof value === "object" && value !== null && !Array.isArray(value);
 
 /**
- * Per-field-type runtime checks. `image` stores a path string;
+ * Per-field-type runtime checks. `image` and `file` store path strings;
  * `reference` stores a collection item slug; `markdown` stores markdown
  * source text passed to markdown-it — all plain strings at runtime.
  * @type {Record<string, { label: string, check: (v: unknown) => boolean }>}
@@ -248,6 +248,7 @@ const FIELD_TYPE_CHECKS = {
   string: { label: "a string", check: isTypeof("string") },
   markdown: { label: "a string", check: isTypeof("string") },
   image: { label: "a string", check: isTypeof("string") },
+  file: { label: "a string", check: isTypeof("string") },
   reference: { label: "a string", check: isTypeof("string") },
   number: { label: "a number", check: isTypeof("number") },
   boolean: { label: "a boolean", check: isTypeof("boolean") },

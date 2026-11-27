@@ -11,20 +11,22 @@ blocks:
     image: hardware-buttons.jpg
     image_alt: Macro detail of illuminated arcade buttons on a games machine
     tint: true
-    badge: Games Sales · Built in Yorkshire
+    class: game-banner
+    badge: Hands-On Games - Built In Yorkshire
     content: |
       # Hole In One
   - type: split-image
+    figure_first: true
     figure_src: /images/HoleInOne.png
     figure_alt: Hole In One Golf Game
     content: |
       Hole In One is a fun and challenging golf game.
 
-      Play starts when a successful putt is make. The player must then successfully sink a putt in all of the holes to stop the clock. The diamonds on the display start out white and turn yellow as each putt is sunk.
+      Play starts with the first successful putt. The player must then sink a putt in each hole to stop the clock. The diamonds on the display start out white and turn yellow as each putt is sunk.
 
       The game remembers the high score and displays “Today’s High Score” if the current high score is exceeded or matched. Otherwise it displays “Game Over – Winner” if the player is successful in sinking all of the putts within the time limit. The high score is reset when the game is power cycled.
 
-      Suitable for teenagers and adults and great at any fun day, corporate event, wedding, youth club, birthday party or any other event you may be having. Hole In One is build into a sturdy flight case with a removable lid and is mains powered.
+      Suitable for teenagers and adults and great at any fun day, corporate event, wedding, youth club, birthday party or any other event you may be having. Hole In One is built into a sturdy flight case with a removable lid and is mains powered.
     button:
       text: Contact Us About Hole In One
       href: "#enquiry"
@@ -33,14 +35,14 @@ blocks:
     content: |
       Total duration of the game play is 90 seconds resulting in a new set of contestants approximately every minute and a half. Total throughput is approximately 40 players per hour.
 
-      #### ***Tournament Suggestions:***
+      ## Tournament suggestions
 
       Hole In One can best be used in conjunction with a leader board, moving the players down the board as their scores are bettered.
   - type: split-full
     left_content: |
-      #### ***Game Dimensions:***
+      ## Game dimensions
 
-      |   | Backdrop | Base | Ready For Play |
+      | Measurement | Backdrop | Base | Ready For Play |
       | --- | --- | --- | --- |
       | Width: | 45 cm | 100 cm | 100 cm |
       | Length: | 105 cm | 200 cm | 200 cm |
@@ -49,23 +51,20 @@ blocks:
 
       Note: All dimensions and weights are approximate
     right_content: |
-      #### ***Power Requirements:***
+      ## Power requirements
 
-      | Input Voltage: | 90 – 264 VAC |
-      | --- | --- |
-      | Input Power: | < 49 Watts |
-      | Fuse – Mains Lead: | 3 Amp |
+      <dl class="game-specs">
+        <dt>Input Voltage</dt><dd>90 – 264 VAC</dd>
+        <dt>Input Power</dt><dd>&lt; 49 Watts</dd>
+        <dt>Fuse – Mains Lead</dt><dd>3 Amp</dd>
+      </dl>
 
       Hole In One has an IEC socket mounted on the back and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request.
-  - type: downloads
-    items:
-      - file: /files/OOPs_UnderConstruction.pdf
-        label: Product Info Sheet
-      - file: /files/OOPs_UnderConstruction.pdf
-        label: Risk Assessment
   - type: cta
     content: |
-      *For more information or to purchase a Hole In One game please contact us on +44 (0) 7775 781530, email us at info@wibblejellygames.com* or press the button.
+      To ask a question or order Hole In One, [email us](mailto:info@wibblejellygames.com) or call:
+
+      <a class="purchase-phone" href="tel:+447775781530">+44 (0) 7775 781530</a>
     button:
       text: Contact Us About Hole In One
       href: "#enquiry"

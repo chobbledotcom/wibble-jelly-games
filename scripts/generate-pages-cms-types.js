@@ -50,6 +50,7 @@ const SCALAR_TYPE_MAP = {
   date: "string", // Dates come as ISO strings
   object: "Record<string, unknown>", // An object with no declared fields
   image: "string",
+  file: "string",
   code: "string",
   "rich-text": "string", // Rich text is a markdown/HTML string
   reference: "string", // References store paths as strings

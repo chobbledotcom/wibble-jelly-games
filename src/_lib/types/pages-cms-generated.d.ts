@@ -11,6 +11,8 @@
 
 export interface PagesCMSEleventyNavigation {
   key?: string;
+  /** Parent menu key */
+  parent?: string;
   order?: number;
 }
 

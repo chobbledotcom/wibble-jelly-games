@@ -63,41 +63,7 @@ $latin-unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC,
 }
 
 // WibbleJelly Games theme typefaces, self-hosted from Fontsource via Bunny
-// Fonts. Fraunces carries the display voice (workshop letterpress, warm
-// wonk), Karla the reading text, IBM Plex Mono the plate/spec labels.
-
-@font-face {
-  font-family: Fraunces;
-  font-weight: 600;
-  font-style: normal;
-
-  font-display: swap;
-  src: url("../assets/fonts/fraunces-latin-600-normal.woff2")
-    format("woff2");
-  unicode-range: #{$latin-unicode-range};
-}
-
-@font-face {
-  font-family: Fraunces;
-  font-weight: 600;
-  font-style: italic;
-
-  font-display: swap;
-  src: url("../assets/fonts/fraunces-latin-600-italic.woff2")
-    format("woff2");
-  unicode-range: #{$latin-unicode-range};
-}
-
-@font-face {
-  font-family: Fraunces;
-  font-weight: 700;
-  font-style: normal;
-
-  font-display: swap;
-  src: url("../assets/fonts/fraunces-latin-700-normal.woff2")
-    format("woff2");
-  unicode-range: #{$latin-unicode-range};
-}
+// Fonts: Karla for headings and body, IBM Plex Mono for plate/spec labels.
 
 @font-face {
   font-family: Karla;

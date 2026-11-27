@@ -1,19 +1,8 @@
 // WibbleJelly Games theme — "workshop catalogue"
 //
-// The brand is a Yorkshire workshop that hand-builds games, so
-// the page reads like a well-printed product catalogue: warm paper, dark ink,
-// hairline rules, one hot magenta from the logotype, and the flag's navy for
-// solid panels. Type does the talking: Fraunces (letterpress warmth) for
-// display, Karla for reading, IBM Plex Mono for plate/spec labels.
-//
-// Deliberate rejections, so later edits do not drift back to them:
-//   - no purple accents (the captured WordPress theme's #632e9b was a theme
-//     default, not brand);
-//   - no gradient panels, glass/blur, or floating lavender shadows;
-//   - no pill cards or oversized corner radii (2px here, like a printed
-//     ticket edge);
-//   - buttons keep a hard offset shadow instead of a soft lift, so they read
-//     as physical machine keys.
+// A warm-paper workshop catalogue: navy ink, magenta accents, Karla for
+// display and reading, and IBM Plex Mono for plate/spec labels.
+// Panels keep square ticket edges and buttons use a hard offset shadow.
 :root {
   --width-content: 1218px;
   --color-bg: #faf6ef;
@@ -28,24 +17,25 @@
   --color-secondary: #101b52;
   --color-accent: #b80070;
   --color-hover-bg: rgb(184 0 112 / 8%);
-  --color-header-bg: #14110e;
-  --color-header-text: #f4eee3;
-  --color-header-muted: #b7ada0;
-  --color-header-accent: #ff9ecb;
+  --color-header-bg: #fffaf2;
+  --color-header-text: var(--color-secondary);
+  --color-header-muted: var(--color-text-muted);
+  --color-header-accent: var(--color-link);
   --color-contrast-text: #faf6ef;
   --color-contrast-text-muted: rgb(250 246 239 / 76%);
-  --color-dark-bg: #101b52;
-  --color-dark-bg-alt: #17245f;
+  --color-dark-bg: #f0edf6;
+  --color-dark-bg-alt: #e9e4f1;
   --color-gradient-start: rgb(184 0 112 / 12%);
   --color-gradient-end: rgb(16 27 82 / 12%);
   --color-video-play-bg: #101b52;
   --color-video-play-hover: #b80070;
   --border: 1px solid #d8cec0;
   --border-radius: 2px;
-  --box-shadow: 0 18px 40px rgb(0 0 0 / 22%);
+  --box-shadow: 0 12px 28px rgb(16 27 82 / 14%);
   --font-family-body: "Karla", system-ui, -apple-system, "Segoe UI", arial,
     sans-serif;
-  --font-family-heading: "Fraunces", "Iowan Old Style", georgia, serif;
+  --font-family-heading: var(--font-family-body);
+  --font-family-wordmark: "Bauhaus 93", var(--font-family-body);
   --font-family-mono: "IBM Plex Mono", ui-monospace, menlo, consolas,
     monospace;
   --link-decoration: none;
@@ -73,12 +63,11 @@ body.design-system {
   h5,
   h6 {
     font-family: var(--font-family-heading);
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: -0.02em;
   }
 
   h1 {
-    font-weight: 700;
     line-height: 0.98;
     letter-spacing: -0.035em;
   }
@@ -118,13 +107,19 @@ body.design-system {
 // =============================================================================
 
 .design-system nav.site-nav {
-  border-bottom: 1px solid #2e2722;
+  border-bottom: var(--border);
   background: var(--color-header-bg);
   box-shadow: none;
 }
 
+.design-system nav.site-nav :is(a, button):focus-visible:not(.search-box button),
+.design-system footer :is(a, button):focus-visible {
+  outline: 2px solid var(--color-header-accent);
+  outline-offset: 2px;
+}
+
 .design-system nav.site-nav .site-title {
-  font-family: var(--font-family-heading);
+  font-family: var(--font-family-wordmark);
   font-size: 1.7rem;
   font-weight: 700;
   color: var(--color-header-text);
@@ -179,6 +174,7 @@ body.design-system {
     color: var(--color-header-text);
 
     &:hover,
+    &:focus-visible,
     &.active {
       color: var(--color-header-accent);
     }
@@ -207,6 +203,7 @@ body.design-system {
     }
 
     &:hover::before,
+    &:focus-visible::before,
     &.active::before {
       transform: scaleX(1);
     }
@@ -221,19 +218,16 @@ body.design-system {
   color: var(--color-header-accent);
 }
 
-// The collapsed mobile menu is an overlay on the dark bar, not a cream card.
-@media (width <= 768px) {
-  .design-system nav.site-nav[data-menu][data-collapse="mobile"] {
-    .site-menu {
-      border: 1px solid #3a322b;
-      background: var(--color-header-bg);
-      box-shadow: 0 22px 42px rgb(0 0 0 / 45%);
-    }
+// The collapsed menu is a warm-paper panel in both collapse modes.
+.design-system nav.site-nav[data-menu][data-collapse="always"] .site-menu {
+  border: var(--border);
+  background: var(--color-header-bg);
+}
 
-    .menu-toggle,
-    .menu-close {
-      color: var(--color-header-text);
-    }
+@media (width <= 768px) {
+  .design-system nav.site-nav[data-menu][data-collapse="mobile"] .site-menu {
+    border: var(--border);
+    background: var(--color-header-bg);
   }
 }
 
@@ -292,7 +286,7 @@ body.design-system {
     margin-block: 0;
     margin-inline: 0;
     padding-inline: clamp(1.25rem, 4vw, 3.5rem);
-    border-bottom: 1px solid #2e2722;
+    border-bottom: var(--border);
     border-radius: 0;
 
     background: var(--color-header-bg);
@@ -342,21 +336,31 @@ body.design-system {
   top: 1.15rem;
 
   padding: 0.6rem;
-  border: 1px solid #3a322b;
+  border: var(--border);
   border-radius: 2px;
 
   background: var(--color-header-bg);
-  box-shadow: 0 22px 44px rgb(0 0 0 / 40%);
+  box-shadow: var(--box-shadow);
 
   a {
     display: block;
     padding: 0.5rem 0.65rem;
     color: var(--color-header-text);
 
-    &:hover {
+    &:hover,
+    &:focus-visible {
       color: var(--color-header-accent);
-      background: rgb(255 255 255 / 6%);
+      background: var(--color-hover-bg);
     }
+  }
+}
+
+.design-system {
+  .search-box:focus-within,
+  .field :is(input, select, textarea):focus {
+    border-color: var(--color-link);
+    outline: 2px solid var(--color-link);
+    outline-offset: 2px;
   }
 }
 
@@ -364,11 +368,6 @@ body.design-system {
   border: 1px solid #ded5c7;
   border-radius: 0;
   background: var(--color-card-bg);
-
-  &:focus-within {
-    border-color: var(--color-text);
-    box-shadow: none;
-  }
 
   input[type="search"] {
     padding-inline: 0.75rem;
@@ -385,12 +384,16 @@ body.design-system {
     &:hover {
       background: var(--color-link);
     }
+
+    &:focus-visible {
+      outline: 2px solid var(--color-contrast-text);
+      outline-offset: -4px;
+    }
   }
 }
 
 .design-system nav.site-nav .search-box {
-  border-color: #3a322b;
-  background: #0f0d0b;
+  border-color: #9a9082;
 
   &:focus-within {
     border-color: var(--color-header-accent);
@@ -409,8 +412,7 @@ body.design-system {
     background: var(--color-link);
 
     &:hover {
-      color: var(--color-header-bg);
-      background: var(--color-header-accent);
+      background: var(--color-link-hover);
     }
   }
 }
@@ -452,27 +454,60 @@ body.design-system {
   border-top: 1px solid #d8cec0;
 }
 
-.design-system .image-background.tinted::before {
-  background:
-    radial-gradient(
-      circle at 50% 45%,
-      rgb(10 8 6 / 42%) 0%,
-      rgb(10 8 6 / 74%) 100%
-    ),
-    linear-gradient(120deg, rgb(184 0 112 / 18%) 0%, transparent 62%);
+// Let the artwork carry the banner; the paper caption guarantees contrast
+// without needing a dark veil across the whole photograph.
+.design-system .image-background:is(.tinted, .home-banner, .game-banner) {
+  background: var(--body-background-alt);
+
+  &.tinted::before {
+    background: rgb(16 27 82 / 10%);
+  }
+
+  > figure {
+    --color-text: var(--color-secondary);
+    --color-text-muted: var(--color-header-muted);
+
+    color: var(--color-secondary);
+  }
+
+  figcaption {
+    width: fit-content;
+    max-width: min(100%, 54rem);
+    padding: clamp(1rem, 3vw, 2.25rem);
+    border: 1px solid var(--color-card-bg);
+    border-radius: var(--border-radius);
+
+    background: rgb(255 250 242 / 96%);
+    box-shadow: var(--box-shadow);
+
+    :is(h1, h2, h3, h4, h5, h6) {
+      color: var(--color-secondary);
+      text-shadow: none;
+    }
+
+    p {
+      color: var(--color-header-muted);
+      text-shadow: none;
+    }
+
+    .btn:not(.btn--primary) {
+      border-color: var(--color-link);
+      color: var(--color-link);
+      background: var(--color-card-bg);
+
+      &:hover {
+        color: var(--color-link-hover);
+        background: var(--color-card-bg);
+      }
+    }
+  }
 }
 
-.design-system .image-background.tinted .prose p {
-  color: var(--color-header-text);
-  text-shadow: 0 2px 12px rgb(0 0 0 / 55%);
-}
-
-.design-system .image-background.tinted .prose a:not(.btn) {
-  color: var(--color-header-accent);
-  text-decoration-color: rgb(255 158 203 / 55%);
-
-  &:hover {
-    color: var(--color-header-text);
+@media (width >= 769px) {
+  // Cap only the aspect-ratio spacer. The in-flow caption can still grow
+  // the banner for a long title or zoomed text.
+  .design-system .image-background.game-banner::after {
+    padding-top: min(37.5%, 24rem);
   }
 }
 
@@ -494,8 +529,7 @@ body.design-system {
   }
 }
 
-// Section labels in the product sheets (authored as bold italic h4) read as
-// plate headings, not body copy.
+// Small archive headings read as section labels, not body copy.
 .design-system .prose h4 {
   padding-left: var(--space-sm);
   border-left: 3px solid var(--color-link);
@@ -504,29 +538,20 @@ body.design-system {
 }
 
 .design-system section.dark {
-  --color-bg: #101b52;
-  --color-text: #faf6ef;
-  --color-text-muted: #c9c1b4;
-  --color-card-bg: #17245f;
-  --body-background-alt: #17245f;
-  --color-tint: #17245f;
-  --color-link: #ff9ecb;
-  --color-link-hover: #ffd0e6;
+  --color-bg: var(--color-dark-bg);
+  --color-card-bg: #fffdf9;
+  --body-background-alt: var(--color-dark-bg-alt);
+  --color-tint: var(--color-dark-bg-alt);
+  --color-text: var(--color-secondary);
+  --color-text-muted: #5f574d;
 
-  background: #101b52;
+  color: var(--color-text);
+  background: var(--color-bg);
 }
 
-.design-system section.dark .feature,
-.design-system section.dark .feature-card,
-.design-system section.dark .add-on-card {
-  --color-card-bg: #17245f;
-}
-
-.design-system section.dark .btn--primary,
-.design-system footer .btn--primary {
-  border-color: #ff9ecb;
-  color: #1c1713;
-  background: #ff9ecb;
+.design-system > section.dark:nth-child(even) .feature,
+.design-system main > section.dark:nth-child(even) .feature {
+  --color-card-bg: #fffdf9;
 }
 
 // =============================================================================
@@ -560,6 +585,11 @@ body.design-system {
     transform: translate(3px, 3px);
     box-shadow: none;
   }
+}
+
+.design-system .btn.btn--lg {
+  padding: 1rem 1.75rem;
+  font-size: 1.15rem;
 }
 
 .design-system .btn--primary {
@@ -676,7 +706,9 @@ body.design-system {
 
 .design-system .badge {
   border-radius: 2px;
+  color: var(--color-contrast-text);
   letter-spacing: 0.06em;
+  background: #6c307c;
 }
 
 .design-system .callout {
@@ -698,24 +730,18 @@ body.design-system {
 
   table {
     border-spacing: 0;
-    border: 2px solid var(--color-text);
+    border: var(--border);
     border-radius: 2px;
   }
 
   thead {
-    color: var(--color-contrast-text);
-    background: var(--color-header-bg);
+    color: var(--color-secondary);
+    background: var(--body-background-alt);
   }
 
   th {
     border-bottom: 3px solid var(--color-link);
     letter-spacing: 0.06em;
-  }
-
-  thead th:first-child::before {
-    content: "●";
-    margin-right: 0.45rem;
-    color: var(--color-header-accent);
   }
 
   td {
@@ -732,6 +758,49 @@ body.design-system {
 
   tbody tr:nth-child(even) {
     background: var(--color-tint);
+  }
+}
+
+.design-system .split-full .prose {
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  @media (width <= 768px) {
+    :is(th, td) {
+      padding: 0.65rem 0.5rem;
+    }
+  }
+}
+
+.design-system .game-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+}
+
+.design-system .game-specs {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  margin: 0;
+  border-block-start: var(--border);
+
+  dt,
+  dd {
+    margin: 0;
+    padding: 0.65rem 0.75rem;
+    border-block-end: var(--border);
+    overflow-wrap: anywhere;
+  }
+
+  dt {
+    font-weight: 700;
+    color: var(--color-secondary);
+    background: var(--body-background-alt);
+  }
+
+  dd {
+    background: var(--color-card-bg);
   }
 }
 
@@ -786,6 +855,22 @@ body.design-system {
   .btn--primary {
     box-shadow: 0 0 0 1px rgb(250 246 239 / 35%);
   }
+
+  a.purchase-phone {
+    display: table;
+    margin-inline: auto;
+    color: var(--color-contrast-text);
+    text-decoration-color: currentcolor;
+
+    &:hover {
+      color: #ffb7db;
+    }
+  }
+
+  :is(a, button):focus-visible {
+    outline: 2px solid var(--color-contrast-text);
+    outline-offset: 3px;
+  }
 }
 
 // =============================================================================
@@ -796,14 +881,20 @@ body.design-system {
   scroll-margin-top: 6rem;
 
   display: grid;
-  grid-template-columns: minmax(0, 0.55fr) minmax(0, 1.45fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-2xl);
   align-items: start;
 
   padding-inline: clamp(1.25rem, 5vw, 3rem);
+
+  &:has(.contact-form) {
+    @media (width > 900px) {
+      grid-template-columns: minmax(0, 0.55fr) minmax(0, 1.45fr);
+    }
+  }
 }
 
-.design-system .enquiry__intro {
+.design-system .enquiry:has(.contact-form) .enquiry__intro {
   position: sticky;
   top: 7rem;
 }
@@ -860,12 +951,6 @@ body.design-system {
   > span {
     color: var(--color-text-muted);
     letter-spacing: 0.06em;
-
-    small {
-      font-size: 0.9em;
-      text-transform: none;
-      letter-spacing: 0;
-    }
   }
 
   input,
@@ -874,19 +959,13 @@ body.design-system {
     width: 100%;
     min-width: 0;
     padding: 0.75rem 0.8rem;
-    border: 2px solid #d8cec0;
+    border: 2px solid #8f8274;
     border-radius: 2px;
 
     font: inherit;
     color: var(--color-text);
 
     background: #fff;
-
-    &:focus {
-      border-color: var(--color-link);
-      outline: 2px solid var(--color-link);
-      outline-offset: 1px;
-    }
   }
 
   textarea {
@@ -915,11 +994,7 @@ body.design-system {
 }
 
 @media (width <= 900px) {
-  .design-system .enquiry {
-    grid-template-columns: 1fr;
-  }
-
-  .design-system .enquiry__intro {
+  .design-system .enquiry:has(.contact-form) .enquiry__intro {
     position: static;
   }
 
@@ -961,7 +1036,7 @@ body.design-system {
   }
 
   .footer-wordmark {
-    font-family: var(--font-family-heading);
+    font-family: var(--font-family-wordmark);
     font-size: 1.9rem;
     font-weight: 700;
     line-height: 1;
@@ -1031,7 +1106,7 @@ body.design-system {
 
     margin-top: var(--space-2xl);
     padding-top: var(--space-lg);
-    border-top: 1px solid rgb(250 246 239 / 14%);
+    border-top: var(--border);
 
     font-size: 0.72rem;
     color: var(--color-header-muted);

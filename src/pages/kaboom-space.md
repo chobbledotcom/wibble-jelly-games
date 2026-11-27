@@ -7,10 +7,12 @@ blocks:
     image: hardware-panel.jpg
     image_alt: Macro detail of the metal control panel on a games machine
     tint: true
-    badge: Games Sales · Built in Yorkshire
+    class: game-banner
+    badge: Hands-On Games - Built In Yorkshire
     content: |
       # Kaboom – Space!
   - type: split-image
+    figure_first: true
     figure_src: /images/KaboomSpace-1.png
     figure_alt: Kaboom – Space!
     content: |
@@ -30,27 +32,31 @@ blocks:
       Total duration of the game play is 90 seconds resulting in a new contestant approximately every 2 minute. Total throughput is 30 players per hour. However it also works well as a team game with one player pressing the buttons and the others trying to remember the route.
   - type: split-full
     left_content: |
-      #### ***Game Dimensions:***
+      ## Game dimensions
 
-      | Width: | 50 cm |
-      | --- | --- |
-      | Length: | 100 cm |
-      | Depth: | 10 cm (20 cm cased) |
-      | Weight: | 15 kg |
+      <dl class="game-specs">
+        <dt>Width</dt><dd>50 cm</dd>
+        <dt>Length</dt><dd>100 cm</dd>
+        <dt>Depth</dt><dd>10 cm (20 cm cased)</dd>
+        <dt>Weight</dt><dd>15 kg</dd>
+      </dl>
 
       Note: All dimensions and weights are approximate
     right_content: |
-      #### ***Power Requirements:***
+      ## Power requirements
 
-      | Input Voltage: | 90 – 264 VAC |
-      | --- | --- |
-      | Input Power: | < 49 Watts |
-      | Fuse – Mains Lead: | 3 Amp |
+      <dl class="game-specs">
+        <dt>Input Voltage</dt><dd>90 – 264 VAC</dd>
+        <dt>Input Power</dt><dd>&lt; 49 Watts</dd>
+        <dt>Fuse – Mains Lead</dt><dd>3 Amp</dd>
+      </dl>
 
       Kaboom – Space! has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request.
   - type: cta
     content: |
-      *For more information or to purchase a Kaboom! game please contact us on +44 (0) 7775 781530, email us at info@wibblejellygames.com* or press the button.
+      To ask a question or order Kaboom – Space!, [email us](mailto:info@wibblejellygames.com) or call:
+
+      <a class="purchase-phone" href="tel:+447775781530">+44 (0) 7775 781530</a>
     button:
       text: Contact Us About Kaboom – Space!
       href: "#enquiry"

@@ -14,16 +14,8 @@ blocks:
     content: |
       # News
 
-      Recent posts. The three marked "Example" are placeholders showing what a
-      post can look like; write-ups of real jobs replace them.
+      News from the workshop and notes on running events.
   - type: items
     collection: news
     masonry: true
-  - type: callout
-    variant: info
-    icon: hugeicons:information-circle
-    name: How this page works
-    content: |
-      Every file in `src/news/` named `YYYY-MM-DD-slug.md` is listed here
-      automatically, newest first. The filename date is the published date.
 ---

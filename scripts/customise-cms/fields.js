@@ -8,6 +8,7 @@
  * @typedef {Object} FieldOptions
  * @property {string} [language] - Code language for code fields
  * @property {boolean} [multiple] - Allow multiple values for image fields
+ * @property {string} [media] - Named media source for file and image fields
  * @property {number} [maxlength] - Maximum string length
  * @property {string} [collection] - Referenced collection for reference fields
  * @property {string} [search] - Search field for reference fields
@@ -18,7 +19,7 @@
 /**
  * @typedef {Object} CmsField
  * @property {string} name - Field name
- * @property {string} [type] - Field type (string, number, boolean, image, date, code, object, reference)
+ * @property {string} [type] - Field type (string, number, boolean, image, file, date, code, object, reference)
  * @property {string} [label] - Display label
  * @property {boolean} [required] - Whether field is required
  * @property {boolean} [list] - Whether field allows multiple values
@@ -162,6 +163,7 @@ export const createReferenceField = (
 export const createEleventyNavigationField = (includeUrl = false) => {
   const fields = [
     { name: "key", type: "string" },
+    { name: "parent", type: "string", label: "Parent menu key" },
     { name: "order", type: "number" },
   ];
 

@@ -26,7 +26,7 @@ import { BLOCK_CMS_FIELDS, isBlockAllowedIn } from "#utils/block-schema.js";
  * @property {*} [default]
  * @property {boolean} [list]
  * @property {Record<string, BlockFieldSchema>} [fields]
- * @property {{ collection: string, multiple?: boolean }} [options]
+ * @property {import('./fields.js').FieldOptions} [options]
  */
 
 /**
@@ -42,6 +42,7 @@ const buildGenericCmsField = (name, fieldSchema) => ({
   ...(fieldSchema.required && { required: true }),
   ...(fieldSchema.default !== undefined && { default: fieldSchema.default }),
   ...(fieldSchema.list && { list: true }),
+  ...(fieldSchema.options && { options: fieldSchema.options }),
   ...(fieldSchema.fields && {
     fields: Object.entries(fieldSchema.fields).map(([n, f]) =>
       toCmsField(n, f),

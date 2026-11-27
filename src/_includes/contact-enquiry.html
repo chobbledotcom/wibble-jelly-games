@@ -1,0 +1,58 @@
+<div class="enquiry" id="enquiry">
+  <div class="enquiry__intro">
+    <h2>Enquiries</h2>
+    <p>Tell us which game you’re interested in or what you need help with.</p>
+    <p class="enquiry__direct">Email <a href="mailto:info@wibblejellygames.com">info@wibblejellygames.com</a> or call <a href="tel:+447775781530">+44 (0) 7775 781530</a>.</p>
+  </div>
+  {%- if formsparkFormId -%}
+    <form
+      class="contact-form"
+      action="https://submit-form.com/{{ formsparkFormId }}"
+      method="post"
+      data-botpoison-public-key="pk_bbb182a9-1ff3-4d9a-839c-06e45f41a6e6"
+    >
+      <input type="hidden" name="_email.subject" value="WibbleJelly Games website enquiry: {{ name | escape }}">
+      <input type="hidden" name="_feedback.success.title" value="Thanks for getting in touch">
+      <input type="hidden" name="_feedback.success.message" value="Your enquiry has been sent to WibbleJelly Games.">
+      <input type="hidden" name="_feedback.error.message" value="Please try again. If the problem continues, contact WibbleJelly Games by phone or email.">
+      <div class="contact-form__row">
+        <label class="field">
+          <span>Name</span>
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <label class="field">
+          <span>Email</span>
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+      </div>
+      <div class="contact-form__row">
+        <label class="field">
+          <span>Phone number</span>
+          <input type="tel" name="phone" autocomplete="tel" required>
+        </label>
+        <label class="field">
+          <span>Enquiry type</span>
+          <select name="enquiry_type">
+            <option>Buying a game</option>
+            <option>Custom build</option>
+            <option>Support</option>
+            <option>Something else</option>
+          </select>
+        </label>
+      </div>
+      <label class="field">
+        <span>Message</span>
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+      <div class="contact-form__footer">
+        <button class="btn btn--primary" type="submit" disabled>Send enquiry</button>
+        <div class="form-note">
+          <p>See our <a href="/privacy-policy/">privacy policy</a> for how we use your details.</p>
+          <p data-enquiry-status role="status"></p>
+          <noscript><p>The online form needs JavaScript. You can still email or call us.</p></noscript>
+        </div>
+      </div>
+    </form>
+    <script type="module" src="{{ '/assets/js/enquiry.js' | cacheBust }}"></script>
+  {%- endif -%}
+</div>

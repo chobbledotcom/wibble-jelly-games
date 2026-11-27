@@ -23,6 +23,7 @@ name: Footer Content
     <ul class="footer-links">
       <li><a href="/about-us/">About Us</a></li>
       <li><a href="/news/">News</a></li>
+      <li><a href="/fete-fun/">Fete Fun</a></li>
       <li><a href="/fete-game-ideas/">Fete game ideas</a></li>
       <li><a href="/how-to-run-a-fete/">How to run a fete</a></li>
       <li><a href="/contact/">Contact</a></li>

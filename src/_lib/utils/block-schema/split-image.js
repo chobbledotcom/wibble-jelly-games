@@ -1,5 +1,5 @@
 /* jscpd:ignore-start -- block schema declaration data */
-import { img, str } from "#utils/block-schema/shared.js";
+import { bool, img, str } from "#utils/block-schema/shared.js";
 import {
   SPLIT_BASE_DOCS,
   SPLIT_BASE_FIELDS,
@@ -12,6 +12,16 @@ export const template = "design-system/split.html";
 
 export const fields = {
   ...SPLIT_BASE_FIELDS,
+  price: {
+    ...str("Price (optional, include currency)"),
+    description: "Published price, shown above the description when supplied.",
+  },
+  figure_first: {
+    ...bool("Show image first on mobile"),
+    default: false,
+    description:
+      "Places the image above the text on narrow screens without changing desktop sides.",
+  },
   figure_src: {
     ...img("Figure Image"),
     required: true,

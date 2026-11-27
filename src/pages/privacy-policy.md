@@ -20,15 +20,17 @@ blocks:
     content: |
       ## Privacy Policy
 
-      WibbleJelly Games (the trading name of WibbleJelly Ltd.) does not store any personal or financial details supplied to purchase goods from our website or to hire any of our products. WibbleJelly Games hate spam, so we will never sell your email address or details to a third party or send you emails on behalf of a third party.
+      WibbleJelly Games is the trading name of WibbleJelly Ltd. We use the contact details you provide to respond to enquiries and deal with orders. We do not sell your contact details or send you marketing on behalf of other companies. This website does not take payments or collect card details.
+
+      {% if formsparkFormId %}
+      If you send an enquiry through the online form, [Formspark](https://formspark.io/legal/privacy-policy/) stores and forwards your name, email address, phone number, enquiry type and message on our behalf. It also processes technical details such as your IP address to filter spam and keep the form secure. Please do not include payment details in your message.
+
+      We use [Botpoison](https://botpoison.com/legal/privacy-policy/) to check for automated submissions when you send the form. It processes your IP address for security and does not store anything in your browser.
+      {% endif %}
 
       ## Cookies
 
-      Cookies are small text files of information that are stored by a website on a user’s computer. Some cookies are essential for the correct operation of the website. Other cookies, whilst not essential, assist in the correct functioning of the website and enhance the user’s experience. More information about cookies in general can be found at [www.allaboutcookies.org](http://www.allaboutcookies.org/).
+      This website does not set cookies or use analytics. Links to other sites, including YouTube videos, take you to those sites, where their own privacy and cookie policies apply.
 
-      We use a session cookie to ensure that the website functions correctly, this cookie is automatically destroyed when you close down your browser or turn off your computer.
-
-      We also use persistent cookies to record when various popup messages have been displayed on the website.
-
-      **If you would have any questions about our Privacy Policy or Cookies, please [contact us](/contact/).**
+      If you have questions about your information or this policy, please [contact us](/contact/).
 ---

@@ -374,6 +374,8 @@ Two-column layout with text content and a responsive image.
 | `button.href` | `string` | **required** | None | URL |  |
 | `button.variant` | `string` | optional | `"secondary"` | Variant |  |
 | `button.size` | `string` | optional | None | Size |  |
+| `price` | `string` | optional | None | Price (optional, include currency) | Published price, shown above the description when supplied. |
+| `figure_first` | `boolean` | optional | `false` | Show image first on mobile | Places the image above the text on narrow screens without changing desktop sides. |
 | `figure_src` | `image` | **required** | None | Figure Image | Image path. |
 | `figure_alt` | `string` | optional | None | Figure Alt Text | Alt text for the image. |
 | `figure_caption` | `string` | optional | None | Figure Caption | Visible caption below the image. |
@@ -1527,7 +1529,7 @@ List of downloadable files. Each item auto-detects its icon from the file extens
 | --- | --- | --- | --- | --- | --- |
 | `intro_content` | `markdown` | optional | None | Intro Content (Markdown) | Markdown content rendered above the block in \`.prose\`. |
 | `items` | `array<object>` | **required** | None | Downloads | Download objects. Each: \`{file, label}\`. \`file\` is a site-relative URL path; \`label\` is the visible text. |
-| `items[].file` | `string` | **required** | None | File Path (e.g. /files/guide.pdf) |  |
+| `items[].file` | `file` | **required** | None | Download file | CMS options: {"media":"files"} |
 | `items[].label` | `string` | **required** | None | Label |  |
 | `reveal` | `boolean` | optional | `true` | Not exposed | Adds \`data-reveal\` to each download item. |
 

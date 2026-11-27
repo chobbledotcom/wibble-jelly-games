@@ -14,14 +14,13 @@ blocks:
     content: |
       # Games Sales
 
-      We design and manufacture games for the activities hire industry. Every machine is built in our Yorkshire workshop, packs down for transport, and is supported by us after the sale.
-
-      The range below is our own work. If you need something different, we also take on custom builds.
+      We design and build games for the activities hire trade. They pack down for transport, and we support them after the sale. Most games are built to order.
     buttons:
       - text: Contact us
         href: /contact/
         variant: primary
   - type: image-cards
+    intro_content: "## Browse the games"
     items:
       - image: SPLAT_Mono.png
         name: SPLAT! Mono

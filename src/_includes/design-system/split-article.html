@@ -7,5 +7,9 @@ split-callout.html; see split.html for the full parameter documentation.
   {%- if block.subtitle -%}
     <p class="text-muted">{{ block.subtitle }}</p>
   {%- endif -%}
+  {%- assign game_price = price | strip -%}
+  {%- if game_price != empty -%}
+    <p class="game-price"><span>Price</span> {{ game_price | escape }}</p>
+  {%- endif -%}
   {%- include "design-system/block-content-button.html" -%}
 </article>

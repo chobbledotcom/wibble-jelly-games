@@ -25,12 +25,12 @@ Supported company facts:
 - The company does not import completed games and pass them off as its own.
 - New games are tested at Scout camps and jamborees, including events with
   thousands of young people, before going on sale.
-- Every game sold is supported by the company. The guarantee is 12 months,
-  return to base. Games are built to order, aimed at dispatch within 10
-  working days.
+- Every game sold is supported by the company. The guarantee is 24 months,
+  return to base. Most games are built to order, with dispatch aimed within
+  10 working days.
 - Custom game design and building is offered. There is no retail outlet;
-  the company attends trade shows including INPAS and the Leisure Supplies
-  Show.
+  the company attends trade shows including the Event Hire Show in March
+  and the Leisure Supplies Show.
 
 ## The voice
 

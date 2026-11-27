@@ -27,6 +27,7 @@ export const configureJsBundler = (eleventyConfig) => {
         external: ["/pagefind/pagefind.js"],
       }),
       buildBundle("design-system", isDevelopment),
+      buildBundle("enquiry", isDevelopment),
       buildBundle("masonry", isDevelopment),
     ]);
 

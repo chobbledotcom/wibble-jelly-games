@@ -11,10 +11,12 @@ blocks:
     image: hardware-buttons.jpg
     image_alt: Macro detail of illuminated arcade buttons on a games machine
     tint: true
-    badge: Games Sales · Built in Yorkshire
+    class: game-banner
+    badge: Hands-On Games - Built In Yorkshire
     content: |
       # SPLAT! – Mono
   - type: split-image
+    figure_first: true
     figure_src: /images/SPLAT_Mono.png
     figure_alt: SPLAT! Mono Game
     content: |
@@ -33,7 +35,7 @@ blocks:
     content: |
       Total duration of the game play is 50 seconds resulting in a new set of contestants approximately every minute. Total throughput is 120 players (60 games) per hour.
 
-      #### ***Tournament Suggestions:***
+      ## Tournament suggestions
 
       SPLAT! can be used in a number of ways.
 
@@ -41,32 +43,33 @@ blocks:
       - People randomly play the game, as each game is finished a new set of players take over.
       - Knockout Tournament – contestants pair up and the winner progresses to the next round with a grand final at the end.
       - Winner Stays On – the winner of each game stays on playing all comers until they in turn are beaten.
-  - type: iframe-embed
-    src: https://www.youtube.com/embed/lnbYtU7vJVo?feature=oembed
-    name: "SPLAT! – Mono video"
-    aspect_ratio: 16/9
-    max_width: 768px
   - type: split-full
     left_content: |
-      #### ***Game Dimensions:***
+      ## Game dimensions
 
-      | Width: | 50 cm |
-      | --- | --- |
-      | Length: | 100 cm |
-      | Depth: | 10 cm (20 cm cased) |
-      | Weight: | 15 kg |
+      <dl class="game-specs">
+        <dt>Width</dt><dd>50 cm</dd>
+        <dt>Length</dt><dd>100 cm</dd>
+        <dt>Depth</dt><dd>10 cm (20 cm cased)</dd>
+        <dt>Weight</dt><dd>15 kg</dd>
+      </dl>
 
       Note: All dimensions and weights are approximate
     right_content: |
-      #### ***Power Requirements:***
+      ## Power requirements
 
-      | Input Voltage: | 90 – 264 VAC |
-      | --- | --- |
-      | Input Power: | < 49 Watts |
-      | Fuse – Mains Lead: | 3 Amp |
+      <dl class="game-specs">
+        <dt>Input Voltage</dt><dd>90 – 264 VAC</dd>
+        <dt>Input Power</dt><dd>&lt; 49 Watts</dd>
+        <dt>Fuse – Mains Lead</dt><dd>3 Amp</dd>
+      </dl>
 
       SPLAT! has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request.
   - type: downloads
+    intro_content: |
+      ## Video and downloads
+
+      [Watch the SPLAT! demonstration on YouTube](https://www.youtube.com/watch?v=lnbYtU7vJVo)
     items:
       - file: /files/ProductInfo_SPLAT.pdf
         label: Product Info Sheet
@@ -76,7 +79,9 @@ blocks:
         label: Risk Assessment
   - type: cta
     content: |
-      *For more information or to purchase a SPLAT! Mono game please contact us on +44 (0) 7775 781530, email us at info@wibblejellygames.com* or press the button.
+      To ask a question or order SPLAT! Mono, [email us](mailto:info@wibblejellygames.com) or call:
+
+      <a class="purchase-phone" href="tel:+447775781530">+44 (0) 7775 781530</a>
     button:
       text: Contact Us About SPLAT! Mono
       href: "#enquiry"

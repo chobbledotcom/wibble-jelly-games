@@ -24,7 +24,8 @@
     @include two-column-split;
   }
 
-  .split--reverse,
+  .split--reverse:not(.split--figure-first),
+  .split--figure-first:not(.split--reverse),
   .split-callout--reverse {
     @include breakpoint.up("md") {
       > :first-child {

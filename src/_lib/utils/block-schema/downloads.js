@@ -19,7 +19,12 @@ export const fields = {
   intro_content: INTRO_CONTENT_FIELD,
   items: {
     ...objectList("Downloads", {
-      file: str("File Path (e.g. /files/guide.pdf)", { required: true }),
+      file: {
+        type: "file",
+        label: "Download file",
+        required: true,
+        options: { media: "files" },
+      },
       label: str("Label", { required: true }),
     }),
     required: true,

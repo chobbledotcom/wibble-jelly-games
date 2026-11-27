@@ -18,12 +18,10 @@ blocks:
     items:
       - question: When Will My Order Be Sent?
         answer: |
-          Most of the games and activities we offer for sale are built to order, we aim to dispatch orders within 10 working days (Monday to Friday). Whilst we aim to hold all the parts needed to manufacture the games in stock, we are dependent on suppliers for some items and this may extend the delivery time. When you place an order we will advice you on the expected delivery date.
-      - question: What are the Delivery Costs
+          We build most games and activities to order and aim to dispatch them within 10 working days (Monday to Friday). We aim to keep the parts in stock, but supplier delays may affect delivery. We will advise you of the expected delivery date when you place an order.
+      - question: What are the delivery costs?
         answer: |
           Where goods are purchased, most orders are sent using a courier and will need signing for. Delivery charges vary greatly depending on the size of the item being purchased and where it is to be sent, you will be advised of delivery costs when you place your order.
-
-          For activities that are hired they will generally be delivered and collected using our own transport, delivery costs will be advised at the time of placing your order and depend on how far we need to travel.
       - question: Do you ship to international destinations?
         answer: |
           Yes we do ship to international destinations. Please [contact us](/contact-form-games-sales/) for delivery outside of the UK and we will advise you of any additional postage costs. Unfortunately, we are unable to ship to North America.
@@ -41,5 +39,5 @@ blocks:
           We design and manufacture all of our games ourselves so can easily alter or customise games to suit your requirements. [Contact us](/contact-form-games-sales/) for a chat and a free quote.
       - question: Do you have a shop I can visit?
         answer: |
-          Sorry we are an internet based business and don’t have a retail outlet, we manufacture all of our games to order so don’t keep any stock of games. However we attend the main industry trade shows such as INPAS in January and The Leisure Supplies Show in October so you may see us there, alternatively we may be able to arrange for a demo of one of our games for you. If you want to get hold of us please [contact us](/contact-form-games-sales/) for a chat and we will try and help you.
+          We don’t have a retail outlet. We generally build to order and usually have no more than one of each game in stock. You can try our games at industry trade shows such as the Event Hire Show in March and the Leisure Supplies Show in October. We may also be able to arrange a demo. [Contact us](/contact-form-games-sales/) to ask.
 ---

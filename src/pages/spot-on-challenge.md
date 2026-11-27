@@ -7,10 +7,12 @@ blocks:
     image: hardware-panel.jpg
     image_alt: Macro detail of the metal control panel on a games machine
     tint: true
-    badge: Games Sales · Built in Yorkshire
+    class: game-banner
+    badge: Hands-On Games - Built In Yorkshire
     content: |
       # Spot On! – Challenge
   - type: split-image
+    figure_first: true
     figure_src: /images/m_SpotOnChallenge-1.png
     figure_alt: Spot On! – Challenge
     content: |
@@ -30,9 +32,9 @@ blocks:
       Game throughput is high as the game is 2 player and each game lasts 45 seconds with players coming back time and time again as they try to beat each other and gain a High Score.
   - type: split-full
     left_content: |
-      #### ***Dimensions:***
+      ## Game dimensions
 
-      |   | Cased For Transport | Ready For Play |
+      | Measurement | Cased For Transport | Ready For Play |
       | --- | --- | --- |
       | Width | 65 cm | 65 cm |
       | Height | 113 cm | 113 cm |
@@ -41,22 +43,20 @@ blocks:
 
       Note: All dimensions and weights are approximate
     right_content: |
-      #### ***Power Requirements:***
+      ## Power requirements
 
-      Input Voltage: 90 – 264 VAC
-
-      Input Power: < 49 Watts
-
-      Fuse – Mains Lead: 3 Amp
+      <dl class="game-specs">
+        <dt>Input Voltage</dt><dd>90 – 264 VAC</dd>
+        <dt>Input Power</dt><dd>&lt; 49 Watts</dd>
+        <dt>Fuse – Mains Lead</dt><dd>3 Amp</dd>
+      </dl>
 
       Spot On! – Challenge has an IEC socket mounted on the back and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request. There is also a volume control in a recessed panel on the back.
-  - type: downloads
-    items:
-      - file: /files/RA_SpotOn.pdf
-        label: Risk Assessment
   - type: cta
     content: |
-      *For more information or to purchase a Spot On! – Challenge game please contact us on +44 (0) 7775 781530, email us at info@wibblejellygames.com* or press the button.
+      To ask a question or order Spot On! – Challenge, [email us](mailto:info@wibblejellygames.com) or call:
+
+      <a class="purchase-phone" href="tel:+447775781530">+44 (0) 7775 781530</a>
     button:
       text: Contact Us About Spot On! – Challenge
       href: "#enquiry"

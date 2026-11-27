@@ -84,6 +84,7 @@ describe("eleventyComputed.blocks", () => {
       type: "split-image",
       content: "## Section Heading",
       figure_src: "/images/example.jpg",
+      figure_first: false,
       reverse: false,
       reveal_figure: "scale",
       reveal_content: "left",

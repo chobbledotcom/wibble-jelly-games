@@ -277,11 +277,6 @@
 
     > a {
       flex: 1;
-
-      // Hide the CSS caret from hover mode; the button replaces it
-      &::after {
-        display: none;
-      }
     }
   }
 
@@ -345,9 +340,20 @@
 
   margin-bottom: calc(#{$gap} / 2);
 
-  // First-level items with children: add caret to link
-  .site-menu > ul > li:has(> ul) > a {
+  // The click-mode button supplies its own caret.
+  .site-menu > ul > li:has(> ul):not(:has(> .nav-caret)) > a {
     @include nav-caret;
+  }
+
+  // Desktop dropdowns sit outside the row; keep the link and caret together.
+  .site-menu > ul > li:has(> .nav-caret) {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+
+    > a {
+      flex: none;
+    }
   }
 
   ul {

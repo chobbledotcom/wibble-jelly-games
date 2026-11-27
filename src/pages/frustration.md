@@ -11,10 +11,12 @@ blocks:
     image: hardware-panel.jpg
     image_alt: Macro detail of the metal control panel on a games machine
     tint: true
-    badge: Games Sales · Built in Yorkshire
+    class: game-banner
+    badge: Hands-On Games - Built In Yorkshire
     content: |
       # Frustration
   - type: split-image
+    figure_first: true
     figure_src: /images/Frustration2_resizeimage.png
     figure_alt: Frustration 2
     content: |
@@ -25,15 +27,13 @@ blocks:
       Suitable for teenagers and adults and great at any fun day, corporate event, wedding, youth club, birthday party or any other event you may be having. The ball is contained within the game so won’t get lost and it sets up in seconds.
 
       Game throughput is high as each round generally lasts a few seconds, with players coming back time and time again as they nearly manage to do it.
-
-      This game is great at any fun day, corporate event, wedding, youth club, birthday party or any other event you may be having.
     button:
       text: Contact Us About Frustration
       href: "#enquiry"
       variant: primary
   - type: markdown
     content: |
-      #### ***Tournament Suggestions:***
+      ## Tournament suggestions
 
       Frustration can be used in a number of ways.
 
@@ -41,29 +41,32 @@ blocks:
       - Each player is given a limited number of goes to try and balance the ball, the winner uses the least number of attempts.
   - type: split-full
     left_content: |
-      #### ***Game Dimensions:***
+      ## Game dimensions
 
-      | Width: | 80 cm |
-      | --- | --- |
-      | Height: | 65 cm |
-      | Depth: | 15 cm |
-      | Weight: | 8 kg |
+      <dl class="game-specs">
+        <dt>Width</dt><dd>80 cm</dd>
+        <dt>Height</dt><dd>65 cm</dd>
+        <dt>Depth</dt><dd>15 cm</dd>
+        <dt>Weight</dt><dd>8 kg</dd>
+      </dl>
 
       Note: All dimensions and weights are approximate
     right_content: |
-      #### ***Power Requirements:***
+      ## Power requirements
 
-      | Input Voltage: | No Power Required |
-      | --- | --- |
-      | Input Power: |   |
-      | Fuse – Mains Lead: |   |
+      <dl class="game-specs">
+        <dt>Input Voltage</dt><dd>No Power Required</dd>
+      </dl>
   - type: downloads
+    intro_content: "## Downloads"
     items:
       - file: /files/ProductInfo_Frustration.pdf
         label: Product Info Sheet
   - type: cta
     content: |
-      *For more information or to purchase a Frustration game please contact us on +44 (0) 7775 781530, email us at info@wibblejellygames.com* or press the button.
+      To ask a question or order Frustration, [email us](mailto:info@wibblejellygames.com) or call:
+
+      <a class="purchase-phone" href="tel:+447775781530">+44 (0) 7775 781530</a>
     button:
       text: Contact Us About Frustration
       href: "#enquiry"

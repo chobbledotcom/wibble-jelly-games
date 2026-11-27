@@ -11,31 +11,29 @@ blocks:
     image: hardware-hero.jpg
     image_alt: Close-up of magenta arcade buttons and machined aluminium knobs on a games machine
     tint: true
+    class: home-banner
     badge: Hands-on games · Built in Yorkshire
     content: |
       # WibbleJelly Games
 
-      We design and build games for the activities hire trade. They are compact, quick to set up and economical to run, and each one is tested at camps and fetes before it goes on sale.
-
-      If you have an idea for a game, we also design and build custom machines. Tell us what you have in mind.
+      We design and build games for the activities hire trade. They are compact, quick to set up and economical to run.
     buttons:
       - text: See the games
         href: /games-sales/
         variant: primary
-      - text: Ask about a custom build
-        href: /contact/
-        variant: secondary
+        size: lg
   - type: image-cards
+    intro_content: "## Games from the workshop"
     items:
-      - image: SPLAT_Classic.png
+      - image: hardware-panel.jpg
         name: Games Sales
-        description: WibbleJelly Games design and manufacture innovative games that are compact, easy to set up and economical to run.
+        description: Browse the full range of games we build in Yorkshire for the activities hire trade.
         link: /games-sales/
       - image: StopTheClock.png
         name: Stop The Clock
-        description: All you have to do is press the big red button once to start the timer and then press the button a second time to stop the clock EXACTLY 10.00 seconds later, what could be simpler!
+        description: Start the timer with the red button. Can you hit it again at exactly 10 seconds?
         link: /stop-the-clock/
       - image: Frustration2_resizeimage.png
         name: Frustration
-        description: Simple in concept but frustratingly difficult to master!
+        description: Guide a ball along a rocking beam without letting it fall.
         link: /frustration/

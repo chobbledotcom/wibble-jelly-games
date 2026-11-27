@@ -15,7 +15,7 @@ blocks:
     content: |
       # Contact
 
-      Questions about a game, a custom build or an order? Email [info@wibblejellygames.com](mailto:info@wibblejellygames.com) or call [+44 (0) 7775 781530](tel:+447775781530).
+      Get in touch for game sales, order enquiries and support.
   - type: snippet
     reference: contact-form
   - type: features
@@ -27,7 +27,7 @@ blocks:
         description: Wayside Cottage, Spittal, Fangfoss, York, YO41 5QR, United Kingdom.
       - icon: hugeicons:clock-01
         name: Opening hours
-        description: Monday to Friday, 9:00–18:00 (GMT/BST/UTC).
+        description: Monday to Friday, 9:00–18:00 UK time.
       - icon: hugeicons:building-02
         name: Company records
         description: WibbleJelly Games is the trading name of WibbleJelly Ltd, registered in England No. 6951967.

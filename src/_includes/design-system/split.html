@@ -15,7 +15,7 @@ Parameters (via block object):
     - block.button: Optional button object { text, href, variant, size }
 
   Figure fields per block type:
-    split-image:        figure_src, figure_alt, figure_caption
+    split-image:        figure_src, figure_alt, figure_caption, figure_first, price
     split-code:         figure_filename, figure_code, figure_language
     split-icon-links:   figure_items (array of {icon, text, url})
     split-html:         figure_html
@@ -24,8 +24,11 @@ Parameters (via block object):
   that block's intro_content and reveal do not apply.
 {%- endcomment -%}
 
-<div class="split{% if block.reverse %} split--reverse{% endif %}">
-  {%- include "design-system/split-article.html" -%}
+<div class="split{% if block.reverse %} split--reverse{% endif %}{% if block.figure_first %} split--figure-first{% endif %}">
+  {%- capture article -%}
+    {%- include "design-system/split-article.html", block: block, price: block.price -%}
+  {%- endcapture -%}
+  {%- unless block.figure_first -%}{{ article }}{%- endunless -%}
   <figure data-reveal="{{ block.reveal_figure }}">
     {%- case block.type -%}
       {%- when "split-image" -%}
@@ -43,4 +46,5 @@ Parameters (via block object):
         {{ block.figure_html }}
     {%- endcase -%}
   </figure>
+  {%- if block.figure_first -%}{{ article }}{%- endif -%}
 </div>
