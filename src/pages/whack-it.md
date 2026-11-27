@@ -15,9 +15,14 @@ blocks:
     badge: Hands-On Games - Built In Yorkshire
     content: |
       # Whack It!
-  - type: markdown
+  - type: split-image
+    figure_first: true
+    figure_src: WhackIt.png
+    figure_alt: Red and white Whack It! board with four sets of silver plates and lights
     content: |
-      ![Whack It! game](/images/WhackIt.png)
+      ## About Whack It!
+
+      This is the Whack It! board from the workshop. For gameplay details, dimensions and a quote, get in touch below.
   - type: cta
     content: |
       To ask about Whack It!, [email us](mailto:info@wibblejellygames.com) or call:

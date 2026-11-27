@@ -118,6 +118,11 @@ body.design-system {
   outline-offset: 2px;
 }
 
+.design-system nav.site-nav .site-logo img {
+  width: min(15rem, 57vw);
+  height: auto;
+}
+
 .design-system nav.site-nav .site-title {
   font-family: var(--font-family-wordmark);
   font-size: 1.7rem;

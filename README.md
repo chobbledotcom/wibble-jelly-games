@@ -21,10 +21,10 @@ Forked from CfA Static. Template updates arrive only through a reviewed
   features: `permalinks` and `redirects` enabled; `faqs`, `galleries`,
   `external_navigation_urls`, `no_index` disabled (no source feature needs
   them). Set via `npm run customise-cms`.
-- **Identity**: `src/_data/site.json` controls the site name and canonical URL.
-  The masthead uses a text wordmark in Bauhaus 93 when installed locally, with
-  Karla as the fallback. For exact rendering on all devices, use approved
-  wordmark artwork or a licensed webfont supplied by the owner.
+- **Identity**: `src/_data/site.json` controls the site name, canonical URL and
+  masthead image. The logo is Nick’s original Bauhaus wordmark artwork with
+  the white backing removed. It renders without needing the Bauhaus 93 font
+  installed or hosted.
 - **Theme**: `src/css/theme.scss` uses warm paper surfaces with the site’s
   magenta and navy. Headings and body text use self-hosted Karla; labels use
   IBM Plex Mono. Game photos precede the description on narrow screens, while
@@ -115,9 +115,9 @@ produces a static `_site/` directory — there is no application server.
 be overridden per environment; a Pages project subpath would additionally need
 `PATH_PREFIX`.
 
-- Before changing the web records, check that mail routing does not depend on
-  the web hostname. The current MX points to `mail.wibblejellygames.com`,
-  which has its own A record. Leave the mail records and nameservers
+- The custom domain still serves WordPress. At cutover, change only the web
+  records for `wibblejellygames.com` and `www`. Keep the existing MX and the
+  separate A record for `mail.wibblejellygames.com`, and leave nameservers
   unchanged. Enable HTTPS for the new site and configure `fetefun.co.uk` as
   a separate redirect to `https://wibblejellygames.com/fete-fun/`.
 - The Pages build reads the `FORMSPARK_FORM_ID` GitHub Actions repository

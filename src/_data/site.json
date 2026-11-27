@@ -2,6 +2,7 @@
 	"name": "WibbleJelly Games",
 	"url": "https://wibblejellygames.com",
 	"description": "Hands on games and activities for all ages",
+	"logo": "/images/wibblejelly-wordmark.png",
 	"socials": {},
 	"cms_config": {
 		"collections": [
