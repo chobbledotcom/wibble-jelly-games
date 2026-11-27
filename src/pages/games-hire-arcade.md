@@ -16,8 +16,9 @@ blocks:
     content: |
       # Arcade Games
 
-      We can provide an amusement arcade equipped with both modern arcade games and the fun penny-arcade-type games from yesteryear.
+      Our past arcade setups have mixed electronic games with traditional penny-arcade games. Ask which games are available for your event.
   - type: image-cards
+    intro_content: "## Arcade games and stalls"
     image_aspect_ratio: "4/3"
     items:
       - image: SPLAT_Classic.png
@@ -44,7 +45,7 @@ blocks:
         description: Roll the ball up the slope. The higher it goes, the more points you score, but go too far and you lose the lot.
       - image: JungleParty.jpg
         name: Jungle Party
-        description: A fun, wacky four-player console game. Who will be King of the Jungle?
+        description: A four-player console game with a jungle theme.
       - image: SpiderStompin.jpg
         name: Spider Stompin
         description: Players stomp on seven spiders as they light up, with music and encouraging sound effects.
@@ -53,7 +54,7 @@ blocks:
         description: Toss wiffle balls at a board of holes. The red holes are the winners.
       - image: DownTheClowns.jpg
         name: Down The Clowns
-        description: A clown-themed arcade machine from the hire collection.
+        description: A clown-themed arcade game.
   - type: callout
     variant: info
     name: Arcade games for sale and for hire

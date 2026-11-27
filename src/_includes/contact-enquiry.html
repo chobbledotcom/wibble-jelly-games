@@ -1,8 +1,8 @@
 <div class="enquiry" id="enquiry">
   <div class="enquiry__intro">
-    <h2>{% if enquiryIsHire %}Games hire enquiry{% else %}Enquiries{% endif %}</h2>
+    <h2>{% if enquiryIsHire %}Event details{% else %}Enquiries{% endif %}</h2>
     {%- if enquiryIsHire -%}
-      <p>Tell us the date, location and rough number of participants. We will confirm what we can provide.</p>
+      <p>Tell us your date, location and approximate group size. We’ll let you know what’s available.</p>
     {%- else -%}
       <p>Tell us which game you’re interested in or what you need help with.</p>
     {%- endif -%}
@@ -17,7 +17,7 @@
     >
       <input type="hidden" name="_email.subject" value="{% if enquiryIsHire %}WibbleJelly Games hire enquiry{% else %}WibbleJelly Games website enquiry{% endif %}: {{ name | escape }}">
       <input type="hidden" name="_feedback.success.title" value="Thanks for getting in touch">
-      <input type="hidden" name="_feedback.success.message" value="{% if enquiryIsHire %}Your games hire enquiry has been sent to WibbleJelly Games.{% else %}Your enquiry has been sent to WibbleJelly Games.{% endif %}">
+      <input type="hidden" name="_feedback.success.message" value="Your enquiry has been sent to WibbleJelly Games.">
       <input type="hidden" name="_feedback.error.message" value="Please try again. If the problem continues, contact WibbleJelly Games by phone or email.">
       {%- if enquiryIsHire -%}
         <input type="hidden" name="enquiry_type" value="Games hire">
@@ -34,7 +34,7 @@
       </div>
       <div class="contact-form__row">
         <label class="field">
-          <span>Phone number</span>
+          <span>Phone number{% if enquiryIsHire %} (optional){% endif %}</span>
           <input type="tel" name="phone" autocomplete="tel"{% unless enquiryIsHire %} required{% endunless %}>
         </label>
         {%- if enquiryIsHire -%}
@@ -61,32 +61,30 @@
             <input type="text" name="event_location" placeholder="Town or venue" required>
           </label>
           <label class="field">
-            <span>Anticipated participants</span>
+            <span>Estimated number of participants</span>
             <input type="number" name="participants" min="1" step="1" inputmode="numeric" required>
           </label>
         </div>
         <fieldset class="contact-form__checks">
-          <legend>Age of participants (tick all that apply)</legend>
+          <legend>Age groups (optional, tick all that apply)</legend>
           <div class="contact-form__check-grid">
-            <label><input type="checkbox" name="age_groups" value="6 to 8 (Beavers / Rainbows)"> 6 to 8 (Beavers / Rainbows)</label>
-            <label><input type="checkbox" name="age_groups" value="8 to 10 (Cubs / Brownies)"> 8 to 10 (Cubs / Brownies)</label>
-            <label><input type="checkbox" name="age_groups" value="10 to 14 (Scouts / Guides)"> 10 to 14 (Scouts / Guides)</label>
-            <label><input type="checkbox" name="age_groups" value="14 to 18 (Explorers / Rangers)"> 14 to 18 (Explorers / Rangers)</label>
-            <label><input type="checkbox" name="age_groups" value="Adults"> Adults</label>
+            <label><input type="checkbox" name="age_groups.under_6" value="Under 6"> Under 6</label>
+            <label><input type="checkbox" name="age_groups.6_to_8" value="6 to 8"> 6 to 8</label>
+            <label><input type="checkbox" name="age_groups.9_to_10" value="9 to 10"> 9 to 10</label>
+            <label><input type="checkbox" name="age_groups.11_to_14" value="11 to 14"> 11 to 14</label>
+            <label><input type="checkbox" name="age_groups.15_to_17" value="15 to 17"> 15 to 17</label>
+            <label><input type="checkbox" name="age_groups.18_and_over" value="18 and over"> 18 and over</label>
           </div>
         </fieldset>
       {%- endif -%}
       <label class="field">
-        <span>Message</span>
-        <textarea name="message" rows="5"{% if enquiryIsHire %} placeholder="Activities you are interested in, space available, or anything else we should know"{% else %} required{% endif %}></textarea>
+        <span>{% if enquiryIsHire %}Anything else we should know? (optional){% else %}Message{% endif %}</span>
+        <textarea name="message" rows="5"{% if enquiryIsHire %} placeholder="For example, your preferred activities or the space available"{% else %} required{% endif %}></textarea>
       </label>
       <div class="contact-form__footer">
         <button class="btn btn--primary" type="submit" disabled>Send enquiry</button>
         <div class="form-note">
           <p>See our <a href="/privacy-policy/">privacy policy</a> for how we use your details.</p>
-          {%- if enquiryIsHire -%}
-            <p>Read the <a href="/terms-conditions-games-hire/">events and games hire terms</a> before booking.</p>
-          {%- endif -%}
           <p data-enquiry-status role="status"></p>
           <noscript><p>The online form needs JavaScript. You can still email or call us.</p></noscript>
         </div>

@@ -1,11 +1,11 @@
 ---
 name: Games Hire
 meta_title: Games Hire – Fundays, Camps and Jamborees – WibbleJelly Games
-meta_description: Hands-on games and activities for fundays, camps, jamborees and events, including arcade games, team games, wet and wild activities and side stalls.
+meta_description: Ask about games hire for fun days, camps and jamborees, and browse examples of activities we’ve supplied.
 permalink: /games-hire/
 eleventyNavigation:
   key: Games Hire
-  order: 3
+  order: 2.5
 blocks:
   - type: image-background
     image: SausageRacing.jpg
@@ -15,53 +15,45 @@ blocks:
     content: |
       # Games Hire
 
-      Hands-on games and activities for fundays, camps and jamborees. We design and build our own games, and we also hire out games and equipment for events.
+      Ask about games and equipment for fun days, camps and jamborees. The activities below show what we have supplied in the past; check with us before planning around any of them.
   - type: markdown
     content: |
-      We have experience of running and organising activities at some of the largest Scout camps in the country, and we can provide activities anywhere in the country. You provide the staff to run them, which keeps the cost down.
-
-      We pride ourselves on having a range of unusual activities. If you want a common-or-garden bouncy castle, we are not the right people. If you want catapult ranges, rubber-band guns, inflatable racing sausages or an amusement arcade, get in touch.
+      We’ve organised activities at large Scout camps. For self-run hire, your event team provides the people to run the activities; ask us what staffing and space each activity needs.
   - type: image-cards
-    intro_content: "## What we can provide"
+    intro_content: "## Activities we’ve supplied"
     image_aspect_ratio: "4/3"
     items:
       - image: WigglyWire.jpg
         name: Arcade Games
-        description: An amusement arcade with electronic games and the fun penny-arcade-style games of yesteryear.
+        description: Electronic games and traditional penny-arcade stalls.
         link: /games-hire/arcade/
       - image: JalopyRacing.jpg
         name: Team Games
         description: Inflatable sausages, giant balls, jalopies, mop hockey and other team-building activities.
         link: /games-hire/team-games/
       - image: MopHockey.jpg
-        name: Wet And Wild
+        name: Wet and Wild
         description: Soapy tarp games, sponge throwing and other activities for a warm day.
         link: /games-hire/wet-and-wild/
       - image: CatapultRange.jpg
-        name: Fun At The Fair
+        name: Fun at the Fair
         description: Catapult ranges, rubber-band guns, coconut shy, tin can alley and traditional side stalls.
         link: /games-hire/fun-at-the-fair/
-      - image: hardware-clean.jpg
-        name: Crafts
-        description: A craft package with the materials, made-up examples and instructions for adult helpers.
-        link: /games-hire/crafts/
-      - image: hardware-buttons.jpg
-        name: Wet Weather Programme
-        description: A box of indoor games that keeps around 500 participants occupied for three hours.
-        link: /games-hire/wet-weather/
-  - type: markdown
-    content: |
-      > “On behalf of all the girls and leaders that took part in our Get Together event, thank you so much for spending the afternoon with us and providing so much activity equipment. The girls and leaders all thoroughly enjoyed themselves and were all bubbling about it at their meetings during the next week.”
-      >
-      > — Ester Lewis, Kennet Vale District Guides
+  - type: features
+    intro_content: "## Indoor activities"
+    items:
+      - name: Crafts
+        description: Materials, finished examples and instructions for adult helpers. [See craft pack ideas](/games-hire/crafts/).
+      - name: Wet-weather programme
+        description: Indoor games with printed sheets, counters and dice. [See wet-weather activities](/games-hire/wet-weather/).
   - type: callout
     variant: info
     name: Check availability for your date
     content: |
-      Hire availability, travel and the exact activity list depend on the date and location. Some activities use bought-in equipment. Tell us the date, location and rough number of participants and we will confirm what we can provide. See the [events and games hire terms](/terms-conditions-games-hire/).
+      Hire is limited. We’ll confirm which activities are available, what they cost and which terms apply before you book. You can also read the [archived hire terms](/terms-conditions-games-hire/) for reference.
   - type: cta
     content: |
-      Ready to talk about your event? Send us the date, location and participant numbers.
+      Tell us your date, location and approximate group size.
     button:
       text: Enquire about games hire
       href: /contact-form-games-hire/

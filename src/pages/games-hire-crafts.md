@@ -8,22 +8,17 @@ eleventyNavigation:
   parent: Games Hire
   order: 5
 blocks:
-  - type: image-background
-    image: hardware-clean.jpg
-    image_alt: Close-up of a machined aluminium knob and toggle switches
-    tint: true
-    badge: Games hire · Crafts
+  - type: hero
+    badge: Games hire
     content: |
       # Crafts
 
-      Craft activities form an important and fun part of many camps. We can provide a craft package that we think is a bit different.
+      Examples of craft packs we’ve put together for camps and events.
   - type: markdown
     content: |
-      You will not find colouring sheets and glitter in our craft tent.
+      Previous packs included materials, a finished example and instructions for adult helpers. The event team provided tables and a covered space.
 
-      Our craft packs come complete with everything needed for the activity, including made-up examples and instruction sheets for the adult helpers. All you need to provide is a few tables in a mess tent.
-
-      Tell us the age range and number of participants and we will put together a package for your event.
+      Tell us your group’s age range and size so we can discuss what would suit them.
   - type: cta
     content: |
       Ask about a craft package for your camp or event.

@@ -54,7 +54,7 @@ blocks:
         <dt>Weight</dt><dd>15 kg</dd>
       </dl>
 
-      Note: All dimensions and weights are approximate
+      Dimensions and weight are approximate. The older product sheet lists a cased depth of 18 cm. If yours needs to fit existing transport or storage, ask us to confirm the measurements before ordering.
 
       Model code: G005.
     right_content: |

@@ -25,7 +25,7 @@ blocks:
     variant: info
     name: Past games and games hire
     content: |
-      Looking for a game that is no longer in the main range? [See past games](/past-games/) for Barnyard Banter, Timer, Sonic Strike and Rail Rider.
+      Looking for a model that is no longer in the main range? [Browse past games and downloads](/past-games/).
 
-      For event and camp hire, see [Games Hire](/games-hire/).
+      Planning an event? [Check games hire options](/games-hire/).
 ---

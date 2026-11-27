@@ -1,7 +1,7 @@
 ---
 name: Camp Themes
-meta_title: Camp Themes – 30 Ideas For Camps and Jamborees – WibbleJelly Games
-meta_description: Thirty camp theme ideas for Scout camps, jamborees, fundays and school fetes, grouped by period, adventure and travel.
+meta_title: Camp Theme Ideas for Camps and Jamborees – WibbleJelly Games
+meta_description: Theme ideas for Scout camps, jamborees, fun days and school fetes, grouped by history, adventure and setting.
 permalink: /camp-themes/
 eleventyNavigation:
   key: Camp Themes
@@ -16,20 +16,17 @@ blocks:
     content: |
       # Camp Themes
 
-      A theme is often a good starting point for working out which activities will make a memorable camp, funday or fete.
+      Pick a theme to help tie together your activities, decorations and games.
   - type: markdown
     content: |
-      To everyone who has agreed to organise the activities for a family funday, jamboree, camp, school fete or village fete and does not know where to begin: help is at hand.
+      Use these ideas as a starting point. Pick a theme that suits your site, age range and programme.
 
-      Here is a list of possible camp themes, grouped roughly by setting. Use them as a starting point and adapt them to your site, age range and programme.
+      ## History and legends
 
-      ## Historic
-
-      - Historic
       - Pirate
       - Roman
       - Medieval, Camelot or Knights
-      - Wild West, Cowboys and Indians
+      - Wild West
       - Aztecs
       - Egyptians
       - Valhalla Vikings
@@ -38,7 +35,7 @@ blocks:
       ## Futuristic
 
       - Space
-      - Mission To Mars
+      - Mission to Mars
       - Star Wars
 
       ## Adventure
@@ -50,14 +47,14 @@ blocks:
 
       ## Travel
 
-      - Safari or Africa
+      - Wildlife safari
       - Explorers
-      - Round The World
-      - Hawaiian Hula Beach Party
+      - Round the world
+      - Beach party
 
-      ## Misc.
+      ## Other themes
 
-      - Harry Potter, Witches and Warlocks, Hocus Pocus or a Sorting Hat radio
+      - Magic school, witches and wizards
       - Circus or Carnival
       - Wet And Wild
       - Back To Basics, Rumble In The Jungle or I'm A Scout Get Me Out Of Here
@@ -68,12 +65,5 @@ blocks:
       - Cartoons
       - Superheroes
 
-      If you need games and activities to go with the theme, see [Games Hire](/games-hire/) or the [fete game ideas](/fete-game-ideas/).
-  - type: cta
-    content: |
-      Planning a camp or a fete and need activities to fit the theme? Tell us the date, location and participant numbers.
-    button:
-      text: Enquire about games hire
-      href: /contact-form-games-hire/
-      variant: primary
+      Once you’ve picked a theme, [browse fete game ideas](/fete-game-ideas/) for activities you can make or run yourself.
 ---

@@ -268,7 +268,7 @@ body.design-system {
   .site-menu > ul {
     @media (width >= 769px) and (width <= 1279px) {
       flex-wrap: wrap;
-      gap: 0 1.5rem;
+      gap: 0 0.5rem;
       justify-content: center;
     }
 
@@ -936,13 +936,18 @@ body.design-system {
   box-shadow: 8px 8px 0 var(--color-tint);
 }
 
-.design-system .contact-form__row {
+.design-system .contact-form__row,
+.design-system .contact-form__check-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.design-system .contact-form__row {
   gap: var(--space-md);
 }
 
 .design-system .contact-form__checks {
+  min-inline-size: 0;
   margin: 0;
   padding: 0;
   border: 0;
@@ -954,20 +959,24 @@ body.design-system {
   }
 
   label {
+    cursor: pointer;
     display: flex;
     gap: 0.5rem;
     align-items: center;
   }
 
   input {
-    width: auto;
+    flex: none;
+
+    width: 1.125rem;
+    height: 1.125rem;
     margin: 0;
+
+    accent-color: var(--color-link);
   }
 }
 
 .design-system .contact-form__check-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.5rem var(--space-md);
 }
 

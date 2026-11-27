@@ -16,8 +16,9 @@ blocks:
     content: |
       # Team Games
 
-      Fun team-building games and activities suitable for all ages.
+      Team races and group games we’ve supplied. Ask which ones suit your group’s age range, numbers and venue.
   - type: image-cards
+    intro_content: "## Team activities"
     image_aspect_ratio: "4/3"
     items:
       - image: MopHockey.jpg

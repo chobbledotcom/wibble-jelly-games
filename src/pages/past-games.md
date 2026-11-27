@@ -8,20 +8,17 @@ eleventyNavigation:
   parent: Games Sales
   order: 10
 blocks:
-  - type: image-background
-    image: hardware-panel.jpg
-    image_alt: Close-up of the metal control panel on a WibbleJelly games machine
-    tint: true
+  - type: hero
     badge: Games archive · Support
     content: |
       # Past games
 
-      Games leave the catalogue for different reasons: a design is retired, a part becomes hard to source, or a game evolves into something better. These are the ones that are no longer in the main range.
+      Product information and downloads for games no longer in the sales catalogue.
   - type: callout
     variant: info
     name: Manuals, spares and support
     content: |
-      If you own one of these games, we may still be able to help with manuals, spares or advice. Contact us with the model code and a photo of the unit.
+      If you own one of these games, we may still be able to help. Have the model code and a photo of the unit ready when you get in touch.
   - type: split-image
     figure_first: true
     figure_src: /images/BarnyardBanter.png
@@ -29,17 +26,15 @@ blocks:
     content: |
       ## Barnyard Banter
 
-      **Model G023.** Barnyard Banter is a fun and educational game designed for young children. Press the animal shapes or the tractor to hear the sound they make.
+      **Model G023.** Press an animal shape or the tractor to hear its sound.
 
       The game is covered in foam padding. If it has not been played with for a little while, it will randomly play one of its noises to attract children. It is designed to be wall mounted, and is suited to soft play centres and nurseries.
 
       Other themes were available, including cars and trucks, space, city sounds and jungle animals.
 
-      **Dimensions:** 100 cm wide × 50 cm high × 20 cm deep; 15 kg.
+      **Dimensions and weight:** The product sheet and the old listing disagree. Measure and weigh your unit before planning a wall mounting.
 
       **Power:** 90–264 VAC, <49 W, 3 A fuse. IEC socket on the bottom or back; UK mains lead supplied.
-
-      Barnyard Banter is not currently in the catalogue. Contact us to ask about support or whether it can still be built.
   - type: downloads
     intro_content: |
       ### Barnyard Banter downloads
@@ -53,7 +48,7 @@ blocks:
     content: |
       ## Timer
 
-      **Model G017.** Timer is currently unavailable while it is being redesigned.
+      **Model G017.**
 
       The Timer is battery powered and ideal for timing participants or entrants in competitions such as It's A Knock Out, or on assault courses. It is also useful for counting down the time remaining for activities such as quad bikes or go karts.
 
@@ -61,7 +56,7 @@ blocks:
 
       **Dimensions:** 15 cm wide × 20 cm long × 15 cm high; 2 kg.
 
-      **Power:** 90–264 VAC, 36 W. UK-style mains adapter supplied.
+      **Charger:** 90–264 VAC, 36 W. Supplied with a UK plug.
   - type: gallery
     aspect_ratio: "4/3"
     items:
@@ -84,19 +79,17 @@ blocks:
     content: |
       ## Sonic Strike
 
-      **Model G011.** Can you be the first to press the button when the circle of lights stops spinning? Too soon and you will be frozen out. A fun 2–4 player fast reaction game.
+      **Model G011.** A reaction game for two to four players. Press the button when the lights stop spinning. Press too soon and you’re frozen out.
 
-      Sonic Strike is built into a sturdy flight case and is mains powered. It is no longer in the current range.
+      Sonic Strike is built into a flight case and is mains powered.
   - type: markdown
     content: |
       ## Rail Rider
 
-      **Model G021.** Simply balance the ball on the middle of the arm to win. Harder than it looks!
-
-      Rail Rider is the earlier balancing game that became [Frustration](/frustration/). See Frustration for the current version.
+      **Model G021.** Balance the ball on the middle of the arm to win. For a current balancing game, see [Frustration](/frustration/).
   - type: cta
     content: |
-      Need a manual, a spare part or advice about a game you own? [Contact us](/contact/) with the model code and a photo of the unit.
+      Need a spare part or help identifying your game?
     button:
       text: Contact us
       href: /contact/

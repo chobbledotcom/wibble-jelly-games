@@ -21,6 +21,8 @@ blocks:
         description: More than sixty stalls and sideshows from the original archive. [Browse ideas for games and stalls](/fete-game-ideas/).
       - name: How to run a fete
         description: A timeline from booking the date and licences to thanking the donors. [Read the fete planning guide](/how-to-run-a-fete/).
+      - name: Camp themes
+        description: Ideas for Scout camps, jamborees and fun days, from history and legends to science and adventure. [Browse camp theme ideas](/camp-themes/).
   - type: items
     collection: news
     filter:

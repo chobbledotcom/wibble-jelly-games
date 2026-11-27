@@ -1,29 +1,24 @@
 ---
 name: Wet Weather Programme
 meta_title: Wet Weather Programme – WibbleJelly Games
-meta_description: A box of indoor games that keeps around 500 participants occupied for three hours when the weather turns.
+meta_description: A wet-weather activity pack with indoor games, printed sheets, counters, dice and pencils for camps and events.
 permalink: /games-hire/wet-weather/
 eleventyNavigation:
   key: Wet Weather Programme
   parent: Games Hire
   order: 6
 blocks:
-  - type: image-background
-    image: hardware-buttons.jpg
-    image_alt: Close-up of amber and green illuminated arcade buttons
-    tint: true
-    badge: Games hire · Wet weather
+  - type: hero
+    badge: Games hire
     content: |
       # Wet Weather Programme
 
-      Not every camp is blessed with warm sunny days. What do you do with hundreds of participants when the heavens open and your carefully planned activities are washed out?
+      Indoor games for camps that need a wet-weather plan.
   - type: markdown
     content: |
-      Our Wet Weather Programme In A Box will keep around 500 participants occupied for three hours. All you need is some mess tents or marquees and our box for three hours of fun in the dry.
+      We’ve supplied wet-weather game packs for groups of around 500 over a three-hour session in mess tents or marquees.
 
-      The box contains lots of games that everyone knows, such as bingo, along with more unusual games such as Cows and Leopards and naval battle games. We provide the printed game sheets, counters, dice and pencils so the fun can start quickly.
-
-      We also bring refill packs of the games if more than one session is rained off.
+      Packs have included bingo, Cows and Leopards and naval battle games, with printed sheets, counters, dice and pencils. Tell us how many people and sessions you’re planning for so we can check what’s available.
   - type: cta
     content: |
       Ask about the Wet Weather Programme for your camp or event.

@@ -25,6 +25,8 @@ blocks:
       {% if formsparkFormId %}
       If you send an enquiry through the online form, [Formspark](https://formspark.io/legal/privacy-policy/) stores and forwards your name, email address, phone number, enquiry type and message on our behalf. It also processes technical details such as your IP address to filter spam and keep the form secure. Please do not include payment details in your message.
 
+      For a hire enquiry, this also includes the event date and location, estimated group size and any age bands you select. Please provide group information only, not names or other details that identify participants.
+
       We use [Botpoison](https://botpoison.com/legal/privacy-policy/) to check for automated submissions when you send the form. It processes your IP address for security and does not store anything in your browser.
       {% endif %}
 

@@ -16,15 +16,16 @@ blocks:
     content: |
       # Fun At The Fair
 
-      Traditional fete and side-stall games, with all the fun of the end of the pier.
+      Traditional fete games and side stalls we’ve supplied. Check availability and site requirements before planning your event.
   - type: image-cards
+    intro_content: "## Fairground games and stalls"
     image_aspect_ratio: "4/3"
     items:
       - image: CatapultRange.jpg
         name: Catapult Range
-        description: Fire ball bearings from catapults at tin cans and other targets in a large 8 m × 10 m × 3 m netted area.
+        description: A supervised target range in a netted enclosure. Ask about space and safety requirements.
       - image: RubberBandGuns.jpg
-        name: Rubberband Guns
+        name: Rubber-band Guns
         description: Rubber-band guns are used to shoot at balls balancing on a jet of air. The balls wobble and move up and down, so it is harder than it looks.
       - image: NerfGunRange.jpg
         name: Nerf Gun Range
@@ -37,7 +38,7 @@ blocks:
         description: Frisbees are thrown at targets in a large netted area to prevent stray frisbees.
       - image: CoconutShy.jpg
         name: Coconut Shy
-        description: Classic coconut shy with netting, hoops and wooden coconuts. Real coconuts available on request.
+        description: A coconut shy with netting, hoops and wooden coconuts.
       - image: StandUpBottle.jpg
         name: Stand Up Bottle
         description: Use a ring on a pole to stand a bottle upright. Trickier than it looks.
@@ -61,7 +62,7 @@ blocks:
         description: Classic Aunt Sally game.
   - type: markdown
     content: |
-      Also available: **Cover The Spot**, where you drop five smaller discs onto the large disc to cover it completely, and **Night Time Frisbee**, with light-up frisbees and LED-lit targets for playing after dark.
+      Past setups have also included **Cover the Spot**, a disc game, and **Night Time Frisbee**, with light-up discs and targets.
   - type: callout
     variant: info
     name: Bought-in equipment

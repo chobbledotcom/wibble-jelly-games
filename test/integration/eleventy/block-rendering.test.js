@@ -50,6 +50,9 @@ const getSite = useSharedSite({
     pageWithBlocks("enquiry", [
       { type: "include", file: "contact-enquiry.html" },
     ]),
+    pageWithBlocks("hire-enquiry", [
+      { type: "include", file: "contact-hire-enquiry.html" },
+    ]),
     pageWithBlocks("cta", [
       {
         type: "cta",
@@ -151,6 +154,23 @@ describe("schema defaults reach the templates", () => {
       '.contact-form select[name="enquiry_type"] option',
     );
     expect(options).not.toContain("Hire an activity");
+  });
+
+  test("a hire enquiry keeps multiple age bands in the submission", async () => {
+    const doc = await getSite().getDoc("hire-enquiry/index.html");
+    const form = doc.querySelector("form.contact-form");
+    const ageGroups = form.querySelectorAll('input[type="checkbox"]');
+    ageGroups[0].checked = true;
+    ageGroups[3].checked = true;
+
+    const data = new doc.defaultView.FormData(form);
+    expect(data.get("enquiry_type")).toBe("Games hire");
+    expect(
+      [...data.entries()].filter(([name]) => name.startsWith("age_groups.")),
+    ).toEqual([
+      ["age_groups.under_6", "Under 6"],
+      ["age_groups.11_to_14", "11 to 14"],
+    ]);
   });
 
   test("a reversed split reveals its text from the right", async () => {

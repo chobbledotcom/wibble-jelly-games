@@ -57,6 +57,10 @@ existing GitHub Pages workflow.
   Drag cards into order, or add one with a photo, title and link to the new
   game page. This updates both the homepage and Games Sales. To list a game
   in the Games Sales menu too, set **Parent menu key** to `Games Sales`.
+- **Keep sale and hire listings separate:** `/past-games/` holds archived
+  models and downloads; `/games-hire/` shows examples of past packages, not
+  stock or availability. The dedicated hire form uses the same Formspark
+  inbox as the sales form and labels the notification as a hire enquiry.
 - **Promote a game:** open **Pages → Home → Image Cards**. Keep the first card
   linked to `/games-sales/`; change the photo, name, description and link on
   either of the other two cards.

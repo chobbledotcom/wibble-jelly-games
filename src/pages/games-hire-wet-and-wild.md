@@ -16,8 +16,9 @@ blocks:
     content: |
       # Wet And Wild
 
-      Wet and wild games and activities suitable for all ages.
+      Outdoor water games we’ve supplied for warm days. Ask what is available and what suits your group.
   - type: image-cards
+    intro_content: "## Water games"
     image_aspect_ratio: "4/3"
     items:
       - image: MopHockey.jpg
@@ -31,7 +32,7 @@ blocks:
         description: Wet sponges are thrown and caught in a bowl fastened to another team member's head.
       - image: WalkThePlank.jpg
         name: Walk The Plank
-        description: Not so much walk the plank as run while everyone else throws wet sponges at you.
+        description: A team game with a plank and wet sponges.
   - type: cta
     content: |
       Ask about wet and wild activities for your event.

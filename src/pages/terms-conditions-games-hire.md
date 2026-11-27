@@ -1,20 +1,19 @@
 ---
-name: Terms and Conditions – Events and Games Hire
-meta_title: Terms and Conditions – Events and Games Hire – WibbleJelly Games
-meta_description: Terms and conditions for event and games hire from WibbleJelly Ltd, including deposits, damage, delivery and payment.
+name: Archived Hire Terms
+meta_title: Archived Events and Games Hire Terms – WibbleJelly Games
+meta_description: Archived events and games hire terms from WibbleJelly Ltd. Ask which terms apply before booking.
 permalink: /terms-conditions-games-hire/
 eleventyNavigation:
-  key: Terms and Conditions – Events and Games Hire
+  key: Archived Hire Terms
   parent: T&Cs
   order: 3
 blocks:
-  - type: image-background
-    image: hardware-clean.jpg
-    image_alt: Minimal close-up of a machined aluminium knob and toggle switches
-    tint: true
-    badge: Legal · WibbleJelly Ltd
+  - type: hero
+    badge: Legal archive · WibbleJelly Ltd
     content: |
-      # Terms and Conditions – Events and Games Hire
+      # Archived events and games hire terms
+
+      These terms are reproduced from the previous site for reference. For a new enquiry, [contact us](/contact-form-games-hire/) to confirm the terms that apply before booking.
   - type: markdown
     content: |
       ## Governing law and jurisdiction
@@ -63,5 +62,5 @@ blocks:
 
       ## Privacy policy
 
-      WibbleJelly Games, the trading name of WibbleJelly Ltd, does not store any financial details supplied to purchase goods from our website. Further details can be found in our [privacy policy](/privacy-policy/).
+      For how we handle enquiry details, see our [privacy policy](/privacy-policy/).
 ---
