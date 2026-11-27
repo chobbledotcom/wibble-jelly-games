@@ -8,8 +8,8 @@ eleventyNavigation:
   order: 1
 blocks:
   - type: image-background
-    image: hardware-buttons.jpg
-    image_alt: Macro detail of illuminated arcade buttons on a games machine
+    image: header-splat-mono.jpg
+    image_alt: Silver buttons joined by thin white lines on the black SPLAT! Mono board
     tint: true
     class: game-banner
     badge: Hands-On Games - Built In Yorkshire

@@ -8,8 +8,8 @@ eleventyNavigation:
   order: 5
 blocks:
   - type: image-background
-    image: hardware-panel.jpg
-    image_alt: Macro detail of the metal control panel on a games machine
+    image: header-frustration.jpg
+    image_alt: A ball on Frustration’s orange rocking beam in front of black wire rings
     tint: true
     class: game-banner
     badge: Hands-On Games - Built In Yorkshire

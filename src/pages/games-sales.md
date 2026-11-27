@@ -7,8 +7,8 @@ eleventyNavigation:
   order: 2
 blocks:
   - type: image-background
-    image: hardware-buttons.jpg
-    image_alt: Close-up of amber and green illuminated arcade buttons on a games machine
+    image: header-games-range.jpg
+    image_alt: Details from SPLAT! Classic, Frustration and Kaboom Space
     tint: true
     badge: For the activities hire trade
     content: |

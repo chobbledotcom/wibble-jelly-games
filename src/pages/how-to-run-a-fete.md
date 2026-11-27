@@ -9,8 +9,8 @@ eleventyNavigation:
   order: 2
 blocks:
   - type: image-background
-    image: hardware-clean.jpg
-    image_alt: Minimal close-up of a machined aluminium knob and toggle switches
+    image: CoconutShy.jpg
+    image_alt: A coconut shy set up on grass against orange netting
     tint: true
     badge: Fete planning · Christmas edition
     content: |

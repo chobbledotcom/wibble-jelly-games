@@ -7,8 +7,8 @@ eleventyNavigation:
   order: 5
 blocks:
   - type: image-background
-    image: hardware-clean.jpg
-    image_alt: Minimal close-up of a machined aluminium knob and toggle switches
+    image: header-stop-the-clock.jpg
+    image_alt: Amber timer display and circular red pushbutton on Stop The Clock
     tint: true
     badge: Family-run · Est. 2015
     content: |

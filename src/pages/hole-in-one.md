@@ -8,8 +8,8 @@ eleventyNavigation:
   order: 7
 blocks:
   - type: image-background
-    image: hardware-buttons.jpg
-    image_alt: Macro detail of illuminated arcade buttons on a games machine
+    image: header-hole-in-one.jpg
+    image_alt: A row of black target openings and red flags above the green Hole In One playing surface
     tint: true
     class: game-banner
     badge: Hands-On Games - Built In Yorkshire

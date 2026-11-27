@@ -5,8 +5,8 @@ permalink: /search/
 no_index: true
 blocks:
   - type: image-background
-    image: hardware-clean.jpg
-    image_alt: Minimal close-up of a machined aluminium knob and toggle switches
+    image: header-splat-mono.jpg
+    image_alt: Silver buttons joined by thin white lines on the black SPLAT! Mono board
     tint: true
     badge: Search the site
     content: |

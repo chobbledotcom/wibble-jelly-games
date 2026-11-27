@@ -8,8 +8,8 @@ eleventyNavigation:
   order: 6
 blocks:
   - type: image-background
-    image: hardware-panel.jpg
-    image_alt: Close-up of the metal control panel on a WibbleJelly games machine
+    image: header-splat-mono.jpg
+    image_alt: Silver buttons joined by thin white lines on the black SPLAT! Mono board
     tint: true
     badge: Family-run · Yorkshire
     content: |

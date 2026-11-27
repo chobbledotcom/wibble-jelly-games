@@ -8,8 +8,8 @@ eleventyNavigation:
   order: 6
 blocks:
   - type: image-background
-    image: hardware-clean.jpg
-    image_alt: Macro detail of a machined aluminium knob and toggle switches
+    image: header-whack-it.jpg
+    image_alt: Silver plates on the red and white Whack It! board
     tint: true
     class: game-banner
     badge: Hands-On Games - Built In Yorkshire

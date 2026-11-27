@@ -9,8 +9,8 @@ eleventyNavigation:
   order: 1
 blocks:
   - type: image-background
-    image: hardware-buttons.jpg
-    image_alt: Close-up of amber and green illuminated arcade buttons on a games machine
+    image: header-fete-stalls.jpg
+    image_alt: Stacked silver tins on a wooden shelf against a red cloth at a tin can alley stall
     tint: true
     badge: Fetefun archive · 2002–2005
     content: |

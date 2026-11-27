@@ -8,8 +8,8 @@ eleventyNavigation:
   order: 3
 blocks:
   - type: image-background
-    image: hardware-hero.jpg
-    image_alt: Macro detail of magenta arcade buttons and machined knobs
+    image: header-spot-on.jpg
+    image_alt: The vertical timing lights and silver high-score panel on Spot On!
     tint: true
     class: game-banner
     badge: Hands-On Games - Built In Yorkshire

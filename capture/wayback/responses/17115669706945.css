@@ -1,0 +1,144 @@
+/******** Fonts Style Sheet - WibbleJelly Designs ********/
+body
+{
+  font: 12px Verdana, "Trebuchet MS", "Lucida Grande", "Lucida Sans Unicode", Lucida, Arial, sans-serif;
+}
+
+p, h1, h2, h3, h4, h6
+{
+  font-family: Arial, "Trebuchet MS", "Comic Sans MS", cursive;
+  font-weight: bold;
+  font-style: normal;
+  padding: 5px;
+  margin: 0px;
+}
+
+p
+{
+  font-weight: normal;
+  font-size: 1.1em;
+  line-height: 150%;
+  padding-left: 20px;
+}
+
+h1
+{
+  font-size: 2.5em;
+}
+
+h2
+{
+  font-size: 1.5em;
+}
+
+h3
+{
+  font-size: 1.3em;
+}
+
+h4
+{
+  font-size: 1.1em;
+}
+
+h5
+{
+  font-weight: normal;
+  font-size: 1.1em;
+  line-height: 100%;
+  margin-left: 10px;
+}
+
+h6
+{
+  font-size: 1.1em;
+  line-height: 125%;
+}
+
+a.h2
+{
+  text-decoration: none;
+}
+
+.underline
+{
+  border-bottom: 1px solid white;
+}
+
+.bold
+{
+  font-weight: bold;
+}
+
+.bolditalic
+{
+  font-weight: bold;
+  font-style : italic;
+}
+
+.italic
+{
+  font-style : italic;
+}
+
+.left
+{
+  text-align: left;
+}
+
+.right
+{
+  text-align: right;
+}
+
+.center
+{
+  text-align: center;
+}
+
+#navigation
+{
+  font-family: "Trebuchet MS", "Comic Sans MS", cursive, Arial;
+  font-weight: bold;
+  font-style: normal;
+  padding: 2px;
+  margin: 0px;
+  font-size: 1.3em;
+}
+
+.textBox
+{
+  text-align: justify;
+  padding-top: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.itemTitle, .itemProdId, .itemPrice, .itemQuantity, .itemDesc
+{
+  font-size: 1.1em; 
+  font-family: "Lucida Grande", "Trebuchet MS", Arial;
+  font-style: normal;
+  font-weight: bold;
+}
+
+.itemTitle
+{
+  font-size: 1.75em;
+  font-weight: bold;
+}
+
+.itemDesc
+{
+  font-weight: normal;
+  font-style : italic;
+}
+
+.news
+{
+  margin-left: 0px;
+  margin-right: 15px;
+  color: blue;
+}
+
+

@@ -1,0 +1,496 @@
+/******** Global Style Sheet - WubbleJelly Games ******/
+@import url(http://wibblejellygames.com/css/colors.css);
+@import url(http://wibblejellygames.com/css/fonts.css);
+@import url(http://wibblejellygames.com/css/order.css);
+@import url(http://wibblejellygames.com/css/admin.css);
+
+*
+{
+  margin: 0;
+  padding: 0;
+}
+
+#Outer
+{
+  width: 1900px;
+}
+
+#wrapper
+{
+  width: 1000px;
+  margin: 0 auto;
+}
+
+img
+{
+  border-style: none;
+}
+
+/******** Content ****************************************/
+#content                          /* All */
+{
+  clear: both;
+  border: 1px solid black;
+  height: 680px;                     /* Default page height */
+  padding: 0px;
+  text-align: left;
+}
+
+#contentRight                     /* All */
+{
+  width: 830px;
+  float: left;
+  text-align: left;
+}
+
+#contentTitle, #contentFooter       /* All */
+{
+  float: left;
+  height: 50px;
+  width: 100%;
+  padding: 0px;
+  text-align: center;
+}
+
+/******** Home Page **************************************/
+#homeBox1, #homeBox2, #homeBox3, #homeBoxWide
+{
+  clear: both;
+  display: block;
+  position: absolute;
+  bottom: 75px;
+  width: 450px;
+  height: 145px;
+  text-align: left;
+  float: left;
+  padding: 2px;
+  z-index:-1;
+}
+
+#homeBox2
+{
+  margin-left: 548px;
+}
+
+#homeBox3
+{
+  margin-left: 700px;
+}
+
+#homeBoxWide
+{
+  margin-left: 172px;
+  width: 650px;
+  height: 250px;
+  padding-left: 10px;
+  padding-right: 40px;
+  bottom: 225px;
+}
+
+img.homeBox
+{
+  width: 450px;
+  height: 145px;
+  padding: 0px;
+  float: left;
+}
+
+img.homeBoxWide
+{
+  width: 650px;
+  height: 200px;
+  padding: 0px;
+  float: left;
+}
+
+/******** Sitemap ****************************************/
+div.sitemap
+{
+	width: 100%;
+	padding-left: 50px;
+	line-height: 150%;
+}
+
+/******** Item *******************************************/
+.item                             /* Containers for all Item data */
+{
+  width: 400px;
+  height: 150px;
+  float: left;
+  background-image: url(http://wibblejellygames.com/images/button_blank.png);
+  background-repeat: no-repeat;
+}
+
+.itemLeft                         /* Container for Picture and Product ID */
+{
+  width: 165px;
+  height: 150px;
+  float: left;
+}
+
+.itemRight                        /* Container for Title, Desciption & Bottom Container*/
+{
+  width: 234px;
+  height: 150px;
+  float: right;
+}
+
+.itemBottom                       /* Container for the Price and Button */
+{
+  width: 100%;
+  height: 40px;
+}
+
+.itemProdId                       /* Item - Product Id */
+{
+  width: 100%;
+  height: 10px;
+  float: left;
+  padding-left: 5px;
+  text-align: center;
+}
+
+.itemTitle                        /* Item - Product Title */
+{
+  width: 100%;
+  height: 15px;
+  padding-top: 10px;
+  text-align: left;
+}
+
+.itemDesc                         /* Item - Product Description */
+{
+  width: 218px;
+  height: 65px;
+  padding-top: 15px;
+  padding-right: 10px;
+  text-align: left;
+}
+
+.itemPrice                        /* Item - Price */
+{
+  width: 55px;
+  float: left;
+  text-align: left;
+}
+
+.itemQuantity                     /* Item - Quantity */
+{
+  width: 75px;
+  float: left;
+  text-align: left;
+}
+
+img.itemPicture                   /* Item - Picture */
+{
+  width: 131px;
+  height: 115px;
+  padding-left: 25px;
+  padding-top: 9px;
+  float: left;
+}
+
+.itemform
+{
+/*
+    border-radius: 12px;
+    background-color: #808080;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+*/
+}
+
+.productRow
+{
+  float: left;
+  height: 150px;
+  width: 100%;
+  text-align: center;
+  padding-left: 10px;
+}
+
+/******** Footer *****************************************/
+#footer, #footerFloat
+{
+  clear: both;
+  height: 60px;
+  padding: 2px;
+  position: relative;
+  bottom: 0;
+  border: 1px solid black;
+  width: 994px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#footerFloat
+{
+  position: absolute;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#footerLeft
+{
+  width: 900px;
+  float: left;
+}
+
+#footerRight
+{
+  width: 75px;
+  float: right;
+}
+
+.copyright
+{
+  text-align: left;
+  font-family: Arial;
+  font-weight: normal;
+  font-size: 12px;
+  line-height: 100%;
+  font-style: normal;
+}
+
+/******** Header *****************************************/
+#header
+{
+  height: 130px;
+  text-align: center;
+  margin: 0px;
+}
+
+#headertop
+{
+  float: left;
+  width: 100%;
+  height: 100px;
+}
+
+#banner
+{
+  float: left;
+  width: 645px;
+  margin-left: 0px;
+  border-style: none;
+}
+
+/******** Top Menu ***************************************/
+#navigation
+{
+  height: 30px;
+  float: left;
+  width: 100%;
+}
+
+.menuLink
+{
+  position: absolute;
+  left: 205px;
+  top: -5px;
+}
+
+#navigation ul
+{
+  list-style: none;
+}
+
+#navigation li
+{
+  float: left;
+  position: relative;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+#navigation li li
+{
+  float: none;
+  font-size: 14px;
+}
+
+#navigation ul li a
+{
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  line-height: 25px;
+  width: 122px;
+  white-space: nowrap;
+  border-left: 1px solid white;
+  border-right: 1px solid white;  
+}
+
+#navigation a
+{
+  color: #ffffff;
+  display: block;
+  width: 122px;
+  line-height: 30px;
+  background: #000000;
+  text-decoration: none;
+  text-align: center;
+  margin-right: 1px;
+}
+
+#navigation li li a
+{
+  height: auto;
+  background: none;
+  border: 0;
+  text-align: left;
+  margin: 0;
+  line-height: 24px;
+}
+
+.ddContainer
+{
+  position: absolute;
+  left: -10055px;
+  z-index: 2;
+}
+
+#navigation li:hover .ddContainer
+{
+  display: block;
+  left: -155px;
+}
+
+/* styles for drop-down */
+.ddContainer
+{
+  background: url(http://wibblejellygames.com/images/menu-background.png) 0 17px no-repeat;
+  padding: 17px 0 0;
+  line-height: 24px;
+  width: 500px;
+}
+
+.ddContainer h2
+{
+  color: black;
+  font-size: 16px;
+  text-transform: uppercase;
+  padding: 20px 25px 0;
+  font-style : italic;
+  font-weight: bold;
+}
+
+.ddContainer a
+{
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+  padding-left: 10px;
+  width: auto !important;
+}
+
+.ddContainer a:hover
+{
+  background: #da1c23;
+}
+
+#navigation .ddc1, 
+#navigation .ddc2, .ddc3, .ddc4
+{
+  float: left; 
+  width: 230px;
+  margin-left: 10px;
+}
+
+#navigation .ddc1
+{
+  margin-left: 15px;
+}
+
+.ddFooter
+{
+  position: absolute;
+  height: 50px;
+  bottom: -55px;
+  left: 0;
+  width: 470px;
+  padding: 5px 15px 0;
+  background: url(http://wibblejellygames.com/images/menu-background.png) 0 100% no-repeat;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.ddFooter a
+{
+  line-height: 24px;
+  width: 191px;
+  margin-left: 260px;
+  clear: both;
+  text-align: right;
+  padding-right: 10px;
+}
+
+/******** Left Sidebar ***********************************/
+#leftSidebar
+{
+	width: 168px;
+	float: left;
+}
+
+div.menu
+{
+	width: 100%;
+}
+
+div.menu a
+{
+	padding-top: 6px;
+	padding-bottom: 6px;
+	padding-left: 15px;
+	display:block;
+	height: 20px;
+	text-decoration: none;
+	text-align: left;
+	line-height: 20px;
+}
+
+.menu a.double
+{
+	height: 40px;
+}
+
+div.menu ul
+{
+	list-style: none;
+	text-indent: 0px;
+}
+
+div.menu li
+{
+	margin-top: 0px;
+	border-bottom: 1px solid white;
+	border-right: 1px dotted black;
+}
+
+div.menu li ul
+{
+  display: none;
+}
+
+div.menu ul li a
+{
+  display: block;
+}
+
+div.menu li:hover ul
+{
+  display: block;
+  position: absolute;
+  width: 168px;
+  margin-left: 170px;
+  margin-top: -33px;
+  border-right: 1px solid white;
+  border-top: 1px solid white;
+}
+
+

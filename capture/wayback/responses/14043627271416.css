@@ -1,0 +1,77 @@
+/******** Admin Back End Style Sheet *********************/
+#subform
+{
+}
+
+.labelItems
+{
+  float: left;
+  width: 125px;
+  text-align: right;
+  clear: left;
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+.label
+{
+  float: left;
+  width: 200px;
+  text-align: right;
+  clear: left;
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+.data
+{
+  width: 200px;
+  padding-left: 5px;
+}
+
+.dataDesc
+{
+  width: 400px;
+  padding-left: 5px;
+}
+
+.comments
+{
+  width: 795px;
+  height: 50px;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin-left: 5px;
+  margin-right:5px;
+}
+
+.version
+{
+  padding-left: 0px;
+}
+
+.notes
+{
+  width: 675px;
+  height: 50px;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin-left: -15px;
+  margin-right: 0px;
+}
+
+#formLeft
+{
+  width: 575px;
+  float: left;
+}
+
+#formRight
+{
+  float: right;
+  width: 245px;
+  height: 610px;
+  border: 2px solid black;
+}
+
+

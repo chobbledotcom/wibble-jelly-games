@@ -1,0 +1,16 @@
+# waymore config for the wibblejellygames.com Wayback harvest.
+# Permissive filters: keep every capture (assets, PDFs, redirects, 404s) except
+# warc/revisit records (duplicate payloads) and any status code 999 (never seen).
+FILTER_CODE: '999'
+FILTER_MIME: 'none/none'
+FILTER_URL: 'ZZZNoSuchUrlFragmentZZZ'
+FILTER_KEYWORDS: ''
+URLSCAN_API_KEY:
+VIRUSTOTAL_API_KEY:
+CONTINUE_RESPONSES_IF_PIPED: True
+WEBHOOK_DISCORD: YOUR_WEBHOOK
+TELEGRAM_BOT_TOKEN: YOUR_TOKEN
+TELEGRAM_CHAT_ID: YOUR_CHAT_ID
+DEFAULT_OUTPUT_DIR: /home/user/git/wibble-jelly-games/capture/wayback
+INTELX_API_KEY:
+SOURCE_IP:

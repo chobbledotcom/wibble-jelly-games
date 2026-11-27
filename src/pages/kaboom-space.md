@@ -4,8 +4,8 @@ meta_title: Kaboom – Space! – WibbleJelly Games
 permalink: /kaboom-space/
 blocks:
   - type: image-background
-    image: hardware-panel.jpg
-    image_alt: Macro detail of the metal control panel on a games machine
+    image: header-kaboom-space.jpg
+    image_alt: Glowing round buttons between printed stars on the purple Kaboom Space board
     tint: true
     class: game-banner
     badge: Hands-On Games - Built In Yorkshire

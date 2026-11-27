@@ -7,8 +7,8 @@ eleventyNavigation:
   order: 3
 blocks:
   - type: image-background
-    image: hardware-buttons.jpg
-    image_alt: Macro detail of illuminated arcade buttons on a games machine
+    image: header-spot-on.jpg
+    image_alt: The vertical timing lights and silver high-score panel on Spot On!
     tint: true
     badge: Workshop notes
     content: |

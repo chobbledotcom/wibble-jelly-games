@@ -8,8 +8,8 @@ eleventyNavigation:
   order: 8
 blocks:
   - type: image-background
-    image: hardware-clean.jpg
-    image_alt: Macro detail of a machined aluminium knob and toggle switches
+    image: header-crack-the-code.jpg
+    image_alt: Two rows of illuminated coloured buttons on the Crack the Code game
     tint: true
     class: game-banner
     badge: Hands-On Games - Built In Yorkshire

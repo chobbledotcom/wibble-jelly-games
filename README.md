@@ -29,6 +29,11 @@ Forked from CfA Static. Template updates arrive only through a reviewed
   magenta and navy. Headings and body text use self-hosted Karla; labels use
   IBM Plex Mono. Game photos precede the description on narrow screens, while
   desktop keeps the description on the left.
+- **Banner artwork**: `src/images/header-*.jpg` are edited close-ups based on
+  the original WibbleJelly photos. `header-games-range.jpg` combines three
+  games for the sales banner and homepage card. Keep the unedited product
+  photos in the catalogue and product descriptions; use those photos and the
+  specifications, not the banners, to show exactly what comes with a game.
 - **Search**: client-side search over `pages` and `news`
   (`config.search_collections`); the search page is kept at `/search/` and
   adds the search field to the menu. The source's search was server-side

@@ -1,0 +1,66 @@
+/******** Colors Style Sheet - WibbleJelly Designs *******/
+body
+{  
+  background-image:url('http://wibblejellygames.com/images/background.png');
+  background-repeat: no-repeat;
+  background-attachment:fixed;
+  background-position:center top;
+}
+
+body, p, h1, h2, h3, h4, h5, .copyright, div.menu a:hover, .label, .item
+{
+  color: #000000;            /* Black */
+}
+
+#wrapper, #banner, #header, #content, #navigation a, div.menu a, #navigation ul li a
+{
+  color: #FFFFFF;            /* White */
+}
+
+#navigation a, div.menu a, #navigation li:hover a, #navigation ul li a
+{
+  background: #BB0077;
+}
+
+#logo, #header, #content, div.news, #leftSidebar
+{
+  background: #FFFFFF;       /* White */
+}
+
+#navigation a:hover, div.menu a:hover, #navigation li:hover li a:hover, #navigation ul li a:hover
+{
+  background: #FF00C9;       /* Raspberry Pink */
+}
+
+#footer, #footerFloat, .data, .dataDesc, .comments
+{
+  background: #E8E8E8;       /* Grey */
+}
+
+#homeBoxWide
+{
+  background-image:url('http://wibblejellygames.com/images/homeBoxLarge.png');
+  background-repeat: no-repeat;
+}
+
+.red
+{
+  color: red;                /* Red */
+}
+
+.black
+{
+  color: black;              /* Black */
+}
+
+.purple
+{
+  color: purple;             /* Purple */
+}
+
+.white
+{
+  color: white;              /* White */
+}
+
+

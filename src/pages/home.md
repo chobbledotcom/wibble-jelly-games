@@ -8,8 +8,8 @@ eleventyNavigation:
   order: 1
 blocks:
   - type: image-background
-    image: hardware-hero.jpg
-    image_alt: Close-up of magenta arcade buttons and machined aluminium knobs on a games machine
+    image: header-crack-the-code.jpg
+    image_alt: Two rows of illuminated coloured buttons on the Crack the Code game
     tint: true
     class: home-banner
     badge: Hands-on games · Built in Yorkshire
@@ -25,7 +25,7 @@ blocks:
   - type: image-cards
     intro_content: "## Featured from the workshop"
     items:
-      - image: hardware-panel.jpg
+      - image: header-games-range.jpg
         name: Games Sales
         description: Browse the full range of games we build in Yorkshire for the activities hire trade.
         link: /games-sales/

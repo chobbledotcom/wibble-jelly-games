@@ -8,8 +8,8 @@ eleventyNavigation:
   order: 4
 blocks:
   - type: image-background
-    image: hardware-hero.jpg
-    image_alt: Macro detail of magenta arcade buttons and machined knobs
+    image: header-stop-the-clock.jpg
+    image_alt: Amber timer display and circular red pushbutton on Stop The Clock
     tint: true
     class: game-banner
     badge: Hands-On Games - Built In Yorkshire

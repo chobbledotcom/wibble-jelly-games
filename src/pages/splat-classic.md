@@ -8,8 +8,8 @@ eleventyNavigation:
   order: 2
 blocks:
   - type: image-background
-    image: hardware-buttons.jpg
-    image_alt: Macro detail of illuminated arcade buttons on a games machine
+    image: header-splat-classic.jpg
+    image_alt: Round buttons and colourful splashes on the white SPLAT! Classic board
     tint: true
     class: game-banner
     badge: Hands-On Games - Built In Yorkshire

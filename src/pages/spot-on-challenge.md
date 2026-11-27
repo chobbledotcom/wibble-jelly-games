@@ -4,8 +4,8 @@ meta_title: Spot On! – Challenge – WibbleJelly Games
 permalink: /spot-on-challenge/
 blocks:
   - type: image-background
-    image: hardware-panel.jpg
-    image_alt: Macro detail of the metal control panel on a games machine
+    image: header-spot-on-challenge.jpg
+    image_alt: Red and white rays behind two rows of lights on Spot On! Challenge
     tint: true
     class: game-banner
     badge: Hands-On Games - Built In Yorkshire
