@@ -19,6 +19,7 @@ blocks:
     figure_first: true
     figure_src: /images/SpotOn.png
     figure_alt: Spot On! Game
+    price: £1995
     content: |
       Can you stop the fast moving light exactly on the centre spot? Everyone loves to press the Big Red Button and the better you are the faster it goes!
 

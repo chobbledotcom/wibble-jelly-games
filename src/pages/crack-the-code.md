@@ -19,6 +19,7 @@ blocks:
     figure_first: true
     figure_src: /images/CrackTheCode.png
     figure_alt: Crack The Code
+    price: £1295
     content: |
       Crack The Code is a fun mental challenge game.
 

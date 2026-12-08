@@ -19,6 +19,7 @@ blocks:
     figure_first: true
     figure_src: /images/HoleInOne.png
     figure_alt: Hole In One Golf Game
+    price: £1995
     content: |
       Hole In One is a fun and challenging golf game.
 

@@ -15,6 +15,7 @@ blocks:
     figure_first: true
     figure_src: /images/KaboomSpace-1.png
     figure_alt: Kaboom – Space!
+    price: £1195
     content: |
       Kaboom – Space! is a fun memory game. Try and remember your way through the asteroid field. If you crash into an asteroid you have to start again – can you remember your way?
 

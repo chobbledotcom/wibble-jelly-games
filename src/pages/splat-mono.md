@@ -19,6 +19,7 @@ blocks:
     figure_first: true
     figure_src: /images/SPLAT_Mono.png
     figure_alt: SPLAT! Mono Game
+    price: £1245
     content: |
       SPLAT! is an amazing and fun “Chase The Lights Game” where two players race to press the light before their opponent.
 

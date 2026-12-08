@@ -19,6 +19,7 @@ blocks:
     figure_first: true
     figure_src: /images/Frustration2_resizeimage.png
     figure_alt: Frustration 2
+    price: £595
     content: |
       Simple in concept but frustratingly difficult to master!
 

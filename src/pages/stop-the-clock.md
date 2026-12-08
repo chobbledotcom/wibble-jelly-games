@@ -19,6 +19,7 @@ blocks:
     figure_first: true
     figure_src: /images/StopTheClock.png
     figure_alt: Stop The Clock
+    price: £595
     content: |
       Stop The Clock is one of our simplest to understand games and also one of the hardest to master. All you have to do is press the big red button once to start the timer and then press the button a second time to stop the clock EXACTLY 10.00 seconds later, what could be simpler!
 
