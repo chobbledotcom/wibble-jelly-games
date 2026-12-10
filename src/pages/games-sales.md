@@ -41,11 +41,4 @@ blocks:
       | Ka-Boom! or [Ka-Boom Space](/kaboom-space/) | £1195 |
       | [Whack It!](/whack-it/) | £2495 |
       | Chameleon | £1295 |
-  - type: callout
-    variant: info
-    name: Past games and games hire
-    content: |
-      Looking for a model that is no longer in the main range? [Browse past games and downloads](/past-games/).
-
-      Planning an event? [Check games hire options](/games-hire/).
 ---

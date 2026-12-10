@@ -11,8 +11,6 @@ name: Footer Content
     <h2 class="footer-heading">Games</h2>
     <ul class="footer-links">
       <li><a href="/games-sales/">All games</a></li>
-      <li><a href="/games-hire/">Games Hire</a></li>
-      <li><a href="/past-games/">Past Games</a></li>
       <li><a href="/splat-classic/">SPLAT! – Classic</a></li>
       <li><a href="/splat-mono/">SPLAT! – Mono</a></li>
       <li><a href="/spot-on/">Spot On!</a></li>

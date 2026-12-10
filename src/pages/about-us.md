@@ -23,7 +23,7 @@ blocks:
 
       Being heavily involved in Scouting I agreed to run an activity zone at the 2009 Windsor International Scout And Guide Camp (WINGS) where I was responsible for providing activities to keep 500 young people entertained over a 3 hour period during 10 sessions over 5 days. This was followed in 2014 by accepting the position of Head Of Onsite Activities for WINGS and now being responsible for keeping 6000 young people entertained over 6 activity zones.
 
-      A lot of the activities that I designed for the activity zones formed the bases of the activities we hire out. We aim to provide something different at camp and now find that the young people recognise us from previous camp and flock to our activities.
+      A lot of the activities that I designed for the activity zones formed the basis of the games we build today. We aim to provide something different at camp, and we now find that young people recognise our games from previous camps.
 
       We still use our regular attendance at Scout camps and Jamborees to test new games. If a new game can survive being played hard and pounded over a week by 6000 young people it is ready to go on sale!
 ---

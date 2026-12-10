@@ -14,6 +14,8 @@ blocks:
     badge: Support
     content: |
       # Frequently Asked Questions
+
+      See our [Terms and Conditions of Sale](/terms-conditions/) for delivery, returns and payment terms.
   - type: faqs
     items:
       - question: When Will My Order Be Sent?
