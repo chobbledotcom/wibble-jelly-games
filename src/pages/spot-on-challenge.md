@@ -15,7 +15,7 @@ blocks:
     figure_first: true
     figure_src: /images/m_SpotOnChallenge-1.png
     figure_alt: Spot On! – Challenge
-    price: £1495
+    price: £1,495
     content: |
       Can you stop the fast moving light exactly on the centre spot? Everyone loves a race and the better you are the faster it goes!
 

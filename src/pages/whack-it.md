@@ -19,7 +19,7 @@ blocks:
     figure_first: true
     figure_src: WhackIt.png
     figure_alt: Red and white Whack It! board with four sets of silver plates and lights
-    price: £2495
+    price: £2,495
     content: |
       ## About Whack It!
 

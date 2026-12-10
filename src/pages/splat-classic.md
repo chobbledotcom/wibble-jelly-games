@@ -19,7 +19,7 @@ blocks:
     figure_first: true
     figure_src: /images/SPLAT_Classic.png
     figure_alt: SPLAT! Classic Game
-    price: £1245
+    price: £1,245
     content: |
       SPLAT! is an amazing and fun “Chase The Lights Game” where two players race to press the light before their opponent.
 
