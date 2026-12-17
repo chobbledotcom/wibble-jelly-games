@@ -30,16 +30,25 @@ blocks:
       text: Contact Us About Stop The Clock
       href: "#enquiry"
       variant: primary
+  - type: markdown
+    content: |
+      Between games, an attract mode scrolls "Stop The Clock" across the display and pulses the red button. Each go auto-stops after 20 seconds if nobody presses again, giving a throughput of up to 120 players per hour. Under constant play, someone hits 10.00 seconds once or twice an hour on average.
+
+      ## Event and prize ideas
+
+      - Keep a leader board of everyone who stops on 10.00 seconds.
+      - Award a prize such as a free drink, discount voucher, or small giveaway to exact winners.
+      - Offer a smaller prize for times within a close window, such as 9.90 to 10.10 seconds.
   - type: split-full
     left_content: |
       ## Game dimensions
 
-      <dl class="game-specs">
-        <dt>Width</dt><dd>45 cm</dd>
-        <dt>Length</dt><dd>50 cm</dd>
-        <dt>Height</dt><dd>15 cm (23 cm cased)</dd>
-        <dt>Weight</dt><dd>10 kg</dd>
-      </dl>
+      | Measurement | Cased For Transport | Ready For Play |
+      | --- | --- | --- |
+      | Length | 52 cm | 52 cm |
+      | Width | 45 cm | 45 cm |
+      | Depth | 22 cm | 15 cm |
+      | Weight | 9.5 kg | 6.5 kg |
 
       Note: All dimensions and weights are approximate
     right_content: |
@@ -47,10 +56,11 @@ blocks:
 
       <dl class="game-specs">
         <dt>Input Voltage</dt><dd>90 – 264 VAC</dd>
-        <dt>Input Power</dt><dd>36 Watts</dd>
+        <dt>Input Power</dt><dd>&lt; 49 Watts</dd>
+        <dt>Fuse – Mains Lead</dt><dd>3 Amp</dd>
       </dl>
 
-      Stop The Clock has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request.
+      Stop The Clock has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request. For indoor use, or outdoor use under cover.
   - type: downloads
     intro_content: |
       ## Video and downloads
@@ -58,7 +68,7 @@ blocks:
       [Watch the Stop The Clock demonstration on YouTube](https://www.youtube.com/watch?v=nEjpdMJ1kvI)
     items:
       - file: /files/Manual_StopTheClock.pdf
-        label: Manual
+        label: Manual & Risk Assessment
   - type: cta
     content: |
       To ask a question or order Stop The Clock, [email us](mailto:info@wibblejellygames.com) or call:

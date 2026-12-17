@@ -36,12 +36,12 @@ blocks:
     left_content: |
       ## Game dimensions
 
-      <dl class="game-specs">
-        <dt>Width</dt><dd>50 cm</dd>
-        <dt>Length</dt><dd>100 cm</dd>
-        <dt>Depth</dt><dd>10 cm (20 cm cased)</dd>
-        <dt>Weight</dt><dd>15 kg</dd>
-      </dl>
+      | Measurement | Cased For Transport | Ready For Play |
+      | --- | --- | --- |
+      | Length | 100 cm | 100 cm |
+      | Width | 50 cm | 50 cm |
+      | Depth | 18 cm | 10 cm |
+      | Weight | 15 kg | 13 kg |
 
       Note: All dimensions and weights are approximate
     right_content: |
@@ -53,7 +53,7 @@ blocks:
         <dt>Fuse – Mains Lead</dt><dd>3 Amp</dd>
       </dl>
 
-      Stop The Clock – Duo has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request.
+      Stop The Clock – Duo has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request. For indoor use, or outdoor use under cover.
   - type: cta
     content: |
       To ask a question or order Stop The Clock – Duo, [email us](mailto:info@wibblejellygames.com) or call:
