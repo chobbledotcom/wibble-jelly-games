@@ -5,7 +5,7 @@ permalink: /crack-the-code/
 eleventyNavigation:
   key: Crack The Code
   parent: Games Sales
-  order: 8
+  order: 11
 blocks:
   - type: image-background
     image: header-crack-the-code.jpg
@@ -56,8 +56,6 @@ blocks:
       | Weight: | 15 kg | 13 kg |
 
       Note: All dimensions and weights are approximate
-
-      Model code: G010.
     right_content: |
       ## Power requirements
 
@@ -73,8 +71,8 @@ blocks:
     items:
       - file: /files/ProductInfo_CrackTheCode.pdf
         label: Product Info Sheet
-      - file: /files/RA_CrackTheCode.pdf
-        label: Risk Assessment
+      - file: /files/Manual_CrackTheCode.pdf
+        label: Manual
   - type: cta
     content: |
       To ask a question or order Crack The Code, [email us](mailto:info@wibblejellygames.com) or call:

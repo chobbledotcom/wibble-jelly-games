@@ -5,7 +5,7 @@ permalink: /frustration/
 eleventyNavigation:
   key: Frustration
   parent: Games Sales
-  order: 5
+  order: 9
 blocks:
   - type: image-background
     image: header-frustration.jpg

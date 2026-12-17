@@ -5,7 +5,7 @@ permalink: /stop-the-clock/
 eleventyNavigation:
   key: Stop The Clock
   parent: Games Sales
-  order: 4
+  order: 7
 blocks:
   - type: image-background
     image: header-stop-the-clock.jpg
@@ -51,11 +51,14 @@ blocks:
       </dl>
 
       Stop The Clock has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request.
-  - type: markdown
-    content: |
-      ## Video
+  - type: downloads
+    intro_content: |
+      ## Video and downloads
 
       [Watch the Stop The Clock demonstration on YouTube](https://www.youtube.com/watch?v=nEjpdMJ1kvI)
+    items:
+      - file: /files/Manual_StopTheClock.pdf
+        label: Manual
   - type: cta
     content: |
       To ask a question or order Stop The Clock, [email us](mailto:info@wibblejellygames.com) or call:

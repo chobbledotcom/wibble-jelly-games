@@ -10,6 +10,9 @@ blocks:
       - image: SPLAT_Classic.png
         name: SPLAT! – Classic
         link: /splat-classic/
+      - image: Kaboom.jpg
+        name: Kaboom!
+        link: /kaboom/
       - image: KaboomSpace-1.png
         name: Kaboom – Space!
         link: /kaboom-space/
@@ -22,6 +25,9 @@ blocks:
       - image: StopTheClock.png
         name: Stop The Clock
         link: /stop-the-clock/
+      - image: StopTheClockDuo.jpg
+        name: Stop The Clock – Duo
+        link: /stop-the-clock-duo/
       - image: Frustration2_resizeimage.png
         name: Frustration
         link: /frustration/
@@ -31,7 +37,10 @@ blocks:
       - image: CrackTheCode.png
         name: Crack The Code
         link: /crack-the-code/
-      - image: WhackIt.png
-        name: Whack It!
-        link: /whack-it/
+      - image: CrackTheCodeSolo.jpg
+        name: Crack The Code – Solo
+        link: /crack-the-code-solo/
+      - image: Chameleon.jpg
+        name: Chameleon
+        link: /chameleon/
 ---

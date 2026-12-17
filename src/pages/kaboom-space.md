@@ -2,6 +2,10 @@
 name: Kaboom – Space!
 meta_title: Kaboom – Space! – WibbleJelly Games
 permalink: /kaboom-space/
+eleventyNavigation:
+  key: Kaboom – Space!
+  parent: Games Sales
+  order: 4
 blocks:
   - type: image-background
     image: header-kaboom-space.jpg
@@ -19,7 +23,7 @@ blocks:
     content: |
       Kaboom – Space! is a fun memory game. Try and remember your way through the asteroid field. If you crash into an asteroid you have to start again – can you remember your way?
 
-      Kaboom! and Kaboom – Space have identical game play. The only differences are the graphics and some of the audio instructions and the attract music.
+      [Kaboom!](/kaboom/) and Kaboom – Space have identical game play. The only differences are the graphics and some of the audio instructions and the attract music.
 
       Once the start button has been pressed a random course is set by the game through the asteroid field. As each row of LEDs flash the player has to press one of the 4 buttons to select what they think is a safe move. Get it wrong and the LED turns red and the player has to start on the first row again, get it right and the LED turns green and the game advances to the next row.
 
@@ -53,6 +57,11 @@ blocks:
       </dl>
 
       Kaboom – Space! has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request.
+  - type: downloads
+    intro_content: "## Downloads"
+    items:
+      - file: /files/Manual_Kaboom.pdf
+        label: Manual
   - type: cta
     content: |
       To ask a question or order Kaboom – Space!, [email us](mailto:info@wibblejellygames.com) or call:

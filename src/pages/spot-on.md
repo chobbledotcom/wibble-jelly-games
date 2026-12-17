@@ -5,7 +5,7 @@ permalink: /spot-on/
 eleventyNavigation:
   key: Spot On!
   parent: Games Sales
-  order: 3
+  order: 5
 blocks:
   - type: image-background
     image: header-spot-on.jpg
@@ -49,8 +49,6 @@ blocks:
       | Weight | 40 kg | 35 kg |
 
       Note: All dimensions and weights are approximate
-
-      Model code: G013.
     right_content: |
       ## Power requirements
 
@@ -66,8 +64,6 @@ blocks:
     items:
       - file: /files/ProductInfo_SpotOn.pdf
         label: Product Info Sheet
-      - file: /files/RA_SpotOn.pdf
-        label: Risk Assessment
   - type: cta
     content: |
       To ask a question or order Spot On!, [email us](mailto:info@wibblejellygames.com) or call:

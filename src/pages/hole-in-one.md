@@ -5,7 +5,7 @@ permalink: /hole-in-one/
 eleventyNavigation:
   key: Hole In One
   parent: Games Sales
-  order: 7
+  order: 10
 blocks:
   - type: image-background
     image: header-hole-in-one.jpg

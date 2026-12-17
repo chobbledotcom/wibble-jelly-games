@@ -56,8 +56,6 @@ blocks:
       </dl>
 
       Dimensions and weight are approximate. The older product sheet lists a cased depth of 18 cm. If yours needs to fit existing transport or storage, ask us to confirm the measurements before ordering.
-
-      Model code: G005.
     right_content: |
       ## Power requirements
 
@@ -78,8 +76,6 @@ blocks:
         label: Product Info Sheet
       - file: /files/Manual_SPLAT.pdf
         label: Manual
-      - file: /files/RA_SPLAT.pdf
-        label: Risk Assessment
   - type: cta
     content: |
       To ask a question or order SPLAT! Mono, [email us](mailto:info@wibblejellygames.com) or call:

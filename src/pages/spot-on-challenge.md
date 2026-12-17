@@ -2,6 +2,10 @@
 name: Spot On! – Challenge
 meta_title: Spot On! – Challenge – WibbleJelly Games
 permalink: /spot-on-challenge/
+eleventyNavigation:
+  key: Spot On! – Challenge
+  parent: Games Sales
+  order: 6
 blocks:
   - type: image-background
     image: header-spot-on-challenge.jpg
@@ -53,6 +57,11 @@ blocks:
       </dl>
 
       Spot On! – Challenge has an IEC socket mounted on the back and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request. There is also a volume control in a recessed panel on the back.
+  - type: downloads
+    intro_content: "## Downloads"
+    items:
+      - file: /files/Manual_SpotOnChallenge.pdf
+        label: Manual
   - type: cta
     content: |
       To ask a question or order Spot On! – Challenge, [email us](mailto:info@wibblejellygames.com) or call:
