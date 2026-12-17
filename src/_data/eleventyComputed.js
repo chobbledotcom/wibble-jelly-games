@@ -16,6 +16,7 @@ import {
   buildSocialMeta,
 } from "#utils/schema-helper.js";
 import { collectItemErrors } from "#utils/validate-item.js";
+import { getVideoThumbnailUrl } from "#utils/video.js";
 
 /**
  * Throw a single error joining the messages when a list is non-empty.
@@ -167,6 +168,21 @@ export default {
       ...collectItemErrors(data, context),
       ...collectBlockErrors(sourceBlocks, context),
     ]);
-    return sourceBlocks.map(applyBlockDefaults);
+    /** @param {Record<string, unknown>} block */
+    const enrichVideoCards = async (block) => {
+      if (block.type !== "video-cards" || !Array.isArray(block.videos)) {
+        return block;
+      }
+      const videos = await Promise.all(
+        block.videos.map(async (video) => ({
+          ...video,
+          thumbnail_url: await getVideoThumbnailUrl(video.id),
+        })),
+      );
+      return { ...block, videos };
+    };
+    return Promise.all(
+      sourceBlocks.map(applyBlockDefaults).map(enrichVideoCards),
+    );
   },
 };

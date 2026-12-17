@@ -132,6 +132,35 @@ describe("eleventyComputed.blocks", () => {
     });
   });
 
+  test("applies video-cards defaults and resolves video thumbnail URLs", async () => {
+    expect(
+      await runSingle({
+        type: "video-cards",
+        videos: [
+          { id: "lnbYtU7vJVo", name: "SPLAT! demonstration" },
+          { id: "https://example.com/embed/demo", name: "Custom demo" },
+        ],
+      }),
+    ).toEqual({
+      type: "video-cards",
+      videos: [
+        {
+          id: "lnbYtU7vJVo",
+          name: "SPLAT! demonstration",
+          thumbnail_url: "https://img.youtube.com/vi/lnbYtU7vJVo/hqdefault.jpg",
+        },
+        {
+          id: "https://example.com/embed/demo",
+          name: "Custom demo",
+          thumbnail_url: null,
+        },
+      ],
+      reveal: true,
+      expand: false,
+      dark: false,
+    });
+  });
+
   test("applies the code-block defaults (reveal)", async () => {
     expect(
       await runSingle({

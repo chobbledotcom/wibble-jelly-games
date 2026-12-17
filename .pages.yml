@@ -597,6 +597,25 @@ components:
       - { name: compact, type: boolean, label: Compact }
       - { name: title, type: string, label: Title }
       - { name: levels, type: string, label: Heading Levels }
+  block_video_cards:
+    label: Video Cards
+    type: object
+    fields:
+      - { name: dark, type: boolean, label: Dark }
+      - { name: compact, type: boolean, label: Compact }
+      - name: videos
+        type: object
+        label: Videos
+        required: true
+        list: true
+        fields:
+          - { name: id, type: string, label: Video ID or URL, required: true }
+          - { name: name, type: string, label: Name, required: true }
+      - name: intro_content
+        type: rich-text
+        label: Intro Content (Markdown)
+      - { name: reveal, type: boolean, label: Reveal Animation }
+      - { name: expand, type: boolean, label: Expand to Full Width }
   block_news_meta:
     label: News Meta
     type: object
@@ -669,6 +688,7 @@ content:
           - { name: split-image, component: block_split_image }
           - { name: stats, component: block_stats }
           - { name: table-of-contents, component: block_table_of_contents }
+          - { name: video-cards, component: block_video_cards }
       - { name: permalink, type: string, label: Permalink }
       - { name: redirect_from, type: string, label: Redirect From, list: true }
   - name: snippets
@@ -720,6 +740,7 @@ content:
           - { name: split-image, component: block_split_image }
           - { name: stats, component: block_stats }
           - { name: table-of-contents, component: block_table_of_contents }
+          - { name: video-cards, component: block_video_cards }
   - name: news
     label: News
     path: src/news
@@ -782,6 +803,7 @@ content:
           - { name: split-image, component: block_split_image }
           - { name: stats, component: block_stats }
           - { name: table-of-contents, component: block_table_of_contents }
+          - { name: video-cards, component: block_video_cards }
   - name: site
     label: Site Configuration
     type: file

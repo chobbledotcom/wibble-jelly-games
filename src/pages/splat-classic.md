@@ -66,11 +66,14 @@ blocks:
       </dl>
 
       SPLAT! has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request. For indoor use, or outdoor use under cover. A built-in power-on test mode checks the score displays, buttons, and LEDs before an event.
+  - type: video-cards
+    intro_content: "## Video"
+    expand: true
+    videos:
+      - id: lnbYtU7vJVo
+        name: SPLAT! demonstration
   - type: downloads
-    intro_content: |
-      ## Video and downloads
-
-      [Watch the SPLAT! demonstration on YouTube](https://www.youtube.com/watch?v=lnbYtU7vJVo)
+    intro_content: "## Downloads"
     items:
       - file: /files/ProductInfo_SPLAT.pdf
         label: Product Info Sheet

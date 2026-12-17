@@ -61,11 +61,14 @@ blocks:
       </dl>
 
       Stop The Clock has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request. For indoor use, or outdoor use under cover.
+  - type: video-cards
+    intro_content: "## Video"
+    expand: true
+    videos:
+      - id: nEjpdMJ1kvI
+        name: Stop The Clock demonstration
   - type: downloads
-    intro_content: |
-      ## Video and downloads
-
-      [Watch the Stop The Clock demonstration on YouTube](https://www.youtube.com/watch?v=nEjpdMJ1kvI)
+    intro_content: "## Downloads"
     items:
       - file: /files/Manual_StopTheClock.pdf
         label: Manual & Risk Assessment
