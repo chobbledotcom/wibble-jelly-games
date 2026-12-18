@@ -7,7 +7,7 @@ eleventyNavigation:
   order: 2
 blocks:
   - type: image-background
-    image: header-games-range.jpg
+    image: /images/header-games-range.jpg
     image_alt: Details from SPLAT! Classic, Frustration and Kaboom Space
     tint: true
     badge: For the activities hire trade
@@ -19,26 +19,13 @@ blocks:
       - text: Contact us
         href: /contact/
         variant: primary
-  - type: snippet
-    reference: games-catalogue
+  - type: include
+    file: games-catalogue.html
   - type: markdown
     content: |
       ## Prices
 
       We will confirm delivery costs when you place your order. See the [Terms and Conditions of Sale](/terms-conditions/).
 
-      | Game | Price |
-      | --- | --- |
-      | [SPLAT! Classic](/splat-classic/) or [SPLAT! Mono](/splat-mono/) | £1,245 |
-      | [Spot On!](/spot-on/) | £1,995 |
-      | [Spot On! – Challenge](/spot-on-challenge/) | £1,495 |
-      | [Stop The Clock](/stop-the-clock/) | £595 |
-      | Stop The Clock Duo | £1,145 |
-      | [Frustration](/frustration/) | £595 |
-      | [Hole In One](/hole-in-one/) | £1,995 |
-      | [Crack The Code](/crack-the-code/) | £1,295 |
-      | Crack The Code – Solo | £595 |
-      | Ka-Boom! or [Ka-Boom Space](/kaboom-space/) | £1,195 |
-      | [Whack It!](/whack-it/) | £2,495 |
-      | Chameleon | £1,295 |
+      {% include "games-prices.html" %}
 ---

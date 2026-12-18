@@ -1,0 +1,19 @@
+{%- if collections.productListings.size > 0 -%}
+<table>
+  <thead><tr><th scope="col">Game</th><th scope="col">Price</th></tr></thead>
+  <tbody>
+    {%- for product in collections.productListings -%}
+      <tr>
+        <td>
+          {%- if product.link -%}
+            <a href="{{ product.link | escape }}">{{ product.name | escape }}</a>
+          {%- else -%}
+            {{ product.name | escape }}
+          {%- endif -%}
+        </td>
+        <td>{{ product.price | escape }}</td>
+      </tr>
+    {%- endfor -%}
+  </tbody>
+</table>
+{%- endif -%}

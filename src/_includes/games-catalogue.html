@@ -1,0 +1,4 @@
+{%- assign catalogue = collections.productListings | productCards -%}
+{%- if catalogue.items.size > 0 -%}
+  {%- include "design-system/blocks/image-cards.html", block: catalogue -%}
+{%- endif -%}

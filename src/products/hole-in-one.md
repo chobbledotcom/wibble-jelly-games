@@ -2,13 +2,14 @@
 name: Hole In One
 meta_title: Hole In One – WibbleJelly Games
 permalink: /hole-in-one/
+order: 80
 eleventyNavigation:
   key: Hole In One
   parent: Games Sales
   order: 7
 blocks:
   - type: image-background
-    image: header-hole-in-one.jpg
+    image: /images/header-hole-in-one.jpg
     image_alt: A row of black target openings and red flags above the green Hole In One playing surface
     tint: true
     class: game-banner
@@ -71,4 +72,5 @@ blocks:
       href: "#enquiry"
       variant: primary
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
+---

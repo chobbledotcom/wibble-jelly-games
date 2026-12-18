@@ -66,6 +66,12 @@ const customCollectionConfig = (name, config) => {
       COMMON_FIELDS.subtitle,
       COMMON_FIELDS.thumbnail,
       COMMON_FIELDS.order,
+      name === "products" && {
+        name: "list_only_price",
+        type: "string",
+        label:
+          "Price list only (no page or blocks). For a page, set Price in Split Image instead.",
+      },
       ...META_FIELDS,
       createEleventyNavigationField(config.features.external_navigation_urls),
       ...getFeatureFields(config.features),

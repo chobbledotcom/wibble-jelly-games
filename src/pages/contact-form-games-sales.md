@@ -4,7 +4,7 @@ meta_title: Games Enquiry – WibbleJelly Games
 permalink: /contact-form-games-sales/
 blocks:
   - type: image-background
-    image: header-splat-mono.jpg
+    image: /images/header-splat-mono.jpg
     image_alt: Silver buttons joined by thin white lines on the black SPLAT! Mono board
     tint: true
     badge: Games sales
@@ -13,4 +13,5 @@ blocks:
 
       Ask about a game, get a quote or check delivery and lead times.
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
+---

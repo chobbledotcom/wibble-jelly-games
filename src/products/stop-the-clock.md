@@ -2,13 +2,14 @@
 name: Stop The Clock
 meta_title: Stop The Clock – WibbleJelly Games
 permalink: /stop-the-clock/
+order: 60
 eleventyNavigation:
   key: Stop The Clock
   parent: Games Sales
   order: 4
 blocks:
   - type: image-background
-    image: header-stop-the-clock.jpg
+    image: /images/header-stop-the-clock.jpg
     image_alt: Amber timer display and circular red pushbutton on Stop The Clock
     tint: true
     class: game-banner
@@ -66,4 +67,5 @@ blocks:
       href: "#enquiry"
       variant: primary
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
+---

@@ -2,13 +2,14 @@
 name: Crack The Code
 meta_title: Crack The Code – WibbleJelly Games
 permalink: /crack-the-code/
+order: 90
 eleventyNavigation:
   key: Crack The Code
   parent: Games Sales
   order: 8
 blocks:
   - type: image-background
-    image: header-crack-the-code.jpg
+    image: /images/header-crack-the-code.jpg
     image_alt: Two rows of illuminated coloured buttons on the Crack the Code game
     tint: true
     class: game-banner
@@ -85,4 +86,5 @@ blocks:
       href: "#enquiry"
       variant: primary
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
+---

@@ -6,7 +6,7 @@ permalink: /news/everyone-hates-queuing-when-they-are-having-fun/
 author: Nick Forbes
 blocks:
   - type: image-background
-    image: SausageRacing.jpg
+    image: /images/SausageRacing.jpg
     image_alt: Teams racing on inflatable sausages at a Scout camp
     tint: true
     class: compact-banner

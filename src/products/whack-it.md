@@ -2,13 +2,14 @@
 name: Whack It!
 meta_title: Whack It! – WibbleJelly Games
 permalink: /whack-it/
+order: 100
 eleventyNavigation:
   key: Whack It!
   parent: Games Sales
   order: 6
 blocks:
   - type: image-background
-    image: header-whack-it.jpg
+    image: /images/header-whack-it.jpg
     image_alt: Silver plates on the red and white Whack It! board
     tint: true
     class: game-banner
@@ -17,7 +18,7 @@ blocks:
       # Whack It!
   - type: split-image
     figure_first: true
-    figure_src: WhackIt.png
+    figure_src: /images/WhackIt.png
     figure_alt: Red and white Whack It! board with four sets of silver plates and lights
     price: £2,495
     content: |
@@ -34,4 +35,5 @@ blocks:
       href: "#enquiry"
       variant: primary
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
+---

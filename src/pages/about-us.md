@@ -7,7 +7,7 @@ eleventyNavigation:
   order: 5
 blocks:
   - type: image-background
-    image: header-stop-the-clock.jpg
+    image: /images/header-stop-the-clock.jpg
     image_alt: Amber timer display and circular red pushbutton on Stop The Clock
     tint: true
     badge: Family-run · Est. 2015

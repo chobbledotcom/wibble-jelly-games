@@ -5,7 +5,7 @@ no_index: true
 permalink: /404.html
 blocks:
   - type: image-background
-    image: header-splat-mono.jpg
+    image: /images/header-splat-mono.jpg
     image_alt: Silver buttons joined by thin white lines on the black SPLAT! Mono board
     tint: true
     badge: Page not found

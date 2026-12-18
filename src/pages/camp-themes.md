@@ -9,7 +9,7 @@ eleventyNavigation:
   order: 3
 blocks:
   - type: image-background
-    image: SausageRacing.jpg
+    image: /images/SausageRacing.jpg
     image_alt: Teams racing on inflatable sausages at a Scout camp
     tint: true
     badge: Event planning · Camp themes

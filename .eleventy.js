@@ -13,6 +13,7 @@ import { configureScss } from "#build/scss.js";
 import { configureGuides } from "#collections/guides.js";
 import { configureNavigation } from "#collections/navigation.js";
 import { configureNews } from "#collections/news.js";
+import { configureProducts } from "#collections/products.js";
 import { configureBlocks } from "#eleventy/blocks.js";
 import { configureBreadcrumbs } from "#eleventy/breadcrumbs.js";
 import { configureCollectionLookup } from "#eleventy/collection-lookup.js";
@@ -44,6 +45,7 @@ const CONFIGURATORS = [
   configureIconify,
   configureNavigation,
   configureNews,
+  configureProducts,
   configureScreenshots,
   configureScss,
   configureStyleBundle,

@@ -2,9 +2,10 @@
 name: Kaboom – Space!
 meta_title: Kaboom – Space! – WibbleJelly Games
 permalink: /kaboom-space/
+order: 30
 blocks:
   - type: image-background
-    image: header-kaboom-space.jpg
+    image: /images/header-kaboom-space.jpg
     image_alt: Glowing round buttons between printed stars on the purple Kaboom Space board
     tint: true
     class: game-banner
@@ -63,4 +64,5 @@ blocks:
       href: "#enquiry"
       variant: primary
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
+---

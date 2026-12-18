@@ -9,7 +9,7 @@ eleventyNavigation:
   order: 2
 blocks:
   - type: image-background
-    image: CoconutShy.jpg
+    image: /images/CoconutShy.jpg
     image_alt: A coconut shy set up on grass against orange netting
     tint: true
     badge: Fete planning · Christmas edition
@@ -153,3 +153,4 @@ blocks:
       text: See the games
       href: /games-sales/
       variant: primary
+---

@@ -3,13 +3,14 @@ name: Fete Fun
 meta_title: Fete Fun – Game Ideas and Planning – WibbleJelly Games
 meta_description: More than sixty fete game and stall ideas, plus a practical timeline for running a school or village fete.
 permalink: /fete-fun/
-redirect_from: /fetes/
+redirect_from:
+  - /fetes/
 eleventyNavigation:
   key: Fetes
   order: 4
 blocks:
   - type: image-background
-    image: header-fete-stalls.jpg
+    image: /images/header-fete-stalls.jpg
     image_alt: Stacked tin cans on a wooden shelf at a fete stall
     tint: true
     class: compact-banner

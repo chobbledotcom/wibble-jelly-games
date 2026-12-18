@@ -2,13 +2,14 @@
 name: Spot On!
 meta_title: Spot On! – WibbleJelly Games
 permalink: /spot-on/
+order: 40
 eleventyNavigation:
   key: Spot On!
   parent: Games Sales
   order: 3
 blocks:
   - type: image-background
-    image: header-spot-on.jpg
+    image: /images/header-spot-on.jpg
     image_alt: The vertical timing lights and silver high-score panel on Spot On!
     tint: true
     class: game-banner
@@ -81,4 +82,5 @@ blocks:
     content: |
       Credits: Music and Sound effects obtained from https://www.zapsplat.com
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
+---

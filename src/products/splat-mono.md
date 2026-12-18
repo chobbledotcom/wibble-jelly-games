@@ -2,13 +2,14 @@
 name: SPLAT! – Mono
 meta_title: SPLAT! – Mono – WibbleJelly Games
 permalink: /splat-mono/
+order: 10
 eleventyNavigation:
   key: SPLAT! – Mono
   parent: Games Sales
   order: 1
 blocks:
   - type: image-background
-    image: header-splat-mono.jpg
+    image: /images/header-splat-mono.jpg
     image_alt: Silver buttons joined by thin white lines on the black SPLAT! Mono board
     tint: true
     class: game-banner
@@ -90,4 +91,5 @@ blocks:
       href: "#enquiry"
       variant: primary
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
+---

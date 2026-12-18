@@ -8,7 +8,7 @@ eleventyNavigation:
   order: 6
 blocks:
   - type: image-background
-    image: header-splat-mono.jpg
+    image: /images/header-splat-mono.jpg
     image_alt: Silver buttons joined by thin white lines on the black SPLAT! Mono board
     tint: true
     badge: Family-run · Yorkshire
@@ -17,7 +17,7 @@ blocks:
 
       Get in touch for game sales, order enquiries and support.
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
   - type: features
     intro_content: |
       ## The details
@@ -31,3 +31,4 @@ blocks:
       - icon: hugeicons:building-02
         name: Company records
         description: WibbleJelly Games is the trading name of WibbleJelly Ltd, registered in England No. 6951967.
+---

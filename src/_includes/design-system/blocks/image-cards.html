@@ -24,7 +24,7 @@ Parameters (via block object):
         is the only way to the image and carries the card's name.
       {%- endcomment -%}
       {%- if item.link -%}
-        <a class="image-link" href="{{ item.link }}" aria-hidden="true" tabindex="-1">
+        <a class="image-link" href="{{ item.link | escape }}" aria-hidden="true" tabindex="-1">
       {%- else -%}
         <a class="image-link" href="{{ item.image | normalizeImageUrl }}" aria-label="{{ item.name }}">
       {%- endif -%}
@@ -33,9 +33,9 @@ Parameters (via block object):
     {%- endif -%}
     <h3>
       {%- if item.link -%}
-        <a href="{{ item.link }}">{{ item.name }}</a>
+        <a href="{{ item.link | escape }}">{{ item.name | escape }}</a>
       {%- else -%}
-        {{ item.name }}
+        {{ item.name | escape }}
       {%- endif -%}
     </h3>
     {%- if item.description -%}

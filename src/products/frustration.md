@@ -2,13 +2,14 @@
 name: Frustration
 meta_title: Frustration – WibbleJelly Games
 permalink: /frustration/
+order: 70
 eleventyNavigation:
   key: Frustration
   parent: Games Sales
   order: 5
 blocks:
   - type: image-background
-    image: header-frustration.jpg
+    image: /images/header-frustration.jpg
     image_alt: A ball on Frustration’s orange rocking beam in front of black wire rings
     tint: true
     class: game-banner
@@ -73,4 +74,5 @@ blocks:
       href: "#enquiry"
       variant: primary
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
+---

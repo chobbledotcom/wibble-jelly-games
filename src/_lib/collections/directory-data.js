@@ -30,25 +30,35 @@ const categorySlug = (data) =>
 const propertySlug = (data) =>
   data.property ? normaliseSlug(data.property) : undefined;
 
+const pageComputed = {
+  /** @param {*} data */
+  name: (data) => data.name || data.meta_title,
+  /** @param {*} data */
+  navigationParent: (data) => data.eleventyNavigation?.parent || null,
+  /**
+   * An authored permalink (or permalink: false), else where the file sits
+   * under its collection: src/pages/es/acerca.md publishes at /es/acerca/
+   * and an index.md at its folder's URL.
+   * @param {*} data
+   */
+  permalink: (data) =>
+    data.permalink === false || data.permalink
+      ? normalisePermalink(data.permalink)
+      : `${data.page.filePathStem.replace(/^\/[^/]+/, "").replace(/\/index$/, "")}/`,
+};
+
 const DIRECTORY_DATA = {
   pages: {
     tags: ["pages"],
+    eleventyComputed: pageComputed,
+  },
+  products: {
+    tags: ["pages", "products"],
     eleventyComputed: {
+      ...pageComputed,
       /** @param {*} data */
-      name: (data) => data.name || data.meta_title,
-      /** @param {*} data */
-      navigationParent: (data) => data.eleventyNavigation?.parent || null,
-      /**
-       * An authored permalink (or permalink: false), else where the file sits
-       * under src/pages: src/pages/es/acerca.md publishes at /es/acerca/ and
-       * an index.md at its folder's URL, so a page in a language folder lands
-       * under that language's prefix without anyone writing a permalink.
-       * @param {*} data
-       */
       permalink: (data) =>
-        data.permalink === false || data.permalink
-          ? normalisePermalink(data.permalink)
-          : `${data.page.filePathStem.replace(/^\/[^/]+/, "").replace(/\/index$/, "")}/`,
+        data.list_only_price ? false : pageComputed.permalink(data),
     },
   },
   news: {

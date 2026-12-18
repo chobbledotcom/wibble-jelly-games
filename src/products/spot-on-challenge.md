@@ -2,9 +2,10 @@
 name: Spot On! – Challenge
 meta_title: Spot On! – Challenge – WibbleJelly Games
 permalink: /spot-on-challenge/
+order: 50
 blocks:
   - type: image-background
-    image: header-spot-on-challenge.jpg
+    image: /images/header-spot-on-challenge.jpg
     image_alt: Red and white rays behind two rows of lights on Spot On! Challenge
     tint: true
     class: game-banner
@@ -66,4 +67,5 @@ blocks:
     content: |
       Credits: Music and Sound effects obtained from https://www.zapsplat.com and “Wagon Wheel – Electronic” Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
+---

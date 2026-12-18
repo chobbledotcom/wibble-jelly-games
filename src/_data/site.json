@@ -19,6 +19,8 @@
 			"no_index": true
 		},
 		"hasSrcFolder": true,
-		"customBlocksCollections": []
+		"customBlocksCollections": [
+			"products"
+		]
 	}
 }

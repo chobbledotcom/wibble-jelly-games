@@ -45,7 +45,7 @@ export const COMMON_FIELDS = {
     type: "string",
     label: "Meta Title",
     _componentName: "meta_title",
-    options: { maxlength: 60 },
+    options: { maxlength: 70 },
   },
   meta_description: {
     name: "meta_description",

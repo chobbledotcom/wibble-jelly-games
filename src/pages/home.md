@@ -2,13 +2,14 @@
 name: Home
 meta_title: WibbleJelly Games – Hands on games and activities for all ages
 permalink: /
-redirect_from: /wordpress/
+redirect_from:
+  - /wordpress/
 eleventyNavigation:
   key: Home
   order: 1
 blocks:
   - type: image-background
-    image: header-crack-the-code.jpg
+    image: /images/header-crack-the-code.jpg
     image_alt: Two rows of illuminated coloured buttons on the Crack the Code game
     tint: true
     class: home-banner
@@ -25,18 +26,18 @@ blocks:
   - type: image-cards
     intro_content: "## Featured from the workshop"
     items:
-      - image: header-games-range.jpg
+      - image: /images/header-games-range.jpg
         name: Games Sales
         description: Browse the full range of games we build in Yorkshire for the activities hire trade.
         link: /games-sales/
-      - image: StopTheClock.png
+      - image: /images/StopTheClock.png
         name: Stop The Clock
         description: Start the timer with the red button. Can you hit it again at exactly 10 seconds?
         link: /stop-the-clock/
-      - image: Frustration2_resizeimage.png
+      - image: /images/Frustration2_resizeimage.png
         name: Frustration
         description: Guide a ball along a rocking beam without letting it fall.
         link: /frustration/
-  - type: snippet
-    reference: games-catalogue
+  - type: include
+    file: games-catalogue.html
 ---

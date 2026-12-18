@@ -2,13 +2,14 @@
 name: SPLAT! – Classic
 meta_title: SPLAT! – Classic – WibbleJelly Games
 permalink: /splat-classic/
+order: 20
 eleventyNavigation:
   key: SPLAT! – Classic
   parent: Games Sales
   order: 2
 blocks:
   - type: image-background
-    image: header-splat-classic.jpg
+    image: /images/header-splat-classic.jpg
     image_alt: Round buttons and colourful splashes on the white SPLAT! Classic board
     tint: true
     class: game-banner
@@ -90,4 +91,5 @@ blocks:
       href: "#enquiry"
       variant: primary
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
+---

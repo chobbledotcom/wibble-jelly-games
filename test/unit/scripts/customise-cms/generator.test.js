@@ -386,6 +386,19 @@ describe("generatePagesYaml custom blocks collections", () => {
     );
   });
 
+  test("only products can supply prices without a detail page", () => {
+    const config = createTestConfig({
+      customBlocksCollections: ["products", "services"],
+    });
+    const collections = getCollectionMap(YAML.parse(generatePagesYaml(config)));
+    const price = expect.objectContaining({
+      name: "list_only_price",
+      type: "string",
+    });
+    expect(collections.get("products").fields).toContainEqual(price);
+    expect(collections.get("services").fields).not.toContainEqual(price);
+  });
+
   test("handles multi-word slugs correctly", () => {
     const yaml = generatePagesYaml(
       createTestConfig({ customBlocksCollections: ["case-studies"] }),

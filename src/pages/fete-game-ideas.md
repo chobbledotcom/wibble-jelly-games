@@ -9,7 +9,7 @@ eleventyNavigation:
   order: 1
 blocks:
   - type: image-background
-    image: header-fete-stalls.jpg
+    image: /images/header-fete-stalls.jpg
     image_alt: Stacked silver tins on a wooden shelf against a red cloth at a tin can alley stall
     tint: true
     badge: Fetefun archive · 2002–2005
@@ -364,3 +364,4 @@ blocks:
       text: See the games
       href: /games-sales/
       variant: primary
+---
