@@ -32,6 +32,7 @@ This table covers registered types only. `No` types are rejected inside columns 
 | [`section-header`](#section-header) | `wide` | Yes |
 | [`features`](#features) | `wide` | Yes |
 | [`image-cards`](#image-cards) | `wide` | Yes |
+| [`video-cards`](#video-cards) | `wide` | Yes |
 | [`stats`](#stats) | `wide` | Yes |
 | [`code-block`](#code-block) | `wide` | Yes |
 | [`hero`](#hero) | `full` | No |
@@ -202,6 +203,49 @@ blocks:
       - image: dinner.jpg
         name: Dinner
         description: An optional link makes the whole card clickable.
+```
+
+## `video-cards`
+
+Grid of clickable video thumbnails. Supports YouTube IDs and custom embed URLs (Vimeo, Bunny Stream, etc.).
+
+**Schema:** `src/_lib/utils/block-schema/video-cards.js`
+
+**Component:** `block_video_cards`
+
+**Template:** `src/_includes/design-system/blocks/video-cards.html`
+
+**SCSS:** `src/css/design-system/_items.scss`
+
+**HTML root:** `<ul class="items" role="list">`
+
+**Container width:** `wide`
+
+**CMS collection availability:** All collections with a block editor
+
+**Columns / sidebar:** Yes
+
+| Field | Schema type | Presence | Default | CMS label | Description |
+| --- | --- | --- | --- | --- | --- |
+| `videos` | `array<object>` | **required** | None | Videos | Video objects. Each: \`{id, name}\`. \`id\` is a bare YouTube video ID (e.g. \`lnbYtU7vJVo\`) or the full embed URL for other providers (Vimeo, Bunny Stream). Never an \`\<iframe>\` snippet. |
+| `videos[].id` | `string` | **required** | None | Video ID or URL |  |
+| `videos[].name` | `string` | **required** | None | Name |  |
+| `intro_content` | `markdown` | optional | None | Intro Content (Markdown) | Markdown content rendered above the block in \`.prose\`. |
+| `reveal` | `boolean` | optional | `true` | Reveal Animation | Adds \`data-reveal\` to each video card. |
+| `expand` | `boolean` | optional | `false` | Expand to Full Width | If true, videos fill the available width (1=100%, 2=50%, 3+=33.3%) instead of the standard card grid. |
+
+**Usage notes:** YouTube videos render optimized thumbnails via eleventy-img; custom URLs use a placeholder. Videos load only on click to save bandwidth.
+
+### Canonical example
+
+```yaml
+blocks:
+  - type: video-cards
+    intro_content: "## Video"
+    expand: true
+    videos:
+      - id: https://example.com/embed/video
+        name: Workshop demo video
 ```
 
 ## `stats`

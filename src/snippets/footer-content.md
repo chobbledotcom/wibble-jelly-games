@@ -11,11 +11,19 @@ name: Footer Content
     <h2 class="footer-heading">Games</h2>
     <ul class="footer-links">
       <li><a href="/games-sales/">All games</a></li>
-      <li><a href="/splat-classic/">SPLAT! – Classic</a></li>
       <li><a href="/splat-mono/">SPLAT! – Mono</a></li>
+      <li><a href="/splat-classic/">SPLAT! – Classic</a></li>
+      <li><a href="/kaboom/">Kaboom!</a></li>
+      <li><a href="/kaboom-space/">Kaboom – Space!</a></li>
       <li><a href="/spot-on/">Spot On!</a></li>
+      <li><a href="/spot-on-challenge/">Spot On! – Challenge</a></li>
       <li><a href="/stop-the-clock/">Stop The Clock</a></li>
+      <li><a href="/stop-the-clock-duo/">Stop The Clock – Duo</a></li>
       <li><a href="/frustration/">Frustration</a></li>
+      <li><a href="/hole-in-one/">Hole In One</a></li>
+      <li><a href="/crack-the-code/">Crack The Code</a></li>
+      <li><a href="/crack-the-code-solo/">Crack The Code – Solo</a></li>
+      <li><a href="/chameleon/">Chameleon</a></li>
     </ul>
   </nav>
   <nav class="footer-col" aria-label="Company">

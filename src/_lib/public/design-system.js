@@ -108,6 +108,21 @@ const initMarquees = () => {
   }
 };
 
+const initVideoFacades = () => {
+  for (const button of document.querySelectorAll(`${SCOPE} .video-facade`)) {
+    button.addEventListener("click", () => {
+      const template = button.querySelector("template");
+      if (!template) return;
+
+      const wrapper = document.createElement("div");
+      wrapper.className = "video-wrapper";
+      wrapper.appendChild(template.content.cloneNode(true));
+
+      button.replaceWith(wrapper);
+    });
+  }
+};
+
 const init = () => {
   // Scroll reveal - animate elements as they enter viewport
   revealOnIntersect(`${SCOPE} [data-reveal]`, "is-visible");
@@ -137,6 +152,7 @@ const init = () => {
   });
 
   initMarquees();
+  initVideoFacades();
 };
 
 onReady(init);

@@ -30,7 +30,7 @@ blocks:
 
       ## Cookies
 
-      This website does not set cookies or use analytics. Links to other sites, including YouTube videos, take you to those sites, where their own privacy and cookie policies apply.
+      This website does not set cookies or use analytics. Embedded YouTube videos are served from `youtube-nocookie.com` and do not load until you click play, at which point YouTube’s own privacy and cookie policies apply. Links to other sites take you to those sites, where their own privacy and cookie policies apply.
 
       If you have questions about your information or this policy, please [contact us](/contact/).
 ---

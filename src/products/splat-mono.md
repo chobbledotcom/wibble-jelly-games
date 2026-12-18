@@ -49,16 +49,14 @@ blocks:
     left_content: |
       ## Game dimensions
 
-      <dl class="game-specs">
-        <dt>Width</dt><dd>50 cm</dd>
-        <dt>Length</dt><dd>100 cm</dd>
-        <dt>Depth</dt><dd>10 cm (20 cm cased)</dd>
-        <dt>Weight</dt><dd>15 kg</dd>
-      </dl>
+      | Measurement | Cased For Transport | Ready For Play |
+      | --- | --- | --- |
+      | Length | 100 cm | 100 cm |
+      | Width | 50 cm | 50 cm |
+      | Depth | 18 cm | 10 cm |
+      | Weight | 15 kg | 13 kg |
 
-      Dimensions and weight are approximate. The older product sheet lists a cased depth of 18 cm. If yours needs to fit existing transport or storage, ask us to confirm the measurements before ordering.
-
-      Model code: G005.
+      Note: All dimensions and weights are approximate
     right_content: |
       ## Power requirements
 
@@ -68,19 +66,20 @@ blocks:
         <dt>Fuse – Mains Lead</dt><dd>3 Amp</dd>
       </dl>
 
-      SPLAT! has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request.
+      SPLAT! has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request. For indoor use, or outdoor use under cover. A built-in power-on test mode checks the score displays, buttons, and LEDs before an event.
+  - type: video-cards
+    intro_content: "## Video"
+    expand: true
+    videos:
+      - id: lnbYtU7vJVo
+        name: SPLAT! demonstration
   - type: downloads
-    intro_content: |
-      ## Video and downloads
-
-      [Watch the SPLAT! demonstration on YouTube](https://www.youtube.com/watch?v=lnbYtU7vJVo)
+    intro_content: "## Downloads"
     items:
       - file: /files/ProductInfo_SPLAT.pdf
         label: Product Info Sheet
       - file: /files/Manual_SPLAT.pdf
-        label: Manual
-      - file: /files/RA_SPLAT.pdf
-        label: Risk Assessment
+        label: Manual & Risk Assessment
   - type: cta
     content: |
       To ask a question or order SPLAT! Mono, [email us](mailto:info@wibblejellygames.com) or call:

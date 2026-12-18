@@ -6,7 +6,7 @@ order: 90
 eleventyNavigation:
   key: Crack The Code
   parent: Games Sales
-  order: 8
+  order: 11
 blocks:
   - type: image-background
     image: /images/header-crack-the-code.jpg
@@ -35,13 +35,13 @@ blocks:
       variant: primary
   - type: markdown
     content: |
-      Total duration of the game play is 60 seconds resulting in a new set of contestants approximately every minute. Total throughput is 120 players (60 games) per hour.
+      Total duration of the game play is 70 seconds (60 seconds playing and a 10-second reveal of the secret code), giving a throughput of around 80 players (40 games) per hour. Between games, the coloured buttons flash in attract mode.
 
       ## Tournament suggestions
 
       Crack The Code can be used in a number of ways.
 
-      - A single player races against the clock to see how high of a score they can get.
+      - A single player races against the clock to see how fast they can Crack The Code.
       - People randomly play the game, as each game is finished a new set of players take over.
       - Knockout Tournament – contestants pair up and the winner progresses to the next round with a grand final at the end.
       - Winner Stays On – the winner of each game stays on playing all comers until they in turn are beaten.
@@ -57,8 +57,6 @@ blocks:
       | Weight: | 15 kg | 13 kg |
 
       Note: All dimensions and weights are approximate
-
-      Model code: G010.
     right_content: |
       ## Power requirements
 
@@ -68,14 +66,14 @@ blocks:
         <dt>Fuse – Mains Lead</dt><dd>3 Amp</dd>
       </dl>
 
-      Crack The Code has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request.
+      Crack The Code has an IEC socket mounted on one side and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request. For indoor use, or outdoor use under cover.
   - type: downloads
     intro_content: "## Downloads"
     items:
       - file: /files/ProductInfo_CrackTheCode.pdf
         label: Product Info Sheet
-      - file: /files/RA_CrackTheCode.pdf
-        label: Risk Assessment
+      - file: /files/Manual_CrackTheCode.pdf
+        label: Manual & Risk Assessment
   - type: cta
     content: |
       To ask a question or order Crack The Code, [email us](mailto:info@wibblejellygames.com) or call:

@@ -61,6 +61,7 @@ import * as splitIconLinks from "#utils/block-schema/split-icon-links.js";
 import * as splitImage from "#utils/block-schema/split-image.js";
 import * as stats from "#utils/block-schema/stats.js";
 import * as tableOfContents from "#utils/block-schema/table-of-contents.js";
+import * as videoCards from "#utils/block-schema/video-cards.js";
 
 /**
  * Iteration order determines the order that `scripts/generate-blocks-reference.js`
@@ -71,6 +72,7 @@ const BLOCK_MODULES = [
   sectionHeader,
   features,
   imageCards,
+  videoCards,
   stats,
   codeBlock,
   hero,

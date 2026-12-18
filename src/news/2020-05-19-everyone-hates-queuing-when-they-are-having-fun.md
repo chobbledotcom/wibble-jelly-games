@@ -4,6 +4,7 @@ subtitle: Three ways to allocate activities at fun days and jamborees.
 meta_title: Everyone Hates Queuing When They Are Having Fun – WibbleJelly Games
 permalink: /news/everyone-hates-queuing-when-they-are-having-fun/
 author: Nick Forbes
+thumbnail: /images/Queuing.jpg
 blocks:
   - type: image-background
     image: /images/SausageRacing.jpg
@@ -13,7 +14,10 @@ blocks:
     content: |
       # Everyone Hates Queuing When They Are Having Fun
   - type: news-meta
-  - type: markdown
+  - type: split-image
+    figure_first: true
+    figure_src: /images/Queuing.jpg
+    figure_alt: Cartoon illustration of four people waiting in a queue behind a yellow Please Wait Here sign
     content: |
       Large queues will spoil the participant experience if all people do is stand around waiting for their turn on a fun activity. Themes parks make queuing tolerable, and sometime fun, by theming the queues with animatronics and live action actors to get you in the mood. This option is not usually available for those planning one off fundays and jamborees so an alternative approach is required.
 
@@ -86,7 +90,4 @@ blocks:
       - Mega Activities with low capacity are difficult to fit into the zone system as they tend to cause long queues to form.
 
       There is no one right system for allocating participants to activities, each has advantages and disadvantages and someone will complain no matter what you do. If you are new to planning activities at large events then I would look seriously at the Allocation By Zone system as this is most forgiving to hiccups. Suddenly discover you haven’t got enough activities in a zone – hire in a couple of bouncy castles to take up the slack!
-  - type: markdown
-    content: |
-      [Nick's Notes](https://wibblejellygames.com/wordpress/?cat=19), [Uncategorized](https://wibblejellygames.com/wordpress/?cat=1)
 ---

@@ -181,3 +181,5 @@ src/assets/icons/iconify/test/
 
 # cpd.test.js writes its report fixture here
 test/unit/scripts/.cpd-report-fixture/
+
+beeper-export/

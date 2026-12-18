@@ -35,7 +35,16 @@ blocks:
       variant: primary
   - type: markdown
     content: |
-      Game throughput is high as the game is 2 player and each game lasts 45 seconds with players coming back time and time again as they try to beat each other and gain a High Score.
+      Game throughput is high: it is a 2-player game running for 45 seconds plus a 10-second winning score display, giving around 120 players per hour. An attract tune plays periodically between games.
+
+      ## Tournament suggestions
+
+      Spot On! – Challenge can be used in a number of ways.
+
+      - A single player races against the clock to see how high of a score they can get.
+      - People randomly play the game, as each game is finished a new set of players take over.
+      - Knockout Tournament – contestants pair up and the winner progresses to the next round with a grand final at the end.
+      - Winner Stays On – the winner of each game stays on playing all comers until they in turn are beaten.
   - type: split-full
     left_content: |
       ## Game dimensions
@@ -53,11 +62,16 @@ blocks:
 
       <dl class="game-specs">
         <dt>Input Voltage</dt><dd>90 – 264 VAC</dd>
-        <dt>Input Power</dt><dd>&lt; 49 Watts</dd>
+        <dt>Input Power</dt><dd>&lt; 90 Watts</dd>
         <dt>Fuse – Mains Lead</dt><dd>3 Amp</dd>
       </dl>
 
-      Spot On! – Challenge has an IEC socket mounted on the back and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request. There is also a volume control in a recessed panel on the back.
+      Spot On! – Challenge has an IEC socket mounted on the back and a mains lead is provided with a UK style mains plug. Other types of mains leads can be supplied on request. There is also a rear volume and mute keypad next to the mains inlet. For indoor use, or outdoor use under cover.
+  - type: downloads
+    intro_content: "## Downloads"
+    items:
+      - file: /files/Manual_SpotOnChallenge.pdf
+        label: Manual & Risk Assessment
   - type: cta
     content: |
       To ask a question or order Spot On! – Challenge, [email us](mailto:info@wibblejellygames.com) or call:

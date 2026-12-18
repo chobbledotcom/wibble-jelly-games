@@ -392,6 +392,36 @@ describe("smooth scroll anchors", () => {
   });
 });
 
+describe("video facades", () => {
+  test("replaces a clicked facade button with a video-wrapper holding its template iframe", () => {
+    mount(`
+      <button type="button" class="video-facade" id="vf" aria-label="Play Demo">
+        <template><iframe src="https://www.youtube-nocookie.com/embed/lnbYtU7vJVo?autoplay=1" title="Demo"></iframe></template>
+      </button>
+    `);
+    readyCallback();
+
+    document.getElementById("vf").click();
+
+    expect(document.getElementById("vf")).toBeNull();
+    const iframe = document.querySelector(".video-wrapper iframe");
+    expect(iframe).not.toBeNull();
+    expect(iframe.getAttribute("src")).toBe(
+      "https://www.youtube-nocookie.com/embed/lnbYtU7vJVo?autoplay=1",
+    );
+  });
+
+  test("leaves a facade without a template untouched on click", () => {
+    mount('<button type="button" class="video-facade" id="vf-empty"></button>');
+    readyCallback();
+
+    document.getElementById("vf-empty").click();
+
+    expect(document.getElementById("vf-empty")).not.toBeNull();
+    expect(document.querySelector(".video-wrapper")).toBeNull();
+  });
+});
+
 describe("init wiring", () => {
   test("initialises the design-system sliders", () => {
     mount("<div></div>");
