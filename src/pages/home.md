@@ -38,6 +38,6 @@ blocks:
         name: Frustration
         description: Guide a ball along a rocking beam without letting it fall.
         link: /frustration/
-  - type: include
-    file: games-catalogue.html
+  - type: snippet
+    reference: src/snippets/games-catalogue.md
 ---

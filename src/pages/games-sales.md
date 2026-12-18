@@ -19,8 +19,8 @@ blocks:
       - text: Contact us
         href: /contact/
         variant: primary
-  - type: include
-    file: games-catalogue.html
+  - type: snippet
+    reference: src/snippets/games-catalogue.md
   - type: markdown
     content: |
       ## Prices

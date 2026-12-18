@@ -2,11 +2,7 @@
 name: Whack It!
 meta_title: Whack It! – WibbleJelly Games
 permalink: /whack-it/
-order: 100
-eleventyNavigation:
-  key: Whack It!
-  parent: Games Sales
-  order: 6
+no_index: true
 blocks:
   - type: image-background
     image: /images/header-whack-it.jpg

@@ -3,6 +3,10 @@ name: Kaboom – Space!
 meta_title: Kaboom – Space! – WibbleJelly Games
 permalink: /kaboom-space/
 order: 30
+eleventyNavigation:
+  key: Kaboom – Space!
+  parent: Games Sales
+  order: 4
 blocks:
   - type: image-background
     image: /images/header-kaboom-space.jpg

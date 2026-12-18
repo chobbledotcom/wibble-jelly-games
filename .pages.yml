@@ -792,6 +792,7 @@ content:
       - { name: subtitle, type: string, label: Subtitle }
       - { name: thumbnail, type: image, label: Thumbnail }
       - { name: order, type: number, label: Order }
+      - { name: no_index, type: boolean, label: Hide from listings }
       - name: list_only_price
         type: string
         label: Price list only (no page or blocks). For a page, set Price in Split Image instead.

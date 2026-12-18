@@ -66,6 +66,7 @@ const customCollectionConfig = (name, config) => {
       COMMON_FIELDS.subtitle,
       COMMON_FIELDS.thumbnail,
       COMMON_FIELDS.order,
+      name === "products" && config.features.no_index && COMMON_FIELDS.no_index,
       name === "products" && {
         name: "list_only_price",
         type: "string",

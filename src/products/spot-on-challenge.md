@@ -3,6 +3,10 @@ name: Spot On! – Challenge
 meta_title: Spot On! – Challenge – WibbleJelly Games
 permalink: /spot-on-challenge/
 order: 50
+eleventyNavigation:
+  key: Spot On! – Challenge
+  parent: Games Sales
+  order: 6
 blocks:
   - type: image-background
     image: /images/header-spot-on-challenge.jpg
