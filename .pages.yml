@@ -803,6 +803,7 @@ content:
           - { name: split-image, component: block_split_image }
           - { name: stats, component: block_stats }
           - { name: table-of-contents, component: block_table_of_contents }
+          - { name: video-cards, component: block_video_cards }
   - name: products
     label: Products
     path: src/products
@@ -866,6 +867,7 @@ content:
           - { name: split-image, component: block_split_image }
           - { name: stats, component: block_stats }
           - { name: table-of-contents, component: block_table_of_contents }
+          - { name: video-cards, component: block_video_cards }
   - name: site
     label: Site Configuration
     type: file

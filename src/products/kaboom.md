@@ -2,13 +2,14 @@
 name: Kaboom!
 meta_title: Kaboom! – WibbleJelly Games
 permalink: /kaboom/
+order: 29
 eleventyNavigation:
   key: Kaboom!
   parent: Games Sales
   order: 3
 blocks:
   - type: image-background
-    image: header-kaboom.jpg
+    image: /images/header-kaboom.jpg
     image_alt: Glowing round LED buttons over blue-grey waves and naval mines on the Kaboom! board
     tint: true
     class: game-banner
@@ -74,5 +75,5 @@ blocks:
       href: "#enquiry"
       variant: primary
   - type: snippet
-    reference: contact-form
+    reference: src/snippets/contact-form.md
 ---
