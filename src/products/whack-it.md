@@ -1,6 +1,6 @@
 ---
 name: Whack It!
-no_index: false
+no_index: true
 meta_title: Whack It! – WibbleJelly Games
 eleventyNavigation: {}
 permalink: /whack-it/
